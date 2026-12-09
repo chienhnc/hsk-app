@@ -4,7 +4,8 @@ import { open, save } from "@tauri-apps/plugin-dialog";
 import { getVersion } from "@tauri-apps/api/app";
 import { $, errorBox, esc } from "../dom";
 import { icons } from "../icons";
-import { checkForUpdate, downloadUpdate, RELEASES_PAGE } from "../update-check";
+import { openUrl } from "@tauri-apps/plugin-opener";
+import { checkForUpdate, downloadUpdate, FIXED_DOWNLOAD, RELEASES_PAGE, REPO_URL } from "../update-check";
 
 const FILTER = [{ name: "Dữ liệu Học HSK", extensions: ["sqlite3"] }];
 
@@ -27,6 +28,13 @@ export function aboutPage(view: HTMLElement) {
 
     <h2>Giới thiệu</h2>
     <p>Học HSK: học từ vựng, ngữ pháp và ôn thi HSK, chạy hoàn toàn không cần mạng.</p>
+    <div class="panel-card link-card">
+      <p>${icons.download(17)} <b>Tải bộ cài bản mới nhất</b> (link cố định, gửi cho người khác cũng được):<br>
+        <a href="${FIXED_DOWNLOAD}" data-ext>${FIXED_DOWNLOAD}</a></p>
+      <p>${icons.words(17)} <b>Mã nguồn công khai</b>, ai cũng tải về được:<br>
+        <a href="${REPO_URL}" data-ext>${REPO_URL}</a><br>
+        <code>git clone ${REPO_URL}.git</code></p>
+    </div>
     <h3>Nguồn dữ liệu và giấy phép</h3>
     <ul class="about-list">
       <li>Danh sách từ HSK 2.0/3.0: <i>complete-hsk-vocabulary</i> (drkameleon), giấy phép MIT. Nghĩa tiếng Anh gốc từ CC-CEDICT (CC BY-SA 4.0).</li>
@@ -38,6 +46,10 @@ export function aboutPage(view: HTMLElement) {
     <p class="muted">Chi tiết: file THIRD-PARTY-LICENSES.md đi kèm mã nguồn.</p>`;
   const msg = $("#msg", view)!;
   getVersion().then((v) => ($("#cur-ver", view)!.textContent = v));
+  // External links open in the system browser; a plain <a> would navigate the app window away.
+  view.querySelectorAll<HTMLAnchorElement>("a[data-ext]").forEach(
+    (a) => (a.onclick = (e) => (e.preventDefault(), openUrl(a.href))),
+  );
 
   $("#check-update", view)!.onclick = async () => {
     const out = $("#update-msg", view)!;

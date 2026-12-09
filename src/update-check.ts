@@ -3,7 +3,10 @@ import { getVersion } from "@tauri-apps/api/app";
 import { openUrl } from "@tauri-apps/plugin-opener";
 
 const LATEST_API = "https://api.github.com/repos/chienhnc/hsk-app/releases/latest";
-export const RELEASES_PAGE = "https://github.com/chienhnc/hsk-app/releases/latest";
+export const REPO_URL = "https://github.com/chienhnc/hsk-app";
+export const RELEASES_PAGE = `${REPO_URL}/releases/latest`;
+/** Stays valid across versions: every release also attaches the installer under this fixed name. */
+export const FIXED_DOWNLOAD = `${REPO_URL}/releases/latest/download/HocHSK_x64-setup.exe`;
 
 export interface UpdateInfo {
   current: string;
