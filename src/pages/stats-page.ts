@@ -2,6 +2,7 @@
 import { api, type Exam } from "../api";
 import { $, errorBox, esc } from "../dom";
 import { EXAM_LABELS, getSelection, levelLabel } from "../exams";
+import { icons } from "../icons";
 
 export async function statsPage(view: HTMLElement) {
   const exam = getSelection().exam;
@@ -11,13 +12,13 @@ export async function statsPage(view: HTMLElement) {
     const [s, perDay, quizzes] = await Promise.all([api.stats(exam), api.getNewPerDay(), api.quizHistory(exam)]);
     body.innerHTML = `
       <div class="tiles">
-        <div class="tile"><b>${s.due_now}</b><span>thẻ cần ôn</span></div>
-        <div class="tile"><b>${s.reviewed_today}</b><span>lượt học hôm nay</span></div>
-        <div class="tile"><b>${s.streak_days}</b><span>ngày học liên tục</span></div>
-        <div class="tile"><b>${s.total_reviews}</b><span>tổng lượt học</span></div>
+        <div class="tile"><div class="tile-ico">${icons.clock(22)}</div><b>${s.due_now}</b><span>thẻ cần ôn</span></div>
+        <div class="tile"><div class="tile-ico jade">${icons.check(22)}</div><b>${s.reviewed_today}</b><span>lượt học hôm nay</span></div>
+        <div class="tile"><div class="tile-ico amber">${icons.flame(22)}</div><b>${s.streak_days}</b><span>ngày học liên tục</span></div>
+        <div class="tile"><div class="tile-ico">${icons.stats(22)}</div><b>${s.total_reviews}</b><span>tổng lượt học</span></div>
       </div>
       <h3>Tiến độ theo cấp</h3>
-      ${s.levels
+      <div class="panel-card">${s.levels
         .map((l) => {
           const pct = l.total ? Math.round((100 * l.learned) / l.total) : 0;
           return `<div class="progress-row">
@@ -26,7 +27,7 @@ export async function statsPage(view: HTMLElement) {
             <span class="muted">${l.learned}/${l.total} đã thuộc · ${l.seen} đã học</span>
           </div>`;
         })
-        .join("")}
+        .join("")}</div>
       <h3>Lịch sử thi thử</h3>
       ${quizzes.length ? `<ul class="word-list">${quizzes
         .map((q) => `<li class="word-row"><span>${esc(levelLabel(exam, q.level))}</span>

@@ -1,4 +1,5 @@
 // Writing practice: draw each character of due "write" cards; result is graded into FSRS automatically.
+import { icons } from "../icons";
 import { api, type StudyItem } from "../api";
 import { animateChar, isHan, quizChar } from "../components/hanzi-stroke-canvas";
 import { renderLevelPicker } from "../components/level-picker";
@@ -33,7 +34,7 @@ function run(host: HTMLElement, queue: StudyItem[], outline: boolean) {
   const next = async () => {
     const item = queue.shift();
     if (!item) {
-      host.innerHTML = `<div class="flash done"><p>${done ? `🎉 Xong! Đã luyện viết ${done} từ.` : "Không còn từ nào cần luyện viết ở cấp này hôm nay."}</p></div>`;
+      host.innerHTML = `<div class="flash done"><div class="done-icon">${icons.check(28)}</div><p>${done ? `Xong! Đã luyện viết ${done} từ.` : "Không còn từ nào cần luyện viết ở cấp này hôm nay."}</p></div>`;
       return;
     }
     const w = item.word;
@@ -67,7 +68,7 @@ function run(host: HTMLElement, queue: StudyItem[], outline: boolean) {
     done++;
     if (rating === 1) queue.push({ word: w, is_new: false });
     $("#after", host)!.innerHTML = `
-      <p>${esc(w.simplified)} · ${rating === 3 ? "✅ Viết đúng" : rating === 2 ? `⚠️ Sai ${mistakes} nét` : "❌ Cần luyện lại"}</p>
+      <p>${esc(w.simplified)} · ${rating === 3 ? `<span class="ok">${icons.check(17)} Viết đúng</span>` : rating === 2 ? `<span style="color:var(--amber)">${icons.warn(17)} Sai ${mistakes} nét</span>` : `<span class="error">${icons.xCircle(17)} Cần luyện lại</span>`}</p>
       <div class="nav-row"><button id="replay">Xem cách viết</button><button class="primary" id="go">Từ tiếp theo →</button></div>`;
     $("#replay", host)!.onclick = async () => {
       for (let k = 0; k < chars.length; k++) await animateChar(boxes[k], chars[k]);

@@ -1,5 +1,6 @@
-// Hash router: each route renders one page into #view.
+// Hash router + shell initialization (navigation icons & light/dark theme toggle).
 import { errorBox } from "./dom";
+import { icons, type IconName } from "./icons";
 import { aboutPage } from "./pages/about-page";
 import { grammarPage } from "./pages/grammar-page";
 import { homePage } from "./pages/home-page";
@@ -22,10 +23,38 @@ const routes: Record<string, Page> = {
   about: aboutPage,
 };
 
+function initShell() {
+  document.querySelectorAll<HTMLElement>("[data-icon]").forEach((el) => {
+    const key = el.dataset.icon as IconName | undefined;
+    if (key && icons[key] && !el.querySelector("svg")) {
+      el.insertAdjacentHTML("afterbegin", icons[key](18));
+    }
+  });
+
+  const btn = document.getElementById("theme-toggle");
+  const syncThemeLabel = () => {
+    if (!btn) return;
+    const isDark = document.documentElement.dataset.theme === "dark";
+    const ico = btn.querySelector(".theme-icon");
+    const lbl = btn.querySelector(".theme-label");
+    if (ico) ico.innerHTML = isDark ? icons.sun(17) : icons.moon(17);
+    if (lbl) lbl.textContent = isDark ? "Giao diện sáng" : "Giao diện tối";
+    btn.setAttribute("aria-pressed", String(isDark));
+  };
+  syncThemeLabel();
+  btn?.addEventListener("click", () => {
+    const nextDark = document.documentElement.dataset.theme !== "dark";
+    if (nextDark) document.documentElement.dataset.theme = "dark";
+    else delete document.documentElement.dataset.theme;
+    localStorage.setItem("hsk.theme", nextDark ? "dark" : "light");
+    syncThemeLabel();
+  });
+}
+
 async function render() {
   const view = document.getElementById("view")!;
   const name = location.hash.replace(/^#\/?/, "").split("/")[0];
-  document.querySelectorAll<HTMLAnchorElement>("nav a").forEach((a) =>
+  document.querySelectorAll<HTMLAnchorElement>(".sidebar a[href^='#/']").forEach((a) =>
     a.classList.toggle("active", a.getAttribute("href") === `#/${name}`),
   );
   try {
@@ -36,4 +65,7 @@ async function render() {
 }
 
 window.addEventListener("hashchange", render);
-window.addEventListener("DOMContentLoaded", render);
+window.addEventListener("DOMContentLoaded", () => {
+  initShell();
+  render();
+});

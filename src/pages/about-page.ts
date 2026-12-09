@@ -18,7 +18,7 @@ export function aboutPage(view: HTMLElement) {
     <h2>Giới thiệu</h2>
     <p>Học HSK: học từ vựng, ngữ pháp và ôn thi HSK, chạy hoàn toàn không cần mạng.</p>
     <h3>Nguồn dữ liệu và giấy phép</h3>
-    <ul>
+    <ul class="about-list">
       <li>Danh sách từ HSK 2.0/3.0: <i>complete-hsk-vocabulary</i> (drkameleon), giấy phép MIT. Nghĩa tiếng Anh gốc từ CC-CEDICT (CC BY-SA 4.0).</li>
       <li>Nghĩa tiếng Việt và nội dung ngữ pháp: tự soạn bằng máy, có thể còn sai sót.</li>
       <li>Thứ tự nét chữ: <i>Hanzi Writer</i> (MIT) và dữ liệu <i>hanzi-writer-data</i> / Make Me a Hanzi (Arphic Public License).</li>

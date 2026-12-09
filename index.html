@@ -5,20 +5,49 @@
     <link rel="stylesheet" href="/src/styles.css" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Học HSK</title>
+    <script>
+      (() => {
+        const saved = localStorage.getItem("hsk.theme");
+        const dark = saved === "dark" || (!saved && matchMedia("(prefers-color-scheme: dark)").matches);
+        if (dark) document.documentElement.dataset.theme = "dark";
+      })();
+    </script>
     <script type="module" src="/src/main.ts" defer></script>
   </head>
 
   <body>
-    <nav>
-      <a href="#/">Trang chủ</a>
-      <a href="#/study">Học thẻ</a>
-      <a href="#/grammar">Ngữ pháp</a>
-      <a href="#/write">Luyện viết</a>
-      <a href="#/quiz">Thi thử</a>
-      <a href="#/words">Từ vựng</a>
-      <a href="#/stats">Thống kê</a>
-      <a href="#/about">Sao lưu</a>
-    </nav>
-    <main class="container" id="view"></main>
+    <a class="skip-link" href="#view">Chuyển tới nội dung chính</a>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Điều hướng chính">
+        <div class="brand">
+          <a class="brand-link" href="#/">
+            <span class="seal-mark" aria-hidden="true">汉</span>
+            <span class="brand-text">
+              <strong>Học HSK</strong>
+              <small>Thư phòng Hoa ngữ</small>
+            </span>
+          </a>
+        </div>
+        <nav class="nav-list">
+          <a href="#/" data-icon="home"><span>Trang chủ</span></a>
+          <a href="#/study" data-icon="cards"><span>Học thẻ</span></a>
+          <a href="#/grammar" data-icon="grammar"><span>Ngữ pháp</span></a>
+          <a href="#/write" data-icon="write"><span>Luyện viết</span></a>
+          <a href="#/quiz" data-icon="quiz"><span>Thi thử</span></a>
+          <a href="#/words" data-icon="words"><span>Từ vựng</span></a>
+          <a href="#/stats" data-icon="stats"><span>Thống kê</span></a>
+        </nav>
+        <div class="sidebar-foot">
+          <a class="nav-foot-link" href="#/about" data-icon="backup"><span>Sao lưu &amp; Thông tin</span></a>
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Đổi giao diện sáng hoặc tối">
+            <span class="theme-icon" aria-hidden="true"></span>
+            <span class="theme-label">Giao diện tối</span>
+          </button>
+        </div>
+      </aside>
+      <main class="main-area">
+        <div class="container" id="view" tabindex="-1"></div>
+      </main>
+    </div>
   </body>
 </html>

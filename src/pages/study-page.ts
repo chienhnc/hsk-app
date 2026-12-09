@@ -1,4 +1,5 @@
 // Flashcard session with FSRS grading. Keys: Space = show answer, 1–4 = grade.
+import { icons } from "../icons";
 import { api, type CardKind, type StudyItem } from "../api";
 import { renderLevelPicker } from "../components/level-picker";
 import { $, errorBox, esc } from "../dom";
@@ -52,7 +53,7 @@ async function runSession(host: HTMLElement, sel: Selection, kind: CardKind) {
     if (!item) {
       setKey(null);
       host.innerHTML = queue.length || done
-        ? `<div class="flash done"><p>🎉 Xong! Hôm nay đã học ${done} lượt.</p><a href="#/stats">Xem thống kê</a></div>`
+        ? `<div class="flash done"><div class="done-icon">${icons.check(28)}</div><p>Xong! Hôm nay đã học ${done} lượt.</p><a class="btn" href="#/stats">${icons.stats(17)} Xem thống kê</a></div>`
         : `<div class="flash done"><p>Không còn thẻ nào cần học ở cấp này hôm nay.</p>
            <p class="muted">Có thể tăng số từ mới mỗi ngày ở trang Thống kê, hoặc chọn cấp khác.</p></div>`;
       return;

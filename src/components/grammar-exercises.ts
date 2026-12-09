@@ -1,5 +1,6 @@
 // Runs a grammar point's exercises one by one; resolves with how many were right on the first try.
 import { $, esc } from "../dom";
+import { icons } from "../icons";
 import type { GrammarExercise } from "../grammar-data";
 
 function shuffled<T>(a: T[]): T[] {
@@ -14,7 +15,7 @@ function shuffled<T>(a: T[]): T[] {
 function runOne(host: HTMLElement, ex: GrammarExercise, n: number, total: number): Promise<boolean> {
   return new Promise((resolve) => {
     const feedback = (ok: boolean) => {
-      $(".ex-feedback", host)!.innerHTML = `<p class="${ok ? "ok" : "error"}">${ok ? "✅ Đúng!" : "❌ Chưa đúng."} ${esc(ex.explain_vi)}</p>
+      $(".ex-feedback", host)!.innerHTML = `<div class="feedback-box ${ok ? "ok" : "error"}">${ok ? icons.check(18) + " Đúng!" : icons.xCircle(18) + " Chưa đúng."} ${esc(ex.explain_vi)}</div>
         ${ok ? "" : `<p>Đáp án: <b class="hz-mid">${esc(ex.type === "choice" ? ex.options[ex.answer] : ex.answer)}</b></p>`}
         <button class="primary" id="ex-next">Tiếp →</button>`;
       $("#ex-next", host)!.onclick = () => resolve(ok);
