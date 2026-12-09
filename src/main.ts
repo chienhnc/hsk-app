@@ -9,6 +9,7 @@ import { statsPage } from "./pages/stats-page";
 import { studyPage } from "./pages/study-page";
 import { wordListPage } from "./pages/word-list-page";
 import { writingPage } from "./pages/writing-page";
+import { checkForUpdate } from "./update-check";
 
 type Page = (view: HTMLElement) => void | Promise<void>;
 
@@ -68,4 +69,13 @@ window.addEventListener("hashchange", render);
 window.addEventListener("DOMContentLoaded", () => {
   initShell();
   render();
+  // Quiet startup check: only reveals the sidebar badge; offline or errors are ignored.
+  checkForUpdate()
+    .then((u) => {
+      const badge = document.getElementById("update-badge");
+      if (!u.newer || !badge) return;
+      badge.querySelector("span")!.textContent = `Có bản mới ${u.latest}`;
+      badge.hidden = false;
+    })
+    .catch(() => {});
 });

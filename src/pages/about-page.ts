@@ -1,7 +1,10 @@
 // Backup/restore of study progress, data sources and licenses.
 import { invoke } from "@tauri-apps/api/core";
 import { open, save } from "@tauri-apps/plugin-dialog";
+import { getVersion } from "@tauri-apps/api/app";
 import { $, errorBox, esc } from "../dom";
+import { icons } from "../icons";
+import { checkForUpdate, downloadUpdate, RELEASES_PAGE } from "../update-check";
 
 const FILTER = [{ name: "Dữ liệu Học HSK", extensions: ["sqlite3"] }];
 
@@ -15,6 +18,13 @@ export function aboutPage(view: HTMLElement) {
     </div>
     <div id="msg"></div>
 
+    <h2>Cập nhật</h2>
+    <p class="muted">Phiên bản đang dùng: <b id="cur-ver">…</b>. Bản mới được tải từ trang GitHub của ứng dụng; tiến độ học được giữ nguyên khi cài đè.</p>
+    <div class="picker">
+      <button class="primary" id="check-update">${icons.download(17)} Kiểm tra cập nhật</button>
+    </div>
+    <div id="update-msg"></div>
+
     <h2>Giới thiệu</h2>
     <p>Học HSK: học từ vựng, ngữ pháp và ôn thi HSK, chạy hoàn toàn không cần mạng.</p>
     <h3>Nguồn dữ liệu và giấy phép</h3>
@@ -27,6 +37,29 @@ export function aboutPage(view: HTMLElement) {
     </ul>
     <p class="muted">Chi tiết: file THIRD-PARTY-LICENSES.md đi kèm mã nguồn.</p>`;
   const msg = $("#msg", view)!;
+  getVersion().then((v) => ($("#cur-ver", view)!.textContent = v));
+
+  $("#check-update", view)!.onclick = async () => {
+    const out = $("#update-msg", view)!;
+    const btn = $<HTMLButtonElement>("#check-update", view)!;
+    btn.disabled = true;
+    out.innerHTML = `<p class="muted">Đang kiểm tra…</p>`;
+    try {
+      const u = await checkForUpdate();
+      if (!u.newer) {
+        out.innerHTML = `<div class="feedback-box ok">${icons.check(18)} Đang dùng bản mới nhất (${esc(u.current)}).</div>`;
+        return;
+      }
+      out.innerHTML = `<div class="feedback-box ok">${icons.download(18)} Có bản mới ${esc(u.latest)} (đang dùng ${esc(u.current)}).</div>
+        <button class="primary" id="get-update">${icons.download(17)} Tải bản ${esc(u.latest)}</button>
+        <p class="muted">Tải xong, đóng ứng dụng rồi chạy file vừa tải để cài đè.</p>`;
+      $("#get-update", view)!.onclick = () => downloadUpdate(u);
+    } catch (e) {
+      out.innerHTML = errorBox(e) + `<p class="muted">Kiểm tra kết nối mạng, hoặc mở ${esc(RELEASES_PAGE)} để tải thủ công.</p>`;
+    } finally {
+      btn.disabled = false;
+    }
+  };
 
   $("#export", view)!.onclick = async () => {
     const date = new Date().toISOString().slice(0, 10);

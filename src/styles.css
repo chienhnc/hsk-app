@@ -1258,3 +1258,12 @@ a.btn.primary:hover {
 .hanzi-hero {
   text-align: center;
 }
+
+[hidden] {
+  display: none !important;
+}
+.sidebar a.update-badge {
+  background: var(--jade-soft);
+  color: var(--jade);
+  font-weight: 600;
+}
