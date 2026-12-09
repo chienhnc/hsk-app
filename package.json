@@ -1,0 +1,25 @@
+{
+  "name": "hsk-app",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run strokes && tsc && vite build",
+    "preview": "vite preview",
+    "tauri": "tauri",
+    "strokes": "node scripts/copy-hanzi-stroke-data.mjs"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2",
+    "@tauri-apps/plugin-dialog": "^2.9.0",
+    "@tauri-apps/plugin-opener": "^2",
+    "hanzi-writer": "^3.7.3",
+    "hanzi-writer-data": "^2.0.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "typescript": "~6.0.3",
+    "vite": "^8.0.16"
+  }
+}

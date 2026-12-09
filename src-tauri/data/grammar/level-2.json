@@ -1,0 +1,1568 @@
+[
+ {
+  "id": "L2-01",
+  "level": 2,
+  "title": "Kinh nghiệm với 过",
+  "pattern": "Động từ + 过 + tân ngữ",
+  "explain_vi": "过 đặt sau động từ để nói đã từng làm gì, nhấn mạnh trải nghiệm trong quá khứ. Phủ định dùng 没(有) + động từ + 过, không bỏ 过. Đừng nhầm với 了: 了 nói việc đã xảy ra, 过 nói từng có kinh nghiệm.",
+  "examples": [
+   {
+    "zh": "我去过北京。",
+    "pinyin": "Wǒ qùguo Běijīng.",
+    "vi": "Tôi đã từng đến Bắc Kinh."
+   },
+   {
+    "zh": "他没吃过饺子。",
+    "pinyin": "Tā méi chīguo jiǎozi.",
+    "vi": "Anh ấy chưa từng ăn sủi cảo."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "我吃___北京烤鸭。",
+    "options": [
+     "过",
+     "着",
+     "的",
+     "得"
+    ],
+    "answer": 0,
+    "explain_vi": "Nói đã từng ăn thì dùng 过 sau động từ."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "中国",
+     "我",
+     "去过"
+    ],
+    "answer": "我去过中国",
+    "explain_vi": "Chủ ngữ + động từ + 过 + tân ngữ."
+   }
+  ]
+ },
+ {
+  "id": "L2-02",
+  "level": 2,
+  "title": "Câu hỏi 有没有...过",
+  "pattern": "Chủ ngữ + 有没有 + động từ + 过 + tân ngữ?",
+  "explain_vi": "Dùng để hỏi người khác đã từng làm gì chưa. Có thể trả lời ngắn: 有 hoặc 没有. Chú ý 过 vẫn phải đứng sau động từ chính, không đứng sau 有没有.",
+  "examples": [
+   {
+    "zh": "你有没有喝过中国茶？",
+    "pinyin": "Nǐ yǒu méiyǒu hēguo Zhōngguó chá?",
+    "vi": "Bạn đã từng uống trà Trung Quốc chưa?"
+   },
+   {
+    "zh": "我没有看过这个电影。",
+    "pinyin": "Wǒ méiyǒu kànguo zhège diànyǐng.",
+    "vi": "Tôi chưa từng xem bộ phim này."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "你有没有___这本书？",
+    "options": [
+     "看着",
+     "看得",
+     "看了",
+     "看过"
+    ],
+    "answer": 3,
+    "explain_vi": "有没有 đi với động từ + 过 để hỏi kinh nghiệm."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "你",
+     "坐过",
+     "有没有",
+     "飞机"
+    ],
+    "answer": "你有没有坐过飞机",
+    "explain_vi": "有没有 đứng trước động từ + 过."
+   }
+  ]
+ },
+ {
+  "id": "L2-03",
+  "level": 2,
+  "title": "Trạng thái kéo dài với 着",
+  "pattern": "Động từ + 着 (+ tân ngữ)",
+  "explain_vi": "着 đặt sau động từ để diễn tả trạng thái đang duy trì, như mở, đóng, ngồi, đứng, mặc. Tiếng Việt thường dịch là 'đang' hoặc 'đang ở trạng thái'. Phủ định dùng 没 + động từ + 着.",
+  "examples": [
+   {
+    "zh": "门开着。",
+    "pinyin": "Mén kāizhe.",
+    "vi": "Cửa đang mở."
+   },
+   {
+    "zh": "他穿着红衣服。",
+    "pinyin": "Tā chuānzhe hóng yīfu.",
+    "vi": "Anh ấy đang mặc áo đỏ."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "窗户开___，很冷。",
+    "options": [
+     "过",
+     "了",
+     "着",
+     "得"
+    ],
+    "answer": 2,
+    "explain_vi": "Cửa sổ ở trạng thái mở, dùng 着."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "墙上",
+     "着",
+     "一张地图",
+     "挂"
+    ],
+    "answer": "墙上挂着一张地图",
+    "explain_vi": "Trên tường treo (trạng thái) một tấm bản đồ: nơi chốn + động từ着 + vật."
+   }
+  ]
+ },
+ {
+  "id": "L2-04",
+  "level": 2,
+  "title": "Đang làm gì: 正在...呢",
+  "pattern": "Chủ ngữ + (正)在 + động từ + tân ngữ + (呢)",
+  "explain_vi": "正在, 在, 正 đều diễn tả hành động đang diễn ra. Cuối câu có thể thêm 呢 cho tự nhiên. Không dùng 在 với động từ trạng thái như 是, 有.",
+  "examples": [
+   {
+    "zh": "他正在看电视呢。",
+    "pinyin": "Tā zhèngzài kàn diànshì ne.",
+    "vi": "Anh ấy đang xem tivi."
+   },
+   {
+    "zh": "我在给妈妈打电话。",
+    "pinyin": "Wǒ zài gěi māma dǎ diànhuà.",
+    "vi": "Tôi đang gọi điện cho mẹ."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "你别说话，孩子___睡觉呢。",
+    "options": [
+     "了",
+     "着",
+     "过",
+     "正在"
+    ],
+    "answer": 3,
+    "explain_vi": "正在...呢 diễn tả hành động đang xảy ra."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "她",
+     "正在",
+     "呢",
+     "做饭"
+    ],
+    "answer": "她正在做饭呢",
+    "explain_vi": "Chủ ngữ + 正在 + động từ + tân ngữ + 呢."
+   }
+  ]
+ },
+ {
+  "id": "L2-05",
+  "level": 2,
+  "title": "So sánh bằng 比",
+  "pattern": "A + 比 + B + tính từ",
+  "explain_vi": "Dùng 比 để nói A hơn B về mặt nào đó. Tính từ đứng cuối, không thêm 很 hay 非常 trước tính từ. Người Việt hay nói nhầm thành 'A rất 比 B'.",
+  "examples": [
+   {
+    "zh": "今天比昨天热。",
+    "pinyin": "Jīntiān bǐ zuótiān rè.",
+    "vi": "Hôm nay nóng hơn hôm qua."
+   },
+   {
+    "zh": "我哥哥比我高。",
+    "pinyin": "Wǒ gēge bǐ wǒ gāo.",
+    "vi": "Anh trai tôi cao hơn tôi."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "这个杯子___那个贵。",
+    "options": [
+     "很",
+     "比",
+     "和",
+     "跟"
+    ],
+    "answer": 1,
+    "explain_vi": "A 比 B + tính từ là cấu trúc so sánh hơn."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "比",
+     "我",
+     "她",
+     "大",
+     "三岁"
+    ],
+    "answer": "她比我大三岁",
+    "explain_vi": "Lượng chênh lệch đặt sau tính từ."
+   }
+  ]
+ },
+ {
+  "id": "L2-06",
+  "level": 2,
+  "title": "So sánh hơn với 更 và 最",
+  "pattern": "A + 更 + tính từ / A + 最 + tính từ",
+  "explain_vi": "更 nghĩa là 'hơn nữa', 最 nghĩa là 'nhất'. Cả hai đứng trước tính từ. Thường dùng 更 sau khi đã có sự so sánh: A 比 B 更...",
+  "examples": [
+   {
+    "zh": "北京的冬天比河内更冷。",
+    "pinyin": "Běijīng de dōngtiān bǐ Hénèi gèng lěng.",
+    "vi": "Mùa đông ở Bắc Kinh lạnh hơn cả Hà Nội."
+   },
+   {
+    "zh": "我最喜欢吃面条。",
+    "pinyin": "Wǒ zuì xǐhuan chī miàntiáo.",
+    "vi": "Tôi thích ăn mì nhất."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "我们班里，她的汉语___好。",
+    "options": [
+     "比",
+     "更",
+     "没",
+     "最"
+    ],
+    "answer": 3,
+    "explain_vi": "Trong lớp, tốt nhất thì dùng 最."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "更",
+     "弟弟",
+     "哥哥",
+     "比",
+     "高"
+    ],
+    "answer": "弟弟比哥哥更高",
+    "explain_vi": "A 比 B 更 + tính từ."
+   }
+  ]
+ },
+ {
+  "id": "L2-07",
+  "level": 2,
+  "title": "So sánh không bằng: 没有",
+  "pattern": "A + 没有 + B + (这么/那么) + tính từ",
+  "explain_vi": "Dùng để nói A không bằng B. Đây là dạng phủ định của so sánh bằng: A 没有 B + tính từ. Đừng dùng 不比 với nghĩa 'không bằng', vì 不比 có nghĩa khác.",
+  "examples": [
+   {
+    "zh": "今天没有昨天冷。",
+    "pinyin": "Jīntiān méiyǒu zuótiān lěng.",
+    "vi": "Hôm nay không lạnh bằng hôm qua."
+   },
+   {
+    "zh": "我的房间没有你的大。",
+    "pinyin": "Wǒ de fángjiān méiyǒu nǐ de dà.",
+    "vi": "Phòng của tôi không rộng bằng phòng của bạn."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "这家店的菜___那家好吃。",
+    "options": [
+     "比",
+     "更",
+     "没有",
+     "最"
+    ],
+    "answer": 2,
+    "explain_vi": "Ý 'không ngon bằng' thì dùng 没有."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "没有",
+     "高",
+     "我",
+     "哥哥",
+     "他"
+    ],
+    "answer": "他没有我哥哥高",
+    "explain_vi": "A + 没有 + B + tính từ."
+   }
+  ]
+ },
+ {
+  "id": "L2-08",
+  "level": 2,
+  "title": "Giống nhau: 跟...一样",
+  "pattern": "A + 跟 + B + 一样 (+ tính từ)",
+  "explain_vi": "Dùng để nói A giống B hoặc bằng B. Phủ định đặt 不 trước 一样: 跟...不一样. Có thể thêm tính từ sau 一样 để nói giống ở điểm nào.",
+  "examples": [
+   {
+    "zh": "我的手机跟你的一样。",
+    "pinyin": "Wǒ de shǒujī gēn nǐ de yíyàng.",
+    "vi": "Điện thoại của tôi giống của bạn."
+   },
+   {
+    "zh": "他跟他爸爸一样高。",
+    "pinyin": "Tā gēn tā bàba yíyàng gāo.",
+    "vi": "Anh ấy cao bằng bố anh ấy."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "这件衣服跟那件___。",
+    "options": [
+     "很",
+     "一样",
+     "比",
+     "更"
+    ],
+    "answer": 1,
+    "explain_vi": "跟...一样 diễn tả giống nhau."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "不一样",
+     "跟",
+     "我的想法",
+     "他的"
+    ],
+    "answer": "我的想法跟他的不一样",
+    "explain_vi": "A 跟 B 不一样 để nói khác nhau."
+   }
+  ]
+ },
+ {
+  "id": "L2-09",
+  "level": 2,
+  "title": "Sắp xảy ra: 要...了",
+  "pattern": "Chủ ngữ + 要 + động từ + 了",
+  "explain_vi": "要...了 nói việc sắp xảy ra. Có thể dùng 快要...了 hoặc 就要...了; phía trước 就要 có thể thêm mốc thời gian cụ thể, còn 快要 thì không.",
+  "examples": [
+   {
+    "zh": "火车要开了。",
+    "pinyin": "Huǒchē yào kāi le.",
+    "vi": "Tàu sắp chạy rồi."
+   },
+   {
+    "zh": "快要下雨了。",
+    "pinyin": "Kuài yào xiàyǔ le.",
+    "vi": "Sắp mưa rồi."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "天黑了，我们___回家了。",
+    "options": [
+     "要",
+     "着",
+     "过",
+     "得"
+    ],
+    "answer": 0,
+    "explain_vi": "要...了 diễn tả việc sắp xảy ra."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "了",
+     "就要",
+     "明天",
+     "放假"
+    ],
+    "answer": "明天就要放假了",
+    "explain_vi": "Mốc thời gian + 就要 + động từ + 了."
+   }
+  ]
+ },
+ {
+  "id": "L2-10",
+  "level": 2,
+  "title": "一点儿 và 有点儿",
+  "pattern": "有点儿 + tính từ / tính từ + 一点儿",
+  "explain_vi": "有点儿 đứng trước tính từ, thường mang ý hơi tiêu cực ('hơi... một chút'). 一点儿 đứng sau tính từ hoặc trước danh từ, chỉ số lượng ít. Ví dụ: 有点儿贵 (hơi đắt), 便宜一点儿 (rẻ chút).",
+  "examples": [
+   {
+    "zh": "这件衣服有点儿贵。",
+    "pinyin": "Zhè jiàn yīfu yǒudiǎnr guì.",
+    "vi": "Cái áo này hơi đắt."
+   },
+   {
+    "zh": "请你说慢一点儿。",
+    "pinyin": "Qǐng nǐ shuō màn yìdiǎnr.",
+    "vi": "Xin bạn nói chậm một chút."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "今天我___累，想早点儿睡。",
+    "options": [
+     "一点儿",
+     "有点儿",
+     "点儿",
+     "一下"
+    ],
+    "answer": 1,
+    "explain_vi": "有点儿 đứng trước tính từ 累."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "能不能",
+     "一点儿",
+     "便宜",
+     "你",
+     "再"
+    ],
+    "answer": "你能不能再便宜一点儿",
+    "explain_vi": "Tính từ + 一点儿 dùng để đề nghị."
+   }
+  ]
+ },
+ {
+  "id": "L2-11",
+  "level": 2,
+  "title": "Động từ lặp lại",
+  "pattern": "Động từ + động từ / Động từ + 一下",
+  "explain_vi": "Lặp lại động từ hoặc thêm 一下 làm hành động nhẹ nhàng, ngắn, thử xem. Động từ một âm tiết lặp đơn giản: 看看, 听听. Thường dùng khi đề nghị hoặc nói về điều sẽ làm.",
+  "examples": [
+   {
+    "zh": "你看看这个。",
+    "pinyin": "Nǐ kànkan zhège.",
+    "vi": "Bạn xem thử cái này đi."
+   },
+   {
+    "zh": "我想休息休息。",
+    "pinyin": "Wǒ xiǎng xiūxi xiūxi.",
+    "vi": "Tôi muốn nghỉ ngơi một chút."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "这个菜很好吃，你___。",
+    "options": [
+     "尝尝",
+     "尝过了",
+     "尝着",
+     "尝得"
+    ],
+    "answer": 0,
+    "explain_vi": "Lặp lại động từ để đề nghị làm thử."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "想",
+     "出去",
+     "我",
+     "走走"
+    ],
+    "answer": "我想出去走走",
+    "explain_vi": "想 + động từ lặp lại."
+   }
+  ]
+ },
+ {
+  "id": "L2-12",
+  "level": 2,
+  "title": "Đã ... rồi: 已经...了",
+  "pattern": "Chủ ngữ + 已经 + động từ + 了",
+  "explain_vi": "已经 nhấn mạnh hành động hoặc trạng thái đã hoàn thành hoặc đạt đến. Thường đi kèm 了 ở cuối câu. 已经 đứng trước động từ, sau chủ ngữ.",
+  "examples": [
+   {
+    "zh": "我已经吃饭了。",
+    "pinyin": "Wǒ yǐjīng chīfàn le.",
+    "vi": "Tôi đã ăn cơm rồi."
+   },
+   {
+    "zh": "已经十二点了。",
+    "pinyin": "Yǐjīng shí'èr diǎn le.",
+    "vi": "Đã mười hai giờ rồi."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "你看，雨___停了。",
+    "options": [
+     "已经",
+     "正在",
+     "一边",
+     "一直"
+    ],
+    "answer": 0,
+    "explain_vi": "Mưa đã tạnh rồi, dùng 已经...了."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "写完",
+     "作业",
+     "已经",
+     "我",
+     "了"
+    ],
+    "answer": "我已经写完作业了",
+    "explain_vi": "Chủ ngữ + 已经 + động từ + tân ngữ + 了."
+   }
+  ]
+ },
+ {
+  "id": "L2-13",
+  "level": 2,
+  "title": "Vừa mới: 刚",
+  "pattern": "Chủ ngữ + 刚 + động từ",
+  "explain_vi": "刚 nghĩa là 'vừa mới', đứng trước động từ và sau chủ ngữ. Khác 刚才: 刚才 là danh từ chỉ thời gian ('lúc nãy'), có thể đứng đầu câu.",
+  "examples": [
+   {
+    "zh": "我刚到家。",
+    "pinyin": "Wǒ gāng dào jiā.",
+    "vi": "Tôi vừa về đến nhà."
+   },
+   {
+    "zh": "他刚学汉语。",
+    "pinyin": "Tā gāng xué Hànyǔ.",
+    "vi": "Anh ấy vừa mới học tiếng Trung."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "我___起床，还没吃早饭。",
+    "options": [
+     "刚",
+     "正在",
+     "已经",
+     "要"
+    ],
+    "answer": 0,
+    "explain_vi": "Vừa mới thức dậy thì dùng 刚."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "下班",
+     "刚",
+     "他",
+     "吗"
+    ],
+    "answer": "他刚下班吗",
+    "explain_vi": "Chủ ngữ + 刚 + động từ, thêm 吗 cuối câu."
+   }
+  ]
+ },
+ {
+  "id": "L2-14",
+  "level": 2,
+  "title": "Câu hỏi lựa chọn 还是",
+  "pattern": "A 还是 B?",
+  "explain_vi": "还是 dùng trong câu hỏi để hỏi chọn một trong hai hay nhiều khả năng. Còn trong câu trần thuật (khẳng định) thì dùng 或者. Đừng dùng 吗 trong câu có 还是.",
+  "examples": [
+   {
+    "zh": "你喝茶还是喝咖啡？",
+    "pinyin": "Nǐ hē chá háishi hē kāfēi?",
+    "vi": "Bạn uống trà hay cà phê?"
+   },
+   {
+    "zh": "我们坐地铁还是打车？",
+    "pinyin": "Wǒmen zuò dìtiě háishi dǎchē?",
+    "vi": "Chúng ta đi tàu điện ngầm hay bắt taxi?"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "你想吃米饭___面条？",
+    "options": [
+     "或者",
+     "和",
+     "还是",
+     "也"
+    ],
+    "answer": 2,
+    "explain_vi": "Câu hỏi lựa chọn dùng 还是."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "还是",
+     "我去",
+     "你去"
+    ],
+    "answer": "你去还是我去",
+    "explain_vi": "还是 nối hai lựa chọn trong câu hỏi."
+   }
+  ]
+ },
+ {
+  "id": "L2-15",
+  "level": 2,
+  "title": "Hoặc là: 或者",
+  "pattern": "A 或者 B",
+  "explain_vi": "或者 dùng trong câu trần thuật, nghĩa là 'hoặc'. Khác 还是 dùng trong câu hỏi. Có thể dùng để đưa ra nhiều lựa chọn khả thi.",
+  "examples": [
+   {
+    "zh": "你可以喝茶或者咖啡。",
+    "pinyin": "Nǐ kěyǐ hē chá huòzhě kāfēi.",
+    "vi": "Bạn có thể uống trà hoặc cà phê."
+   },
+   {
+    "zh": "明天或者后天，我去你家。",
+    "pinyin": "Míngtiān huòzhě hòutiān, wǒ qù nǐ jiā.",
+    "vi": "Ngày mai hoặc ngày kia, tôi đến nhà bạn."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "周末我想看电影___睡觉。",
+    "options": [
+     "还是",
+     "吗",
+     "或者",
+     "呢"
+    ],
+    "answer": 2,
+    "explain_vi": "Câu trần thuật dùng 或者."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "或者",
+     "坐飞机",
+     "坐火车",
+     "去",
+     "可以"
+    ],
+    "answer": "可以坐飞机或者坐火车去",
+    "explain_vi": "可以 + A 或者 B + 去."
+   }
+  ]
+ },
+ {
+  "id": "L2-16",
+  "level": 2,
+  "title": "Nhân quả: 因为...所以...",
+  "pattern": "因为 + nguyên nhân，所以 + kết quả",
+  "explain_vi": "因为 nêu nguyên nhân, 所以 nêu kết quả. Tiếng Việt cũng hay dùng cặp 'vì... nên...'. Trong tiếng Trung có thể dùng cả hai từ cùng lúc, khác tiếng Việt nhiều người chỉ dùng một.",
+  "examples": [
+   {
+    "zh": "因为下雨，所以我没去。",
+    "pinyin": "Yīnwèi xiàyǔ, suǒyǐ wǒ méi qù.",
+    "vi": "Vì trời mưa nên tôi không đi."
+   },
+   {
+    "zh": "因为他病了，所以没来上课。",
+    "pinyin": "Yīnwèi tā bìng le, suǒyǐ méi lái shàngkè.",
+    "vi": "Vì anh ấy bị ốm nên không đến lớp."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "因为太累了，___我想早点儿睡觉。",
+    "options": [
+     "但是",
+     "所以",
+     "还是",
+     "而且"
+    ],
+    "answer": 1,
+    "explain_vi": "所以 dẫn ra kết quả của nguyên nhân."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "所以",
+     "因为",
+     "我",
+     "很忙",
+     "没去"
+    ],
+    "answer": "因为很忙所以我没去",
+    "explain_vi": "Vế nguyên nhân (因为) đứng trước vế kết quả (所以)."
+   }
+  ]
+ },
+ {
+  "id": "L2-17",
+  "level": 2,
+  "title": "Tuy... nhưng: 虽然...但是...",
+  "pattern": "虽然 + vế 1，但是 + vế 2",
+  "explain_vi": "虽然 nêu một sự thật, 但是 (hoặc 可是) nêu ý trái ngược. Trong tiếng Trung, vế sau thường giữ 但是 hoặc 可是, không nên bỏ như tiếng Việt đôi khi bỏ 'nhưng'.",
+  "examples": [
+   {
+    "zh": "虽然很冷，但是他还是出去了。",
+    "pinyin": "Suīrán hěn lěng, dànshì tā háishi chūqù le.",
+    "vi": "Tuy rất lạnh nhưng anh ấy vẫn ra ngoài."
+   },
+   {
+    "zh": "虽然这个菜很贵，但是很好吃。",
+    "pinyin": "Suīrán zhège cài hěn guì, dànshì hěn hǎochī.",
+    "vi": "Tuy món này đắt nhưng rất ngon."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "虽然汉字很难，___我很喜欢学。",
+    "options": [
+     "所以",
+     "因为",
+     "但是",
+     "如果"
+    ],
+    "answer": 2,
+    "explain_vi": "Ý trái ngược thì dùng 但是."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "但是",
+     "虽然",
+     "很小",
+     "房子",
+     "很舒服"
+    ],
+    "answer": "虽然房子很小但是很舒服",
+    "explain_vi": "虽然 + vế 1 + 但是 + vế 2."
+   }
+  ]
+ },
+ {
+  "id": "L2-18",
+  "level": 2,
+  "title": "Giả thiết: 如果...就...",
+  "pattern": "如果 + điều kiện，(那么) 就 + kết quả",
+  "explain_vi": "如果 nêu giả thiết, 就 đứng trước động từ ở vế sau để nêu kết quả. 就 phải đứng sau chủ ngữ của vế sau, trước động từ.",
+  "examples": [
+   {
+    "zh": "如果明天下雨，我就不去了。",
+    "pinyin": "Rúguǒ míngtiān xiàyǔ, wǒ jiù bú qù le.",
+    "vi": "Nếu ngày mai mưa thì tôi sẽ không đi."
+   },
+   {
+    "zh": "如果你有时间，就来我家玩。",
+    "pinyin": "Rúguǒ nǐ yǒu shíjiān, jiù lái wǒ jiā wán.",
+    "vi": "Nếu bạn rảnh thì đến nhà tôi chơi."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "如果你累了，___休息一下吧。",
+    "options": [
+     "就",
+     "才",
+     "但是",
+     "所以"
+    ],
+    "answer": 0,
+    "explain_vi": "如果...就... nêu kết quả theo giả thiết."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "就",
+     "如果",
+     "买",
+     "便宜",
+     "我",
+     "这个"
+    ],
+    "answer": "如果这个便宜我就买",
+    "explain_vi": "如果 + giả thiết + chủ ngữ + 就 + động từ."
+   }
+  ]
+ },
+ {
+  "id": "L2-19",
+  "level": 2,
+  "title": "Vừa... vừa... (hành động): 一边...一边...",
+  "pattern": "Chủ ngữ + 一边 + động từ 1 + 一边 + động từ 2",
+  "explain_vi": "Diễn tả hai hành động diễn ra cùng lúc, cùng một chủ ngữ. Chỉ dùng với động từ, không dùng với tính từ. Khác với 又...又... dùng cho tính từ hoặc tính chất.",
+  "examples": [
+   {
+    "zh": "他一边吃饭一边看手机。",
+    "pinyin": "Tā yìbiān chīfàn yìbiān kàn shǒujī.",
+    "vi": "Anh ấy vừa ăn cơm vừa xem điện thoại."
+   },
+   {
+    "zh": "我们一边走一边聊天。",
+    "pinyin": "Wǒmen yìbiān zǒu yìbiān liáotiān.",
+    "vi": "Chúng tôi vừa đi vừa trò chuyện."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "妈妈一边做饭，___听音乐。",
+    "options": [
+     "还是",
+     "一边",
+     "又",
+     "就"
+    ],
+    "answer": 1,
+    "explain_vi": "Hai hành động đồng thời dùng 一边...一边."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "一边",
+     "一边",
+     "我",
+     "唱歌",
+     "洗澡"
+    ],
+    "answer": "我一边洗澡一边唱歌",
+    "explain_vi": "Chủ ngữ + 一边 + động từ + 一边 + động từ.",
+    "alt": [
+     "我一边唱歌一边洗澡"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "L2-20",
+  "level": 2,
+  "title": "Vừa... vừa... (tính chất): 又...又...",
+  "pattern": "Chủ ngữ + 又 + tính từ 1 + 又 + tính từ 2",
+  "explain_vi": "又...又... nối hai tính từ hoặc hai tính chất cùng có ở một sự vật. Hai tính từ cùng chiều (cùng tốt hoặc cùng xấu). Khác 一边...一边... dùng cho hành động.",
+  "examples": [
+   {
+    "zh": "这个苹果又大又甜。",
+    "pinyin": "Zhège píngguǒ yòu dà yòu tián.",
+    "vi": "Quả táo này vừa to vừa ngọt."
+   },
+   {
+    "zh": "她又高又漂亮。",
+    "pinyin": "Tā yòu gāo yòu piàoliang.",
+    "vi": "Cô ấy vừa cao vừa xinh."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "这家饭店的菜又便宜___好吃。",
+    "options": [
+     "还",
+     "也",
+     "又",
+     "就"
+    ],
+    "answer": 2,
+    "explain_vi": "Cấu trúc 又...又... nối hai tính từ."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "又",
+     "又",
+     "便宜",
+     "东西",
+     "这些",
+     "好"
+    ],
+    "answer": "这些东西又好又便宜",
+    "explain_vi": "Chủ ngữ + 又 + tính từ + 又 + tính từ.",
+    "alt": [
+     "这些东西又便宜又好"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "L2-21",
+  "level": 2,
+  "title": "Trước rồi sau: 先...再...",
+  "pattern": "先 + động từ 1，再 + động từ 2",
+  "explain_vi": "先 nghĩa là 'trước', 再 nghĩa là 'sau đó'. Dùng để nói thứ tự hai việc sẽ làm. Với việc đã làm rồi thì dùng 先...然后... hoặc 先...就...",
+  "examples": [
+   {
+    "zh": "你先洗手，再吃饭。",
+    "pinyin": "Nǐ xiān xǐ shǒu, zài chīfàn.",
+    "vi": "Bạn rửa tay trước, rồi hãy ăn cơm."
+   },
+   {
+    "zh": "我想先回家，再去商店。",
+    "pinyin": "Wǒ xiǎng xiān huí jiā, zài qù shāngdiàn.",
+    "vi": "Tôi muốn về nhà trước, rồi mới đến cửa hàng."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "我们先吃饭，___看电影。",
+    "options": [
+     "又",
+     "再",
+     "也",
+     "就是"
+    ],
+    "answer": 1,
+    "explain_vi": "先...再... nêu thứ tự hai việc sẽ làm."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "再",
+     "先",
+     "写作业",
+     "玩",
+     "你"
+    ],
+    "answer": "你先写作业再玩",
+    "explain_vi": "先 + việc trước + 再 + việc sau."
+   }
+  ]
+ },
+ {
+  "id": "L2-22",
+  "level": 2,
+  "title": "Vừa... là...: 一...就...",
+  "pattern": "一 + động từ 1 + 就 + động từ 2",
+  "explain_vi": "Diễn tả việc thứ hai xảy ra ngay khi việc thứ nhất xảy ra, tương đương 'hễ... là...' hoặc 'vừa... đã...'. 就 đứng trước động từ thứ hai.",
+  "examples": [
+   {
+    "zh": "他一回家就睡觉。",
+    "pinyin": "Tā yì huí jiā jiù shuìjiào.",
+    "vi": "Anh ấy hễ về nhà là đi ngủ."
+   },
+   {
+    "zh": "我一看就明白了。",
+    "pinyin": "Wǒ yí kàn jiù míngbai le.",
+    "vi": "Tôi vừa nhìn là hiểu ngay."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "他一上车___睡着了。",
+    "options": [
+     "才",
+     "就",
+     "又",
+     "还"
+    ],
+    "answer": 1,
+    "explain_vi": "一...就... nối hai việc xảy ra liền nhau."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "一",
+     "就",
+     "下课",
+     "我",
+     "吃饭",
+     "去"
+    ],
+    "answer": "我一下课就去吃饭",
+    "explain_vi": "Chủ ngữ + 一 + động từ + 就 + động từ."
+   }
+  ]
+ },
+ {
+  "id": "L2-23",
+  "level": 2,
+  "title": "Sớm: 就",
+  "pattern": "Chủ ngữ + thời gian + 就 + động từ",
+  "explain_vi": "就 đặt sau mốc thời gian cho thấy việc xảy ra sớm, nhanh hoặc dễ dàng hơn mong đợi. Trong câu này 了 thường đi cuối câu. Đối lập với 才 (muộn).",
+  "examples": [
+   {
+    "zh": "他六点就起床了。",
+    "pinyin": "Tā liù diǎn jiù qǐchuáng le.",
+    "vi": "Anh ấy sáu giờ đã dậy rồi."
+   },
+   {
+    "zh": "我十分钟就到了。",
+    "pinyin": "Wǒ shí fēnzhōng jiù dào le.",
+    "vi": "Tôi chỉ mười phút là đến."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "她七点___到学校了。",
+    "options": [
+     "才",
+     "就",
+     "再",
+     "还"
+    ],
+    "answer": 1,
+    "explain_vi": "Ý đến sớm, dùng 就."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "就",
+     "他",
+     "三点",
+     "到了"
+    ],
+    "answer": "他三点就到了",
+    "explain_vi": "Chủ ngữ + giờ + 就 + động từ + 了."
+   }
+  ]
+ },
+ {
+  "id": "L2-24",
+  "level": 2,
+  "title": "Muộn: 才",
+  "pattern": "Chủ ngữ + thời gian + 才 + động từ",
+  "explain_vi": "才 đặt sau mốc thời gian cho thấy việc xảy ra muộn, chậm hoặc khó khăn hơn mong đợi. Cuối câu thường không có 了. Đối lập với 就.",
+  "examples": [
+   {
+    "zh": "他十点才起床。",
+    "pinyin": "Tā shí diǎn cái qǐchuáng.",
+    "vi": "Mười giờ anh ấy mới dậy."
+   },
+   {
+    "zh": "我走了一个小时才到。",
+    "pinyin": "Wǒ zǒule yí ge xiǎoshí cái dào.",
+    "vi": "Tôi đi một tiếng mới đến."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "晚上十二点他___回家。",
+    "options": [
+     "就",
+     "又",
+     "才",
+     "再"
+    ],
+    "answer": 2,
+    "explain_vi": "Về nhà muộn, dùng 才."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "才",
+     "她",
+     "八点",
+     "来",
+     "上班"
+    ],
+    "answer": "她八点才来上班",
+    "explain_vi": "Chủ ngữ + giờ + 才 + động từ."
+   }
+  ]
+ },
+ {
+  "id": "L2-25",
+  "level": 2,
+  "title": "Từ... đến...: 从...到...",
+  "pattern": "从 + A + 到 + B",
+  "explain_vi": "从...到... chỉ phạm vi thời gian hoặc nơi chốn: từ đâu đến đâu. 从 chỉ điểm xuất phát, 到 chỉ điểm kết thúc. Có thể đi kèm 走, 坐 và các động từ khác.",
+  "examples": [
+   {
+    "zh": "我从八点到十二点上课。",
+    "pinyin": "Wǒ cóng bā diǎn dào shí'èr diǎn shàngkè.",
+    "vi": "Tôi học từ tám giờ đến mười hai giờ."
+   },
+   {
+    "zh": "从我家到学校很近。",
+    "pinyin": "Cóng wǒ jiā dào xuéxiào hěn jìn.",
+    "vi": "Từ nhà tôi đến trường rất gần."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "从星期一___星期五，我都上班。",
+    "options": [
+     "在",
+     "到",
+     "离",
+     "给"
+    ],
+    "answer": 1,
+    "explain_vi": "Từ...đến... dùng 从...到..."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "到",
+     "从",
+     "公司",
+     "家",
+     "很远"
+    ],
+    "answer": "从家到公司很远",
+    "explain_vi": "从 + nơi xuất phát + 到 + nơi đến + tính từ."
+   }
+  ]
+ },
+ {
+  "id": "L2-26",
+  "level": 2,
+  "title": "Khoảng cách với 离",
+  "pattern": "A + 离 + B + (很) + gần / xa",
+  "explain_vi": "离 nói khoảng cách giữa hai điểm hoặc hai thời điểm, A cách B bao xa. Sau đó thường là 近, 远 hoặc số đo khoảng cách. Đừng dùng 从 thay cho 离 khi nói A cách B xa/gần.",
+  "examples": [
+   {
+    "zh": "我家离学校很近。",
+    "pinyin": "Wǒ jiā lí xuéxiào hěn jìn.",
+    "vi": "Nhà tôi gần trường."
+   },
+   {
+    "zh": "这儿离火车站两公里。",
+    "pinyin": "Zhèr lí huǒchēzhàn liǎng gōnglǐ.",
+    "vi": "Chỗ này cách ga tàu hai ki-lô-mét."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "银行___这儿不远，走路五分钟。",
+    "options": [
+     "从",
+     "在",
+     "离",
+     "给"
+    ],
+    "answer": 2,
+    "explain_vi": "Nói khoảng cách giữa hai nơi dùng 离."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "离",
+     "我家",
+     "很远",
+     "公司",
+     "他"
+    ],
+    "answer": "他公司离我家很远",
+    "explain_vi": "A 离 B + tính từ chỉ khoảng cách."
+   }
+  ]
+ },
+ {
+  "id": "L2-27",
+  "level": 2,
+  "title": "Hướng đến: 往",
+  "pattern": "往 + hướng/nơi chốn + động từ",
+  "explain_vi": "往 chỉ hướng di chuyển, như 往前走 (đi về phía trước), 往右拐 (rẽ phải). Thường dùng khi chỉ đường. Sau 往 là từ chỉ phương hướng hoặc địa điểm.",
+  "examples": [
+   {
+    "zh": "请往前走。",
+    "pinyin": "Qǐng wǎng qián zǒu.",
+    "vi": "Xin hãy đi thẳng về phía trước."
+   },
+   {
+    "zh": "在路口往右拐。",
+    "pinyin": "Zài lùkǒu wǎng yòu guǎi.",
+    "vi": "Rẽ phải ở ngã tư."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "你___左边看，那就是医院。",
+    "options": [
+     "往",
+     "从",
+     "离",
+     "跟"
+    ],
+    "answer": 0,
+    "explain_vi": "Chỉ hướng nhìn/đi thì dùng 往."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "往",
+     "走",
+     "东",
+     "一直",
+     "你"
+    ],
+    "answer": "你一直往东走",
+    "explain_vi": "一直 + 往 + hướng + động từ."
+   }
+  ]
+ },
+ {
+  "id": "L2-28",
+  "level": 2,
+  "title": "Bổ ngữ xu hướng 来 và 去",
+  "pattern": "Động từ + 来 / 去 (+ nơi chốn)",
+  "explain_vi": "来 chỉ chuyển động về phía người nói, 去 chỉ chuyển động ra xa người nói. Có thể đặt sau các động từ như 上, 下, 进, 出, 回, 过 để tạo nên 上来, 回去, v.v.",
+  "examples": [
+   {
+    "zh": "他从楼上下来了。",
+    "pinyin": "Tā cóng lóu shàng xiàlai le.",
+    "vi": "Anh ấy từ trên lầu đi xuống rồi."
+   },
+   {
+    "zh": "我先回去了。",
+    "pinyin": "Wǒ xiān huíqu le.",
+    "vi": "Tôi về trước nhé."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "请进___，外面很冷。",
+    "options": [
+     "去",
+     "来",
+     "过",
+     "着"
+    ],
+    "answer": 1,
+    "explain_vi": "Người nói ở trong phòng, người kia vào gần người nói, dùng 来."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "出去",
+     "了",
+     "他"
+    ],
+    "answer": "他出去了",
+    "explain_vi": "Chủ ngữ + động từ 出去 + 了: anh ấy đã đi ra ngoài."
+   }
+  ]
+ },
+ {
+  "id": "L2-29",
+  "level": 2,
+  "title": "Bổ ngữ kết quả 完",
+  "pattern": "Động từ + 完 (+ tân ngữ)",
+  "explain_vi": "完 đặt sau động từ để chỉ hành động đã làm xong, hoàn tất. Phủ định dùng 没(有) + động từ + 完. Khác 了 vì 完 nhấn mạnh kết quả đã xong hẳn.",
+  "examples": [
+   {
+    "zh": "我写完作业了。",
+    "pinyin": "Wǒ xiěwán zuòyè le.",
+    "vi": "Tôi làm xong bài tập rồi."
+   },
+   {
+    "zh": "你吃完饭了吗？",
+    "pinyin": "Nǐ chīwán fàn le ma?",
+    "vi": "Bạn ăn cơm xong chưa?"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "这本书我还没看___。",
+    "options": [
+     "完",
+     "着",
+     "得",
+     "去"
+    ],
+    "answer": 0,
+    "explain_vi": "Chưa xem xong, dùng 看完."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "吃完",
+     "了",
+     "他",
+     "饭"
+    ],
+    "answer": "他吃完饭了",
+    "explain_vi": "Chủ ngữ + động từ + 完 + tân ngữ + 了."
+   }
+  ]
+ },
+ {
+  "id": "L2-30",
+  "level": 2,
+  "title": "Bổ ngữ kết quả 到",
+  "pattern": "Động từ + 到 + tân ngữ",
+  "explain_vi": "到 sau động từ cho biết hành động đạt được kết quả (nhìn thấy, mua được, nghe thấy) hoặc đến một địa điểm. Phủ định dùng 没 + động từ + 到.",
+  "examples": [
+   {
+    "zh": "我看到你的朋友了。",
+    "pinyin": "Wǒ kàndào nǐ de péngyou le.",
+    "vi": "Tôi đã nhìn thấy bạn của bạn rồi."
+   },
+   {
+    "zh": "他没买到火车票。",
+    "pinyin": "Tā méi mǎidào huǒchēpiào.",
+    "vi": "Anh ấy không mua được vé tàu."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "我找了很久，终于找___钥匙了。",
+    "options": [
+     "着",
+     "了",
+     "到",
+     "得"
+    ],
+    "answer": 2,
+    "explain_vi": "找到 nghĩa là tìm thấy."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "听到",
+     "他",
+     "没",
+     "那个声音"
+    ],
+    "answer": "他没听到那个声音",
+    "explain_vi": "没 + động từ + 到 + tân ngữ: không nghe thấy."
+   }
+  ]
+ },
+ {
+  "id": "L2-31",
+  "level": 2,
+  "title": "Bổ ngữ kết quả 好",
+  "pattern": "Động từ + 好 (+ tân ngữ)",
+  "explain_vi": "好 sau động từ nghĩa là làm xong và làm tốt, đã chuẩn bị xong. Thường dùng với 准备, 做, 写, 说. Khác 完: 完 chỉ xong, còn 好 còn hàm ý đạt yêu cầu.",
+  "examples": [
+   {
+    "zh": "饭做好了。",
+    "pinyin": "Fàn zuòhǎo le.",
+    "vi": "Cơm nấu xong rồi."
+   },
+   {
+    "zh": "我已经准备好了。",
+    "pinyin": "Wǒ yǐjīng zhǔnbèihǎo le.",
+    "vi": "Tôi đã chuẩn bị xong rồi."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "你的行李收拾___了吗？",
+    "options": [
+     "来",
+     "好",
+     "得",
+     "着"
+    ],
+    "answer": 1,
+    "explain_vi": "收拾好 là sắp xếp xong xuôi."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "写好",
+     "作业",
+     "了",
+     "他"
+    ],
+    "answer": "他写好作业了",
+    "explain_vi": "Chủ ngữ + động từ + 好 + tân ngữ + 了."
+   }
+  ]
+ },
+ {
+  "id": "L2-32",
+  "level": 2,
+  "title": "Bổ ngữ trình độ với 得",
+  "pattern": "Động từ + 得 + (很) + tính từ / Động từ + tân ngữ + động từ + 得 + tính từ",
+  "explain_vi": "得 nối động từ với phần mô tả mức độ, cách thức thực hiện hành động. Khi có tân ngữ, lặp lại động từ: 说汉语说得很好. Phủ định đặt 不 trước tính từ: 说得不好.",
+  "examples": [
+   {
+    "zh": "他说得很快。",
+    "pinyin": "Tā shuō de hěn kuài.",
+    "vi": "Anh ấy nói rất nhanh."
+   },
+   {
+    "zh": "她唱歌唱得很好听。",
+    "pinyin": "Tā chàng gē chàng de hěn hǎotīng.",
+    "vi": "Cô ấy hát rất hay."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "他跑___很快。",
+    "options": [
+     "的",
+     "地",
+     "得",
+     "着"
+    ],
+    "answer": 2,
+    "explain_vi": "Bổ ngữ trình độ sau động từ dùng 得."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "写得",
+     "她",
+     "很好",
+     "字",
+     "写"
+    ],
+    "answer": "她写字写得很好",
+    "explain_vi": "Có tân ngữ thì lặp lại động từ: 写字写得很好."
+   }
+  ]
+ },
+ {
+  "id": "L2-33",
+  "level": 2,
+  "title": "Câu chữ 把 cơ bản",
+  "pattern": "Chủ ngữ + 把 + tân ngữ + động từ + thành phần khác",
+  "explain_vi": "把 đưa tân ngữ lên trước động từ để nhấn mạnh việc xử lý, tác động lên vật đó. Sau động từ phải có thành phần khác (了, 完, 好, v.v.), không để động từ trần. Không dùng với động từ như 是, 有, 喜欢.",
+  "examples": [
+   {
+    "zh": "请把门关上。",
+    "pinyin": "Qǐng bǎ mén guānshang.",
+    "vi": "Xin hãy đóng cửa lại."
+   },
+   {
+    "zh": "我把作业写完了。",
+    "pinyin": "Wǒ bǎ zuòyè xiěwán le.",
+    "vi": "Tôi đã làm xong bài tập."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "他___我的书拿走了。",
+    "options": [
+     "被",
+     "把",
+     "给",
+     "让"
+    ],
+    "answer": 1,
+    "explain_vi": "Chủ động xử lý vật, dùng 把."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "把",
+     "喝完",
+     "我",
+     "牛奶",
+     "了"
+    ],
+    "answer": "我把牛奶喝完了",
+    "explain_vi": "Chủ ngữ + 把 + tân ngữ + động từ + 完 + 了."
+   }
+  ]
+ },
+ {
+  "id": "L2-34",
+  "level": 2,
+  "title": "Câu bị động 被 cơ bản",
+  "pattern": "Chủ thể bị tác động + 被 + (người làm) + động từ + thành phần khác",
+  "explain_vi": "被 dùng khi chủ ngữ là bên chịu tác động, người thực hiện đứng sau 被 (có thể bỏ). Sau động từ cần có thành phần như 了, 走, 坏. Hay dùng với điều không mong muốn.",
+  "examples": [
+   {
+    "zh": "我的手机被偷了。",
+    "pinyin": "Wǒ de shǒujī bèi tōu le.",
+    "vi": "Điện thoại của tôi bị trộm mất rồi."
+   },
+   {
+    "zh": "杯子被弟弟打破了。",
+    "pinyin": "Bēizi bèi dìdi dǎpò le.",
+    "vi": "Cái cốc bị em trai làm vỡ rồi."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "我的自行车___朋友借走了。",
+    "options": [
+     "把",
+     "给",
+     "被",
+     "向"
+    ],
+    "answer": 2,
+    "explain_vi": "Xe bị bạn mượn đi: câu bị động dùng 被."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "被",
+     "蛋糕",
+     "吃了",
+     "弟弟"
+    ],
+    "answer": "蛋糕被弟弟吃了",
+    "explain_vi": "Vật + 被 + người làm + động từ + 了."
+   }
+  ]
+ },
+ {
+  "id": "L2-35",
+  "level": 2,
+  "title": "Ngày càng: 越来越",
+  "pattern": "越来越 + tính từ / động từ chỉ tâm lý",
+  "explain_vi": "越来越 diễn tả mức độ tăng dần theo thời gian: ngày càng, càng ngày càng. Thường đi với tính từ hoặc động từ chỉ tâm lý như 喜欢, 想. Không dùng cùng 很.",
+  "examples": [
+   {
+    "zh": "天气越来越热了。",
+    "pinyin": "Tiānqì yuèláiyuè rè le.",
+    "vi": "Thời tiết ngày càng nóng."
+   },
+   {
+    "zh": "他的汉语越来越好。",
+    "pinyin": "Tā de Hànyǔ yuèláiyuè hǎo.",
+    "vi": "Tiếng Trung của anh ấy ngày càng tốt."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "城市里的人___多。",
+    "options": [
+     "越来越",
+     "又",
+     "先",
+     "一边"
+    ],
+    "answer": 0,
+    "explain_vi": "越来越 diễn tả mức độ tăng dần theo thời gian."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "越来越",
+     "汉字",
+     "我",
+     "喜欢",
+     "学"
+    ],
+    "answer": "我越来越喜欢学汉字",
+    "explain_vi": "Chủ ngữ + 越来越 + động từ tâm lý + tân ngữ."
+   }
+  ]
+ }
+]

@@ -1,0 +1,5002 @@
+[
+{
+"w": "烫",
+"p": "tàng",
+"en": "to scald; to burn (by scalding); to blanch (cooking); to heat (sth) up in hot water; to perm"
+},
+{
+"w": "统治",
+"p": "tǒng zhì",
+"en": "to rule (a country); to govern; rule; regime"
+},
+{
+"w": "自豪",
+"p": "zì háo",
+"en": "proud (of one's achievements etc)"
+},
+{
+"w": "福利",
+"p": "fú lì",
+"en": "material benefit; benefit in kind; (social) welfare"
+},
+{
+"w": "手法",
+"p": "shǒu fǎ",
+"en": "technique; trick; skill"
+},
+{
+"w": "指责",
+"p": "zhǐ zé",
+"en": "to criticize; to find fault with; to denounce"
+},
+{
+"w": "成本",
+"p": "chéng běn",
+"en": "(manufacturing, production etc) costs"
+},
+{
+"w": "闯",
+"p": "chuǎng",
+"en": "to rush; to charge; to dash; to break through; to temper oneself (through battling hardships)"
+},
+{
+"w": "戒指",
+"p": "jiè zhi",
+"en": "(finger) ring"
+},
+{
+"w": "处在",
+"p": "chǔ zài",
+"en": "to be situated at; to find oneself at"
+},
+{
+"w": "睡眠",
+"p": "shuì mián",
+"en": "sleep; to sleep; (computing) to enter sleep mode"
+},
+{
+"w": "困扰",
+"p": "kùn rǎo",
+"en": "to perplex; to disturb; to cause complications"
+},
+{
+"w": "优先",
+"p": "yōu xiān",
+"en": "to have priority; to take precedence"
+},
+{
+"w": "紧紧",
+"p": "jǐn jǐn",
+"en": "closely; tightly"
+},
+{
+"w": "逃避",
+"p": "táo bì",
+"en": "to escape; to evade; to avoid; to shirk"
+},
+{
+"w": "劳动",
+"p": "láo dòng",
+"en": "work; toil; physical labor"
+},
+{
+"w": "无效",
+"p": "wú xiào",
+"en": "not valid; ineffective; in vain"
+},
+{
+"w": "部位",
+"p": "bù wèi",
+"en": "part (esp. of the body, but also of a vegetable (e.g. the root), or a garment (e.g. the sleeve) etc)"
+},
+{
+"w": "献",
+"p": "xiàn",
+"en": "to offer; to present; to dedicate; to donate; to show"
+},
+{
+"w": "哎呀",
+"p": "āi yā",
+"en": "interjection of wonder, shock or admiration"
+},
+{
+"w": "意志",
+"p": "yì zhì",
+"en": "will; willpower; determination"
+},
+{
+"w": "新人",
+"p": "xīn rén",
+"en": "newcomer; fresh talent; newlywed, esp. new bride; bride and groom; (paleoanthropology) Homo sapiens"
+},
+{
+"w": "坚定",
+"p": "jiān dìng",
+"en": "firm; steady; staunch; resolute"
+},
+{
+"w": "粒",
+"p": "lì",
+"en": "grain; granule; classifier for small round things (peas, bullets, peanuts, pills, grains etc)"
+},
+{
+"w": "刚好",
+"p": "gāng hǎo",
+"en": "just; exactly; to happen to be"
+},
+{
+"w": "许可",
+"p": "xǔ kě",
+"en": "to allow; to permit"
+},
+{
+"w": "灾难",
+"p": "zāi nàn",
+"en": "disaster; catastrophe"
+},
+{
+"w": "以便",
+"p": "yǐ biàn",
+"en": "so that; so as to; in order to"
+},
+{
+"w": "上下",
+"p": "shàng xià",
+"en": "up and down; top and bottom; old and young; length; about"
+},
+{
+"w": "军人",
+"p": "jūn rén",
+"en": "serviceman; soldier; military personnel"
+},
+{
+"w": "逗",
+"p": "dòu",
+"en": "to tease (playfully); to entice; (coll.) to joke; (coll.) funny; amusing; to stay; to sojourn; brief pause at the end of a phrase (variant of 读)"
+},
+{
+"w": "飘",
+"p": "piāo",
+"en": "variant of 飘; to float"
+},
+{
+"w": "修复",
+"p": "xiū fù",
+"en": "to restore; to renovate; (computing) to repair (a corrupted file etc)"
+},
+{
+"w": "物理",
+"p": "wù lǐ",
+"en": "physics; physical"
+},
+{
+"w": "机器人",
+"p": "jī qì rén",
+"en": "robot; android"
+},
+{
+"w": "竞赛",
+"p": "jìng sài",
+"en": "to compete; to race; contest; competition; match; race"
+},
+{
+"w": "逃跑",
+"p": "táo pǎo",
+"en": "to flee from sth; to run away; to escape"
+},
+{
+"w": "自愿",
+"p": "zì yuàn",
+"en": "voluntary"
+},
+{
+"w": "抗议",
+"p": "kàng yì",
+"en": "to protest; protest"
+},
+{
+"w": "铜",
+"p": "tóng",
+"en": "copper (chemistry); see also 红铜"
+},
+{
+"w": "距",
+"p": "jù",
+"en": "at a distance of; distance; to be apart"
+},
+{
+"w": "原始",
+"p": "yuán shǐ",
+"en": "first; original; primitive; original (document etc)"
+},
+{
+"w": "总算",
+"p": "zǒng suàn",
+"en": "at long last; finally; on the whole"
+},
+{
+"w": "传递",
+"p": "chuán dì",
+"en": "to transmit; to pass on to sb else; (math.) transitive"
+},
+{
+"w": "转换",
+"p": "zhuǎn huàn",
+"en": "to change; to switch; to convert; to transform"
+},
+{
+"w": "活跃",
+"p": "huó yuè",
+"en": "active; lively; excited; to enliven; to brighten up"
+},
+{
+"w": "沿",
+"p": "yán",
+"en": "along; to follow (a line, tradition etc); to carry on; to trim (a border with braid, tape etc); border"
+},
+{
+"w": "逻辑",
+"p": "luó ji",
+"en": "logic (loanword)"
+},
+{
+"w": "脸色",
+"p": "liǎn sè",
+"en": "complexion; look"
+},
+{
+"w": "用品",
+"p": "yòng pǐn",
+"en": "articles for use; products; goods"
+},
+{
+"w": "收购",
+"p": "shōu gòu",
+"en": "to purchase (from various places); to acquire (a company)"
+},
+{
+"w": "擅长",
+"p": "shàn cháng",
+"en": "to be good at; to be expert in"
+},
+{
+"w": "兔子",
+"p": "tù zi",
+"en": "hare; rabbit"
+},
+{
+"w": "保卫",
+"p": "bǎo wèi",
+"en": "to defend; to safeguard"
+},
+{
+"w": "横",
+"p": "héng",
+"en": "horizontal; across; crosswise; horizontal stroke (in Chinese characters); to place (sth) flat (on a surface); harsh and unreasonable; unexpected"
+},
+{
+"w": "眼光",
+"p": "yǎn guāng",
+"en": "gaze; insight; foresight; vision; way of looking at things"
+},
+{
+"w": "哲学",
+"p": "zhé xué",
+"en": "philosophy"
+},
+{
+"w": "一流",
+"p": "yī liú",
+"en": "top quality; front ranking"
+},
+{
+"w": "光荣",
+"p": "guāng róng",
+"en": "honor and glory; glorious"
+},
+{
+"w": "卡车",
+"p": "kǎ chē",
+"en": "truck"
+},
+{
+"w": "嘉宾",
+"p": "jiā bīn",
+"en": "esteemed guest; honored guest; guest (on a show)"
+},
+{
+"w": "象征",
+"p": "xiàng zhēng",
+"en": "emblem; symbol; token; badge; to symbolize"
+},
+{
+"w": "射击",
+"p": "shè jī",
+"en": "to shoot; to fire (a gun)"
+},
+{
+"w": "本质",
+"p": "běn zhì",
+"en": "essence; nature; innate character; intrinsic quality"
+},
+{
+"w": "犹豫",
+"p": "yóu yù",
+"en": "to hesitate"
+},
+{
+"w": "中毒",
+"p": "zhòng dú",
+"en": "to be poisoned"
+},
+{
+"w": "实践",
+"p": "shí jiàn",
+"en": "practice; to put into practice; to live up to (a promise); to carry out (a project)"
+},
+{
+"w": "当前",
+"p": "dāng qián",
+"en": "the present time; to be faced with"
+},
+{
+"w": "好转",
+"p": "hǎo zhuǎn",
+"en": "to improve; to take a turn for the better; improvement"
+},
+{
+"w": "小偷",
+"p": "xiǎo tōu",
+"en": "thief"
+},
+{
+"w": "早期",
+"p": "zǎo qī",
+"en": "early period; early phase; early stage"
+},
+{
+"w": "难得",
+"p": "nán dé",
+"en": "seldom; rare; hard to come by"
+},
+{
+"w": "讲述",
+"p": "jiǎng shù",
+"en": "to talk about; to narrate; to give an account"
+},
+{
+"w": "十足",
+"p": "shí zú",
+"en": "ample; complete; hundred percent; a pure shade (of some color)"
+},
+{
+"w": "深处",
+"p": "shēn chù",
+"en": "abyss; depths; deepest or most distant part"
+},
+{
+"w": "大厦",
+"p": "dà shà",
+"en": "(used in the names of grand buildings such as 百老汇大厦 Broadway Mansions (in Shanghai) or 帝国大厦 Empire State Building etc)"
+},
+{
+"w": "损害",
+"p": "sǔn hài",
+"en": "harm; to damage; to impair"
+},
+{
+"w": "势力",
+"p": "shì li",
+"en": "power; influence; a force (military, political etc)"
+},
+{
+"w": "珍贵",
+"p": "zhēn guì",
+"en": "precious"
+},
+{
+"w": "赔",
+"p": "péi",
+"en": "to compensate for loss; to indemnify; to suffer a financial loss"
+},
+{
+"w": "摘",
+"p": "zhāi",
+"en": "to take; to borrow; to pick (flowers, fruit etc); to pluck; to select"
+},
+{
+"w": "糟",
+"p": "zāo",
+"en": "dregs; draff; pickled in wine; rotten; messy"
+},
+{
+"w": "皇帝",
+"p": "huáng dì",
+"en": "emperor"
+},
+{
+"w": "学者",
+"p": "xué zhě",
+"en": "scholar"
+},
+{
+"w": "古老",
+"p": "gǔ lǎo",
+"en": "ancient; old; age-old"
+},
+{
+"w": "倒霉",
+"p": "dǎo méi",
+"en": "to have bad luck; to be out of luck"
+},
+{
+"w": "摄影师",
+"p": "shè yǐng shī",
+"en": "photographer; cameraman"
+},
+{
+"w": "四周",
+"p": "sì zhōu",
+"en": "all around"
+},
+{
+"w": "休闲",
+"p": "xiū xián",
+"en": "leisure; relaxation; not working; idle; to enjoy leisure"
+},
+{
+"w": "等级",
+"p": "děng jí",
+"en": "grade; rank; status"
+},
+{
+"w": "签字",
+"p": "qiān zì",
+"en": "to sign (one's name); signature"
+},
+{
+"w": "戏剧",
+"p": "xì jù",
+"en": "a drama; a play; theater; script of a play"
+},
+{
+"w": "资助",
+"p": "zī zhù",
+"en": "to subsidize; to provide financial aid; subsidy"
+},
+{
+"w": "难怪",
+"p": "nán guài",
+"en": "(it's) no wonder (that...); (it's) not surprising (that)"
+},
+{
+"w": "包围",
+"p": "bāo wéi",
+"en": "to surround; to encircle; to hem in"
+},
+{
+"w": "围绕",
+"p": "wéi rào",
+"en": "to revolve around; to center on (an issue)"
+},
+{
+"w": "隔壁",
+"p": "gé bì",
+"en": "next door; neighbor"
+},
+{
+"w": "歪",
+"p": "wāi",
+"en": "askew; at a crooked angle; devious; noxious; (coll.) to lie on one's side; to sprain (one's ankle) (Tw)"
+},
+{
+"w": "在内",
+"p": "zài nèi",
+"en": "(included) in it; among them"
+},
+{
+"w": "举动",
+"p": "jǔ dòng",
+"en": "act; action; activity; move; movement"
+},
+{
+"w": "偶然",
+"p": "ǒu rán",
+"en": "incidentally; occasional; occasionally; by chance; randomly"
+},
+{
+"w": "掌声",
+"p": "zhǎng shēng",
+"en": "applause"
+},
+{
+"w": "规矩",
+"p": "guī ju",
+"en": "lit. compass and set square; fig. established standard; rule; customs; practices"
+},
+{
+"w": "接收",
+"p": "jiē shōu",
+"en": "reception (of transmitted signal); to receive; to accept; to admit; to take over (e.g. a factory)"
+},
+{
+"w": "模糊",
+"p": "mó hu",
+"en": "vague; indistinct; fuzzy"
+},
+{
+"w": "信念",
+"p": "xìn niàn",
+"en": "faith; belief; conviction"
+},
+{
+"w": "差别",
+"p": "chā bié",
+"en": "difference; distinction; disparity"
+},
+{
+"w": "更新",
+"p": "gēng xīn",
+"en": "to replace the old with new; to renew; to renovate; to upgrade; to update"
+},
+{
+"w": "模样",
+"p": "mú yàng",
+"en": "look; style; appearance; approximation; about"
+},
+{
+"w": "当场",
+"p": "dāng chǎng",
+"en": "at the scene; on the spot"
+},
+{
+"w": "特定",
+"p": "tè dìng",
+"en": "special; specific; designated; particular"
+},
+{
+"w": "餐馆",
+"p": "cān guǎn",
+"en": "restaurant"
+},
+{
+"w": "看待",
+"p": "kàn dài",
+"en": "to look upon; to regard"
+},
+{
+"w": "打架",
+"p": "dǎ jià",
+"en": "to fight; to scuffle; to come to blows"
+},
+{
+"w": "助手",
+"p": "zhù shǒu",
+"en": "assistant; helper"
+},
+{
+"w": "得以",
+"p": "dé yǐ",
+"en": "able to; so that sb can; enabling; in order to; finally in a position to"
+},
+{
+"w": "键",
+"p": "jiàn",
+"en": "key (on a piano or computer keyboard); button (on a mouse or other device); chemical bond; linchpin"
+},
+{
+"w": "闲",
+"p": "xián",
+"en": "enclosure; (variant of 闲) idle; unoccupied; leisure; idle; unoccupied; leisure"
+},
+{
+"w": "真理",
+"p": "zhēn lǐ",
+"en": "truth"
+},
+{
+"w": "猜测",
+"p": "cāi cè",
+"en": "to guess; to conjecture; to surmise"
+},
+{
+"w": "典礼",
+"p": "diǎn lǐ",
+"en": "celebration; ceremony"
+},
+{
+"w": "发起",
+"p": "fā qǐ",
+"en": "to originate; to initiate; to launch (an attack, an initiative etc); to start; to propose sth (for the first time)"
+},
+{
+"w": "人间",
+"p": "rén jiān",
+"en": "the human world; the earth"
+},
+{
+"w": "丝毫",
+"p": "sī háo",
+"en": "the slightest amount or degree; a bit"
+},
+{
+"w": "转向",
+"p": "zhuǎn xiàng",
+"en": "to change direction; fig. to change one's stance; to get lost; to lose one's way"
+},
+{
+"w": "放大",
+"p": "fàng dà",
+"en": "to enlarge; to magnify"
+},
+{
+"w": "花费",
+"p": "huā fèi",
+"en": "expense; cost; to spend (time or money); expenditure"
+},
+{
+"w": "鼓",
+"p": "gǔ",
+"en": "old variant of 鼓; drum; to drum; to strike; to rouse; to bulge"
+},
+{
+"w": "歌词",
+"p": "gē cí",
+"en": "song lyric; lyrics"
+},
+{
+"w": "过敏",
+"p": "guò mǐn",
+"en": "oversensitive; allergic; allergy"
+},
+{
+"w": "现状",
+"p": "xiàn zhuàng",
+"en": "current situation"
+},
+{
+"w": "上级",
+"p": "shàng jí",
+"en": "higher authorities; superiors"
+},
+{
+"w": "睁",
+"p": "zhēng",
+"en": "to open (one's eyes)"
+},
+{
+"w": "例外",
+"p": "lì wài",
+"en": "exception; to be an exception"
+},
+{
+"w": "土豆",
+"p": "tǔ dòu",
+"en": "potato; (Tw) peanut"
+},
+{
+"w": "示范",
+"p": "shì fàn",
+"en": "to demonstrate; to show how to do sth; demonstration; a model example"
+},
+{
+"w": "严厉",
+"p": "yán lì",
+"en": "severe; strict"
+},
+{
+"w": "展览",
+"p": "zhǎn lǎn",
+"en": "to put on display; to exhibit; exhibition; show"
+},
+{
+"w": "流感",
+"p": "liú gǎn",
+"en": "flu; influenza"
+},
+{
+"w": "处罚",
+"p": "chǔ fá",
+"en": "to penalize; to punish"
+},
+{
+"w": "行驶",
+"p": "xíng shǐ",
+"en": "to travel along a route (of vehicles etc)"
+},
+{
+"w": "超出",
+"p": "chāo chū",
+"en": "to exceed; to overstep; to go too far; to encroach"
+},
+{
+"w": "饮食",
+"p": "yǐn shí",
+"en": "eating and drinking; food and drink; diet"
+},
+{
+"w": "脚步",
+"p": "jiǎo bù",
+"en": "footstep; step"
+},
+{
+"w": "陪伴",
+"p": "péi bàn",
+"en": "to accompany"
+},
+{
+"w": "流动",
+"p": "liú dòng",
+"en": "to flow; to circulate; to go from place to place; to be mobile; (of assets) liquid"
+},
+{
+"w": "拦",
+"p": "lán",
+"en": "to block sb's path; to obstruct; to flag down (a taxi)"
+},
+{
+"w": "外界",
+"p": "wài jiè",
+"en": "the outside world; external"
+},
+{
+"w": "带有",
+"p": "dài yǒu",
+"en": "to have as a feature or characteristic; to have an element of (confidence, sweetness, malevolence etc); to carry (a pathogen, connotation etc)"
+},
+{
+"w": "漫长",
+"p": "màn cháng",
+"en": "very long; endless"
+},
+{
+"w": "喜剧",
+"p": "xǐ jù",
+"en": "comedy"
+},
+{
+"w": "多余",
+"p": "duō yú",
+"en": "superfluous; unnecessary; surplus"
+},
+{
+"w": "货物",
+"p": "huò wù",
+"en": "goods; commodity; merchandise"
+},
+{
+"w": "签约",
+"p": "qiān yuē",
+"en": "to sign a contract or agreement"
+},
+{
+"w": "群体",
+"p": "qún tǐ",
+"en": "community; colony"
+},
+{
+"w": "城里",
+"p": "chénglǐ",
+"en": "In the city"
+},
+{
+"w": "提交",
+"p": "tí jiāo",
+"en": "to submit (a report etc); to refer (a problem) to sb"
+},
+{
+"w": "自私",
+"p": "zì sī",
+"en": "selfish; selfishness"
+},
+{
+"w": "胆",
+"p": "dǎn",
+"en": "gall bladder; courage; guts; gall; inner container (e.g. bladder of a football, inner container of a thermos)"
+},
+{
+"w": "共享",
+"p": "gòng xiǎng",
+"en": "to share; to enjoy together"
+},
+{
+"w": "信用",
+"p": "xìn yòng",
+"en": "trustworthiness; (commerce) credit; (literary) to trust and appoint"
+},
+{
+"w": "职务",
+"p": "zhí wù",
+"en": "post; position; job; duties"
+},
+{
+"w": "乡",
+"p": "xiāng",
+"en": "country or countryside; native place; home village or town; township (PRC administrative unit)"
+},
+{
+"w": "愁",
+"p": "chóu",
+"en": "to worry about"
+},
+{
+"w": "发觉",
+"p": "fā jué",
+"en": "to become aware; to detect; to realize; to perceive"
+},
+{
+"w": "撕",
+"p": "sī",
+"en": "to tear"
+},
+{
+"w": "回收",
+"p": "huí shōu",
+"en": "to recycle; to reclaim; to retrieve; to recover; to recall (a defective product)"
+},
+{
+"w": "沙漠",
+"p": "shā mò",
+"en": "desert"
+},
+{
+"w": "存款",
+"p": "cún kuǎn",
+"en": "to deposit money (in a bank etc); bank savings; bank deposit"
+},
+{
+"w": "语气",
+"p": "yǔ qì",
+"en": "tone; manner of speaking; mood"
+},
+{
+"w": "面子",
+"p": "miàn zi",
+"en": "outer surface; the outside of sth; social prestige; face; (medicinal) powder"
+},
+{
+"w": "披",
+"p": "pī",
+"en": "to drape over one's shoulders; to open; to unroll; to split open; to spread out"
+},
+{
+"w": "深度",
+"p": "shēn dù",
+"en": "depth; (of a speech etc) profundity; advanced stage of development"
+},
+{
+"w": "增产",
+"p": "zēng chǎn",
+"en": "to increase production"
+},
+{
+"w": "博客",
+"p": "bó kè",
+"en": "blog (loanword); weblog; blogger"
+},
+{
+"w": "皇后",
+"p": "huáng hòu",
+"en": "empress; imperial consort"
+},
+{
+"w": "停留",
+"p": "tíng liú",
+"en": "to stay somewhere temporarily; to stop over"
+},
+{
+"w": "罪犯",
+"p": "zuì fàn",
+"en": "criminal"
+},
+{
+"w": "煎",
+"p": "jiān",
+"en": "to pan fry; to sauté"
+},
+{
+"w": "边境",
+"p": "biān jìng",
+"en": "frontier; border"
+},
+{
+"w": "删",
+"p": "shān",
+"en": "to delete"
+},
+{
+"w": "地道",
+"p": "dì dào",
+"en": "tunnel; causeway; authentic; genuine; proper"
+},
+{
+"w": "如下",
+"p": "rú xià",
+"en": "as follows"
+},
+{
+"w": "外婆",
+"p": "wài pó",
+"en": "(coll.) mother's mother; maternal grandmother"
+},
+{
+"w": "飞行员",
+"p": "fēi xíng yuán",
+"en": "pilot; aviator"
+},
+{
+"w": "便利",
+"p": "biàn lì",
+"en": "convenient; easy; to facilitate"
+},
+{
+"w": "盆",
+"p": "pén",
+"en": "basin; flower pot; unit of volume equal to 12 斗 and 8 升, approx 128 liters"
+},
+{
+"w": "学位",
+"p": "xué wèi",
+"en": "academic degree; place in school"
+},
+{
+"w": "大力",
+"p": "dà lì",
+"en": "energetically; vigorously"
+},
+{
+"w": "岁月",
+"p": "suì yuè",
+"en": "years; time"
+},
+{
+"w": "占领",
+"p": "zhàn lǐng",
+"en": "to capture; to seize; to occupy by force"
+},
+{
+"w": "争议",
+"p": "zhēng yì",
+"en": "controversy; dispute; to dispute"
+},
+{
+"w": "紫",
+"p": "zǐ",
+"en": "purple; violet"
+},
+{
+"w": "肠",
+"p": "cháng",
+"en": "intestines; old variant of 肠"
+},
+{
+"w": "长久",
+"p": "cháng jiǔ",
+"en": "(for a) long time"
+},
+{
+"w": "终身",
+"p": "zhōng shēn",
+"en": "lifelong; all one's life; marriage"
+},
+{
+"w": "称呼",
+"p": "chēng hu",
+"en": "to call; to address as; form of address; appellation"
+},
+{
+"w": "回避",
+"p": "huí bì",
+"en": "variant of 回避; to shun; to avoid (sb); to skirt; to evade (an issue); to step back"
+},
+{
+"w": "棉花",
+"p": "mián hua",
+"en": "cotton"
+},
+{
+"w": "指甲",
+"p": "zhǐ jia",
+"en": "fingernail"
+},
+{
+"w": "铃",
+"p": "líng",
+"en": "(small) bell"
+},
+{
+"w": "体力",
+"p": "tǐ lì",
+"en": "physical strength; physical power"
+},
+{
+"w": "气体",
+"p": "qì tǐ",
+"en": "gas (i.e. gaseous substance)"
+},
+{
+"w": "层次",
+"p": "céng cì",
+"en": "layer; level; gradation; arrangement of ideas; (a person's) standing"
+},
+{
+"w": "国民",
+"p": "guó mín",
+"en": "nationals; citizens; people of a nation"
+},
+{
+"w": "视为",
+"p": "shì wéi",
+"en": "to view as; to see as; to consider to be; to deem"
+},
+{
+"w": "服从",
+"p": "fú cóng",
+"en": "to obey (an order); to comply; to defer"
+},
+{
+"w": "打断",
+"p": "dǎ duàn",
+"en": "to interrupt; to break off; to break (a bone)"
+},
+{
+"w": "洒",
+"p": "sǎ",
+"en": "to sprinkle; to spray; to spill; to shed"
+},
+{
+"w": "注重",
+"p": "zhù zhòng",
+"en": "to pay attention to; to emphasize"
+},
+{
+"w": "夜间",
+"p": "yè jiān",
+"en": "nighttime; evening or night (e.g. classes)"
+},
+{
+"w": "会谈",
+"p": "huì tán",
+"en": "talks; discussions"
+},
+{
+"w": "有助于",
+"p": "yǒu zhù yú",
+"en": "to contribute to; to promote"
+},
+{
+"w": "传达",
+"p": "chuán dá",
+"en": "to pass on; to convey; to relay; to transmit; transmission"
+},
+{
+"w": "等候",
+"p": "děng hòu",
+"en": "to wait; to wait for"
+},
+{
+"w": "终止",
+"p": "zhōng zhǐ",
+"en": "to stop; to terminate"
+},
+{
+"w": "彩票",
+"p": "cǎi piào",
+"en": "lottery ticket"
+},
+{
+"w": "桃",
+"p": "táo",
+"en": "peach"
+},
+{
+"w": "用力",
+"p": "yòng lì",
+"en": "to exert oneself physically"
+},
+{
+"w": "法规",
+"p": "fǎ guī",
+"en": "legislation; statute"
+},
+{
+"w": "广泛",
+"p": "guǎng fàn",
+"en": "extensive; wide range"
+},
+{
+"w": "拨打",
+"p": "bō dǎ",
+"en": "to call; to dial"
+},
+{
+"w": "阻碍",
+"p": "zǔ ài",
+"en": "to obstruct; to hinder; to block; obstruction; hindrance"
+},
+{
+"w": "行程",
+"p": "xíng chéng",
+"en": "journey; course of a journey; distance traveled; trajectory; itinerary"
+},
+{
+"w": "近来",
+"p": "jìn lái",
+"en": "recently; lately"
+},
+{
+"w": "相应",
+"p": "xiāng yìng",
+"en": "to correspond; answering (one another); to agree (among the part); corresponding; relevant"
+},
+{
+"w": "沟",
+"p": "gōu",
+"en": "ditch; gutter; groove; gully; ravine"
+},
+{
+"w": "地带",
+"p": "dì dài",
+"en": "zone"
+},
+{
+"w": "违规",
+"p": "wéi guī",
+"en": "to violate the rules"
+},
+{
+"w": "品种",
+"p": "pǐn zhǒng",
+"en": "breed; variety"
+},
+{
+"w": "讽刺",
+"p": "fěng cì",
+"en": "to satirize; to mock; irony; satire; sarcasm"
+},
+{
+"w": "悄悄",
+"p": "qiāo qiāo",
+"en": "quiet; making little or no noise; surreptitious; stealthy; anxious; worried; Taiwan pr. [qiǎo qiǎo]"
+},
+{
+"w": "差距",
+"p": "chā jù",
+"en": "disparity; gap"
+},
+{
+"w": "舌头",
+"p": "shé tou",
+"en": "tongue; enemy soldier captured for the purpose of extracting information"
+},
+{
+"w": "分成",
+"p": "fēn chéng",
+"en": "to divide (into); to split a bonus; to break into; tenths; percentage allotment"
+},
+{
+"w": "专利",
+"p": "zhuān lì",
+"en": "patent; sth uniquely enjoyed (or possessed etc) by a certain group of people; monopoly"
+},
+{
+"w": "证书",
+"p": "zhèng shū",
+"en": "credentials; certificate"
+},
+{
+"w": "特意",
+"p": "tè yì",
+"en": "specially; intentionally"
+},
+{
+"w": "糊涂",
+"p": "hú tu",
+"en": "muddled; silly; confused"
+},
+{
+"w": "合成",
+"p": "hé chéng",
+"en": "to compose; to constitute; compound; synthesis; mixture"
+},
+{
+"w": "慌",
+"p": "huāng",
+"en": "to get panicky; to lose one's head; (coll.) (after 得) unbearably; terribly"
+},
+{
+"w": "何必",
+"p": "hé bì",
+"en": "there is no need; why should"
+},
+{
+"w": "约束",
+"p": "yuē shù",
+"en": "to restrict; to limit to; to constrain; restriction; constraint"
+},
+{
+"w": "病房",
+"p": "bìng fáng",
+"en": "ward (of a hospital); sickroom"
+},
+{
+"w": "胡子",
+"p": "hú zi",
+"en": "beard; mustache or whiskers; facial hair; (coll.) bandit"
+},
+{
+"w": "内在",
+"p": "nèi zài",
+"en": "inner; internal; intrinsic; innate"
+},
+{
+"w": "研发",
+"p": "yán fā",
+"en": "research and development; to develop"
+},
+{
+"w": "西装",
+"p": "xī zhuāng",
+"en": "suit; Western-style clothes"
+},
+{
+"w": "猴",
+"p": "hóu",
+"en": "monkey"
+},
+{
+"w": "优惠",
+"p": "yōu huì",
+"en": "privilege; favorable (terms); preferential (treatment); discount (price)"
+},
+{
+"w": "公告",
+"p": "gōng gào",
+"en": "post; announcement"
+},
+{
+"w": "恶劣",
+"p": "è liè",
+"en": "vile; nasty; of very poor quality"
+},
+{
+"w": "答复",
+"p": "dá fù",
+"en": "variant of 答复; to answer; to reply; Reply to: (in email header)"
+},
+{
+"w": "忙碌",
+"p": "máng lù",
+"en": "busy; bustling"
+},
+{
+"w": "灰色",
+"p": "huī sè",
+"en": "gray; ash gray; grizzly; pessimistic; gloomy"
+},
+{
+"w": "高档",
+"p": "gāo dàng",
+"en": "superior quality; high grade; top grade"
+},
+{
+"w": "废话",
+"p": "fèi huà",
+"en": "nonsense; rubbish; superfluous words; You don't say!; No kidding! (gently sarcastic)"
+},
+{
+"w": "蝴蝶",
+"p": "hú dié",
+"en": "butterfly"
+},
+{
+"w": "销量",
+"p": "xiāo liàng",
+"en": "sales volume"
+},
+{
+"w": "灵活",
+"p": "líng huó",
+"en": "flexible; nimble; agile"
+},
+{
+"w": "辣椒",
+"p": "là jiāo",
+"en": "hot pepper; chili"
+},
+{
+"w": "跟随",
+"p": "gēn suí",
+"en": "to follow"
+},
+{
+"w": "嫩",
+"p": "nèn",
+"en": "young and tender; (of food) tender; lightly cooked; (of color) light; (of a person) inexperienced; unskilled; old variant of 嫩"
+},
+{
+"w": "分类",
+"p": "fēn lèi",
+"en": "to classify"
+},
+{
+"w": "沙滩",
+"p": "shā tān",
+"en": "beach; sandy shore"
+},
+{
+"w": "外部",
+"p": "wài bù",
+"en": "the outside; (attributive) external; exterior; surface"
+},
+{
+"w": "充足",
+"p": "chōng zú",
+"en": "adequate; sufficient; abundant"
+},
+{
+"w": "地毯",
+"p": "dì tǎn",
+"en": "carpet; rug"
+},
+{
+"w": "向上",
+"p": "xiàng shàng",
+"en": "upward; up; to advance; to try to improve oneself; to make progress"
+},
+{
+"w": "预约",
+"p": "yù yuē",
+"en": "booking; reservation; to book; to make an appointment"
+},
+{
+"w": "机制",
+"p": "jī zhì",
+"en": "mechanism; machine-processed; machine-made"
+},
+{
+"w": "艰苦",
+"p": "jiān kǔ",
+"en": "difficult; hard; arduous"
+},
+{
+"w": "抢救",
+"p": "qiǎng jiù",
+"en": "to rescue"
+},
+{
+"w": "摄像机",
+"p": "shè xiàng jī",
+"en": "video camera"
+},
+{
+"w": "一带",
+"p": "yī dài",
+"en": "region; district"
+},
+{
+"w": "热门",
+"p": "rè mén",
+"en": "popular; hot; in vogue"
+},
+{
+"w": "终点",
+"p": "zhōng diǎn",
+"en": "the end; end point; finishing line (in a race); destination; terminus"
+},
+{
+"w": "钢铁",
+"p": "gāng tiě",
+"en": "steel"
+},
+{
+"w": "名牌",
+"p": "míng pái",
+"en": "famous brand; nameplate; name tag"
+},
+{
+"w": "更换",
+"p": "gēng huàn",
+"en": "to replace (a worn-out tire etc); to change (one's address etc)"
+},
+{
+"w": "丢失",
+"p": "diū shī",
+"en": "to lose; to misplace"
+},
+{
+"w": "中断",
+"p": "zhōng duàn",
+"en": "to cut short; to break off; to discontinue; to interrupt"
+},
+{
+"w": "拜访",
+"p": "bài fǎng",
+"en": "to pay a visit; to call on"
+},
+{
+"w": "动态",
+"p": "dòng tài",
+"en": "movement; motion; development; trend; dynamic (science)"
+},
+{
+"w": "调节",
+"p": "tiáo jié",
+"en": "to adjust; to regulate; to harmonize; to reconcile (accountancy etc)"
+},
+{
+"w": "频繁",
+"p": "pín fán",
+"en": "frequently; often"
+},
+{
+"w": "地理",
+"p": "dì lǐ",
+"en": "geography"
+},
+{
+"w": "翅膀",
+"p": "chì bǎng",
+"en": "wing"
+},
+{
+"w": "数目",
+"p": "shù mù",
+"en": "amount; number"
+},
+{
+"w": "当选",
+"p": "dāng xuǎn",
+"en": "to be elected; to be selected"
+},
+{
+"w": "项链",
+"p": "xiàng liàn",
+"en": "necklace"
+},
+{
+"w": "鼓舞",
+"p": "gǔ wǔ",
+"en": "heartening (news); to boost (morale)"
+},
+{
+"w": "佩服",
+"p": "pèi fú",
+"en": "to admire"
+},
+{
+"w": "礼拜",
+"p": "lǐ bài",
+"en": "to attend a religious service; (coll.) week; (coll.) Sunday"
+},
+{
+"w": "妨碍",
+"p": "fáng ài",
+"en": "to hinder; to obstruct"
+},
+{
+"w": "花生",
+"p": "huā shēng",
+"en": "peanut; groundnut"
+},
+{
+"w": "评",
+"p": "píng",
+"en": "to discuss; to comment; to criticize; to judge; to choose (by public appraisal)"
+},
+{
+"w": "荣幸",
+"p": "róng xìng",
+"en": "honored (to have the privilege of ...)"
+},
+{
+"w": "言语",
+"p": "yán yǔ",
+"en": "words; speech; (spoken) language; to speak; to tell"
+},
+{
+"w": "怨",
+"p": "yuàn",
+"en": "to blame; (bound form) resentment; hatred; grudge"
+},
+{
+"w": "缓慢",
+"p": "huǎn màn",
+"en": "slow"
+},
+{
+"w": "再也",
+"p": "zài yě",
+"en": "(not) any more"
+},
+{
+"w": "行走",
+"p": "xíng zǒu",
+"en": "to walk"
+},
+{
+"w": "前景",
+"p": "qián jǐng",
+"en": "foreground; vista; (future) prospects; perspective"
+},
+{
+"w": "液体",
+"p": "yè tǐ",
+"en": "liquid"
+},
+{
+"w": "资本",
+"p": "zī běn",
+"en": "capital (economics)"
+},
+{
+"w": "出自",
+"p": "chū zì",
+"en": "to come from"
+},
+{
+"w": "误解",
+"p": "wù jiě",
+"en": "to misunderstand; misunderstanding"
+},
+{
+"w": "宴会",
+"p": "yàn huì",
+"en": "banquet; feast; dinner party"
+},
+{
+"w": "交代",
+"p": "jiāo dài",
+"en": "to transfer (duties to sb else); to give instructions; to tell (sb to do sth); to explain; to give an account; to brief; to confess; to account for oneself; (jocular) to come to a bad end"
+},
+{
+"w": "岸",
+"p": "àn",
+"en": "variant of 岸; bank; shore; beach; coast"
+},
+{
+"w": "由此",
+"p": "yóu cǐ",
+"en": "hereby; from this"
+},
+{
+"w": "经费",
+"p": "jīng fèi",
+"en": "funds; expenditure"
+},
+{
+"w": "联想",
+"p": "Lián xiǎng",
+"en": "Lenovo; to associate (cognitively); to make an associative connection; mental association; word prediction and auto-complete functions of input method editing programs"
+},
+{
+"w": "罚款",
+"p": "fá kuǎn",
+"en": "to fine; penalty; fine (monetary)"
+},
+{
+"w": "摇头",
+"p": "yáo tóu",
+"en": "to shake one's head"
+},
+{
+"w": "不顾",
+"p": "bù gù",
+"en": "in spite of; regardless of"
+},
+{
+"w": "租金",
+"p": "zū jīn",
+"en": "rent"
+},
+{
+"w": "点燃",
+"p": "diǎn rán",
+"en": "to ignite; to set on fire; aflame"
+},
+{
+"w": "歇",
+"p": "xiē",
+"en": "to rest; to take a break; to stop; to halt; (dialect) to sleep"
+},
+{
+"w": "心态",
+"p": "xīn tài",
+"en": "attitude (of the heart); state of one's psyche; way of thinking; mentality"
+},
+{
+"w": "侵略",
+"p": "qīn lu:è",
+"en": "to invade; invasion"
+},
+{
+"w": "来信",
+"p": "lái xìn",
+"en": "incoming letter; to send us a letter"
+},
+{
+"w": "总体",
+"p": "zǒng tǐ",
+"en": "completely; totally; total; entire; overall"
+},
+{
+"w": "原理",
+"p": "yuán lǐ",
+"en": "principle; theory"
+},
+{
+"w": "清晨",
+"p": "qīng chén",
+"en": "early morning"
+},
+{
+"w": "应对",
+"p": "yìng duì",
+"en": "to answer; to reply; to handle; to deal with; response"
+},
+{
+"w": "占有",
+"p": "zhàn yǒu",
+"en": "to have; to own; to hold; to occupy; to possess"
+},
+{
+"w": "何况",
+"p": "hé kuàng",
+"en": "let alone; to say nothing of; besides; what's more"
+},
+{
+"w": "消毒",
+"p": "xiāo dú",
+"en": "to disinfect; to sterilize"
+},
+{
+"w": "光线",
+"p": "guāng xiàn",
+"en": "light ray; light; illumination; lighting (for a photograph)"
+},
+{
+"w": "原先",
+"p": "yuán xiān",
+"en": "originally; original; former"
+},
+{
+"w": "删除",
+"p": "shān chú",
+"en": "to delete; to cancel"
+},
+{
+"w": "强度",
+"p": "qiáng dù",
+"en": "strength; intensity"
+},
+{
+"w": "枕头",
+"p": "zhěn tou",
+"en": "pillow"
+},
+{
+"w": "主导",
+"p": "zhǔ dǎo",
+"en": "leading; dominant; prevailing; to lead; to direct"
+},
+{
+"w": "车厢",
+"p": "chē xiāng",
+"en": "carriage"
+},
+{
+"w": "一次性",
+"p": "yī cì xìng",
+"en": "one-off (offer); one-time; single-use; disposable (goods)"
+},
+{
+"w": "变动",
+"p": "biàn dòng",
+"en": "to change; to fluctuate; change; fluctuation"
+},
+{
+"w": "失眠",
+"p": "shī mián",
+"en": "to suffer from insomnia"
+},
+{
+"w": "烧烤",
+"p": "shāo kǎo",
+"en": "barbecue; to roast"
+},
+{
+"w": "泉",
+"p": "quán",
+"en": "spring (small stream); mouth of a spring; coin (archaic)"
+},
+{
+"w": "漏洞",
+"p": "lòu dòng",
+"en": "leak; hole; gap; loophole"
+},
+{
+"w": "绳子",
+"p": "shéng zi",
+"en": "cord; string; rope"
+},
+{
+"w": "互动",
+"p": "hù dòng",
+"en": "to interact; interactive"
+},
+{
+"w": "传染",
+"p": "chuán rǎn",
+"en": "to infect; contagious"
+},
+{
+"w": "查询",
+"p": "chá xún",
+"en": "to check; to inquire; to consult (a document etc); inquiry; query"
+},
+{
+"w": "气象",
+"p": "qì xiàng",
+"en": "meteorological feature; meteorology; atmosphere; ambience; scene"
+},
+{
+"w": "铃声",
+"p": "líng shēng",
+"en": "ring; ringtone; bell stroke; tintinnabulation"
+},
+{
+"w": "逃走",
+"p": "táo zǒu",
+"en": "to escape; to flee; to run away"
+},
+{
+"w": "必需",
+"p": "bì xū",
+"en": "to need; to require; essential; indispensable"
+},
+{
+"w": "值班",
+"p": "zhí bān",
+"en": "to work a shift; on duty"
+},
+{
+"w": "研究所",
+"p": "yán jiū suǒ",
+"en": "research institute; graduate studies; graduate school"
+},
+{
+"w": "赛场",
+"p": "sài chǎng",
+"en": "racetrack; field (for athletics competition)"
+},
+{
+"w": "人力",
+"p": "rén lì",
+"en": "manpower; labor power"
+},
+{
+"w": "递",
+"p": "dì",
+"en": "to hand over; to pass on; to deliver; (bound form) progressively; in the proper order"
+},
+{
+"w": "低头",
+"p": "dī tóu",
+"en": "to bow the head; to yield; to give in"
+},
+{
+"w": "赞美",
+"p": "zàn měi",
+"en": "to admire; to praise; to eulogize"
+},
+{
+"w": "珍珠",
+"p": "zhēn zhū",
+"en": "pearl"
+},
+{
+"w": "辅助",
+"p": "fǔ zhù",
+"en": "to assist; to aid; supplementary; auxiliary"
+},
+{
+"w": "面向",
+"p": "miàn xiàng",
+"en": "to face; to turn towards; to incline to; geared towards; catering for"
+},
+{
+"w": "消费者",
+"p": "xiāo fèi zhě",
+"en": "consumer"
+},
+{
+"w": "延伸",
+"p": "yán shēn",
+"en": "to extend; to spread"
+},
+{
+"w": "加以",
+"p": "jiā yǐ",
+"en": "in addition; moreover; (used before a disyllabic verb to indicate that the action of the verb is applied to sth or sb previously mentioned); to apply (restrictions etc) to (sb); to give (support, consideration etc) to (sth)"
+},
+{
+"w": "痒",
+"p": "yǎng",
+"en": "variant of 痒; to itch; to tickle; to itch; to tickle"
+},
+{
+"w": "不停",
+"p": "bù tíng",
+"en": "incessant"
+},
+{
+"w": "设想",
+"p": "shè xiǎng",
+"en": "to imagine; to assume; to envisage; tentative plan; to have consideration for"
+},
+{
+"w": "月球",
+"p": "yuè qiú",
+"en": "the moon"
+},
+{
+"w": "疲劳",
+"p": "pí láo",
+"en": "fatigue; wearily; weariness; weary"
+},
+{
+"w": "挣钱",
+"p": "zhèng qián",
+"en": "to make money"
+},
+{
+"w": "拾",
+"p": "shè",
+"en": "to ascend in light steps; to pick up; to collate or arrange; ten (banker's anti-fraud numeral)"
+},
+{
+"w": "温和",
+"p": "wēn hé",
+"en": "mild; gentle; moderate; lukewarm"
+},
+{
+"w": "目录",
+"p": "mù lù",
+"en": "catalog; table of contents; directory (on computer hard drive); list; contents"
+},
+{
+"w": "耽误",
+"p": "dān wu",
+"en": "to delay; to hold up; to waste time; to interfere with"
+},
+{
+"w": "景象",
+"p": "jǐng xiàng",
+"en": "scene; sight (to behold)"
+},
+{
+"w": "彩虹",
+"p": "cǎi hóng",
+"en": "rainbow"
+},
+{
+"w": "干预",
+"p": "gān yù",
+"en": "to meddle; to intervene; intervention"
+},
+{
+"w": "柜台",
+"p": "guì tái",
+"en": "variant of 柜台; sales counter; front desk; bar; (of markets, medicines etc) OTC (over-the-counter); variant of 柜台"
+},
+{
+"w": "此后",
+"p": "cǐ hòu",
+"en": "after this; afterwards; hereafter"
+},
+{
+"w": "打包",
+"p": "dǎ bāo",
+"en": "to wrap; to pack; to put leftovers in a doggy bag for take-out; (computing) to package (i.e. create an archive file)"
+},
+{
+"w": "商标",
+"p": "shāng biāo",
+"en": "trademark; logo"
+},
+{
+"w": "升高",
+"p": "shēng gāo",
+"en": "to raise; to ascend"
+},
+{
+"w": "钓",
+"p": "diào",
+"en": "to fish with a hook and bait"
+},
+{
+"w": "健全",
+"p": "jiàn quán",
+"en": "robust; sound"
+},
+{
+"w": "远处",
+"p": "yuǎn chù",
+"en": "distant place"
+},
+{
+"w": "先前",
+"p": "xiān qián",
+"en": "before; previously"
+},
+{
+"w": "怪不得",
+"p": "guài bu de",
+"en": "no wonder!; so that's why!"
+},
+{
+"w": "模范",
+"p": "mó fàn",
+"en": "model; fine example"
+},
+{
+"w": "有毒",
+"p": "yǒu dú",
+"en": "poisonous"
+},
+{
+"w": "调动",
+"p": "diào dòng",
+"en": "to transfer; to maneuver (troops etc); movement of personnel; to mobilize; to bring into play"
+},
+{
+"w": "有益",
+"p": "yǒu yì",
+"en": "useful; beneficial; profitable"
+},
+{
+"w": "辅导",
+"p": "fǔ dǎo",
+"en": "to give guidance; to mentor; to counsel; to coach; to tutor"
+},
+{
+"w": "户外",
+"p": "hù wài",
+"en": "outdoor"
+},
+{
+"w": "急需",
+"p": "jí xū",
+"en": "to urgently need; urgent need"
+},
+{
+"w": "采购",
+"p": "cǎi gòu",
+"en": "to procure (for an enterprise etc); to purchase"
+},
+{
+"w": "牛仔裤",
+"p": "niú zǎi kù",
+"en": "jeans"
+},
+{
+"w": "注视",
+"p": "zhù shì",
+"en": "to look attentively at; to closely watch; to gaze at"
+},
+{
+"w": "凭借",
+"p": "píng jiè",
+"en": "to rely on; to depend on; by means of; thanks to; sth that one relies on"
+},
+{
+"w": "称号",
+"p": "chēng hào",
+"en": "name; term of address; title"
+},
+{
+"w": "浏览",
+"p": "liú lǎn",
+"en": "to skim over; to browse"
+},
+{
+"w": "叉",
+"p": "chā",
+"en": "fork; pitchfork; prong; pick; cross; to cross; be stuck; to diverge; to open (as legs)"
+},
+{
+"w": "墙壁",
+"p": "qiáng bì",
+"en": "wall"
+},
+{
+"w": "看作",
+"p": "kàn zuò",
+"en": "to look upon as; to regard as"
+},
+{
+"w": "仍旧",
+"p": "réng jiù",
+"en": "still (remaining); to remain (the same); yet"
+},
+{
+"w": "古典",
+"p": "gǔ diǎn",
+"en": "classical"
+},
+{
+"w": "橘子",
+"p": "jú zi",
+"en": "tangerine"
+},
+{
+"w": "预备",
+"p": "yù bèi",
+"en": "to prepare; to make ready; preparation; preparatory"
+},
+{
+"w": "斜",
+"p": "xié",
+"en": "inclined; slanting; oblique; tilting"
+},
+{
+"w": "有害",
+"p": "yǒu hài",
+"en": "destructive; harmful; damaging"
+},
+{
+"w": "看成",
+"p": "kàn chéng",
+"en": "to regard as"
+},
+{
+"w": "启发",
+"p": "qǐ fā",
+"en": "to enlighten; to explain (a text etc); to stimulate (a mental attitude); enlightenment; revelation"
+},
+{
+"w": "转化",
+"p": "zhuǎn huà",
+"en": "to change; to transform; isomerization (chemistry)"
+},
+{
+"w": "体贴",
+"p": "tǐ tiē",
+"en": "considerate (of other people's needs)"
+},
+{
+"w": "壶",
+"p": "hú",
+"en": "pot; classifier for bottled liquid"
+},
+{
+"w": "浇",
+"p": "jiāo",
+"en": "to pour liquid; to irrigate (using waterwheel); to water; to cast (molten metal); to mold"
+},
+{
+"w": "图书",
+"p": "tú shū",
+"en": "books (in a library or bookstore)"
+},
+{
+"w": "步骤",
+"p": "bù zhòu",
+"en": "procedure; step"
+},
+{
+"w": "乙",
+"p": "yǐ",
+"en": "second of the ten Heavenly Stems 干; second in order; letter \"B\" or Roman \"II\" in list \"A, B, C\", or \"I, II, III\" etc; second party (in legal contract, usually 方, as opposed to 方); ethyl; turning stroke (in Chinese characters), aka 折"
+},
+{
+"w": "电器",
+"p": "diàn qì",
+"en": "(electrical) appliance; device"
+},
+{
+"w": "梨",
+"p": "lí",
+"en": "pear"
+},
+{
+"w": "人事",
+"p": "rén shì",
+"en": "personnel; human resources; human affairs; ways of the world; (euphemism) sexuality"
+},
+{
+"w": "蜡烛",
+"p": "là zhú",
+"en": "candle"
+},
+{
+"w": "有利于",
+"p": "yǒu lì yú",
+"en": "to be advantageous to; to be beneficial for"
+},
+{
+"w": "时常",
+"p": "shí cháng",
+"en": "often; frequently"
+},
+{
+"w": "进化",
+"p": "jìn huà",
+"en": "evolution"
+},
+{
+"w": "高跟鞋",
+"p": "gāo gēn xié",
+"en": "high-heeled shoes"
+},
+{
+"w": "风光",
+"p": "fēng guāng",
+"en": "scene; view; sight; landscape; to be well-regarded"
+},
+{
+"w": "为难",
+"p": "wéi nán",
+"en": "to feel embarrassed or awkward; to make things difficult (for someone); to find things difficult (to do or manage)"
+},
+{
+"w": "上涨",
+"p": "shàng zhǎng",
+"en": "to rise; to go up"
+},
+{
+"w": "缘故",
+"p": "yuán gù",
+"en": "reason; cause"
+},
+{
+"w": "消极",
+"p": "xiāo jí",
+"en": "negative; passive; inactive"
+},
+{
+"w": "海外",
+"p": "hǎi wài",
+"en": "overseas; abroad"
+},
+{
+"w": "醋",
+"p": "cù",
+"en": "vinegar; jealousy (in love rivalry)"
+},
+{
+"w": "摔倒",
+"p": "shuāi dǎo",
+"en": "to fall down; to slip and fall; to throw sb to the ground"
+},
+{
+"w": "夸",
+"p": "kuā",
+"en": "used in 克; to boast; to exaggerate; to praise"
+},
+{
+"w": "支配",
+"p": "zhī pèi",
+"en": "to control; to dominate; to allocate"
+},
+{
+"w": "嗓子",
+"p": "sǎng zi",
+"en": "throat; voice"
+},
+{
+"w": "支出",
+"p": "zhī chū",
+"en": "to spend; to pay out; expenses; expenditure"
+},
+{
+"w": "分解",
+"p": "fēn jiě",
+"en": "to resolve; to decompose; to break down"
+},
+{
+"w": "诗歌",
+"p": "shī gē",
+"en": "poem"
+},
+{
+"w": "热量",
+"p": "rè liàng",
+"en": "heat; quantity of heat; calorific value"
+},
+{
+"w": "早晚",
+"p": "zǎo wǎn",
+"en": "morning and evening; (dialect) some time in the future; some day"
+},
+{
+"w": "周期",
+"p": "zhōu qī",
+"en": "period; cycle"
+},
+{
+"w": "亏",
+"p": "kuī",
+"en": "deficiency; deficit; luckily; it's lucky that...; (often ironically) fancy that..."
+},
+{
+"w": "直线",
+"p": "zhí xiàn",
+"en": "straight line; sharply (rise or fall)"
+},
+{
+"w": "口号",
+"p": "kǒu hào",
+"en": "slogan; catchphrase"
+},
+{
+"w": "救护车",
+"p": "jiù hù chē",
+"en": "ambulance"
+},
+{
+"w": "键盘",
+"p": "jiàn pán",
+"en": "keyboard"
+},
+{
+"w": "拆除",
+"p": "chāi chú",
+"en": "to tear down; to demolish; to dismantle; to remove"
+},
+{
+"w": "蜜蜂",
+"p": "mì fēng",
+"en": "bee; honeybee"
+},
+{
+"w": "繁荣",
+"p": "fán róng",
+"en": "prosperous; booming (economy)"
+},
+{
+"w": "递给",
+"p": "dì gěi",
+"en": "to hand it (i.e. the aforementioned item) to (sb)"
+},
+{
+"w": "册",
+"p": "cè",
+"en": "book; booklet; classifier for books"
+},
+{
+"w": "长度",
+"p": "cháng dù",
+"en": "length"
+},
+{
+"w": "煤",
+"p": "méi",
+"en": "coal"
+},
+{
+"w": "车库",
+"p": "chē kù",
+"en": "garage"
+},
+{
+"w": "摩擦",
+"p": "mó cā",
+"en": "friction; rubbing; chafing; fig. disharmony; conflict"
+},
+{
+"w": "形态",
+"p": "xíng tài",
+"en": "shape; form; pattern; morphology"
+},
+{
+"w": "宁可",
+"p": "nìng kě",
+"en": "preferably; one would prefer to...(or not to...); would rather; (would) be better to; (to pick) the lesser of two evils"
+},
+{
+"w": "不曾",
+"p": "bù céng",
+"en": "hasn't yet; hasn't ever"
+},
+{
+"w": "摄像",
+"p": "shè xiàng",
+"en": "to videotape"
+},
+{
+"w": "签订",
+"p": "qiān dìng",
+"en": "to agree to and sign (a treaty etc)"
+},
+{
+"w": "迎",
+"p": "yíng",
+"en": "to welcome; to meet; to forge ahead (esp. in the face of difficulties); to meet face to face"
+},
+{
+"w": "鸭子",
+"p": "yā zi",
+"en": "duck; male prostitute (slang)"
+},
+{
+"w": "间接",
+"p": "jiàn jiē",
+"en": "indirect"
+},
+{
+"w": "车主",
+"p": "chē zhǔ",
+"en": "vehicle owner"
+},
+{
+"w": "题材",
+"p": "tí cái",
+"en": "subject matter"
+},
+{
+"w": "通用",
+"p": "tōng yòng",
+"en": "to use anywhere, anytime (card, ticket etc); to be used by everyone (language, textbook etc); (of two or more things) interchangeable"
+},
+{
+"w": "用不着",
+"p": "yòng bu zháo",
+"en": "not need; have no use for"
+},
+{
+"w": "打交道",
+"p": "dǎ jiāo dào",
+"en": "to come into contact with; to have dealings"
+},
+{
+"w": "大致",
+"p": "dà zhì",
+"en": "more or less; roughly; approximately"
+},
+{
+"w": "当代",
+"p": "dāng dài",
+"en": "the present age; the contemporary era"
+},
+{
+"w": "零件",
+"p": "líng jiàn",
+"en": "part; component"
+},
+{
+"w": "雇佣",
+"p": "gù yōng",
+"en": "to employ; to hire"
+},
+{
+"w": "配备",
+"p": "pèi bèi",
+"en": "to allocate; to provide; to outfit with"
+},
+{
+"w": "泼",
+"p": "pō",
+"en": "to splash; to spill; rough and coarse; brutish"
+},
+{
+"w": "招待",
+"p": "zhāo dài",
+"en": "to hold a reception; to offer hospitality; to entertain (guests); to serve (customers)"
+},
+{
+"w": "性能",
+"p": "xìng néng",
+"en": "function; performance; behavior"
+},
+{
+"w": "加热",
+"p": "jiā rè",
+"en": "to heat"
+},
+{
+"w": "关怀",
+"p": "guān huái",
+"en": "care; solicitude; to show care for; concerned about; attentive to"
+},
+{
+"w": "电动",
+"p": "diàn dòng",
+"en": "electric-powered; (Tw) video game"
+},
+{
+"w": "赠送",
+"p": "zèng sòng",
+"en": "to present as a gift"
+},
+{
+"w": "流通",
+"p": "liú tōng",
+"en": "to circulate; to distribute; circulation; distribution"
+},
+{
+"w": "不时",
+"p": "bù shí",
+"en": "from time to time; now and then; occasionally; frequently"
+},
+{
+"w": "不得了",
+"p": "bù dé liǎo",
+"en": "desperately serious; disastrous; extremely; exceedingly"
+},
+{
+"w": "时髦",
+"p": "shí máo",
+"en": "in vogue; fashionable"
+},
+{
+"w": "一身",
+"p": "yī shēn",
+"en": "whole body; from head to toe; single person; a suit of clothes"
+},
+{
+"w": "拥挤",
+"p": "yōng jǐ",
+"en": "crowded; to throng; congestion"
+},
+{
+"w": "支票",
+"p": "zhī piào",
+"en": "check (bank); cheque"
+},
+{
+"w": "点心",
+"p": "diǎn xin",
+"en": "light refreshments; pastry; dim sum (in Cantonese cooking); dessert"
+},
+{
+"w": "番茄",
+"p": "fān qié",
+"en": "tomato"
+},
+{
+"w": "比喻",
+"p": "bǐ yù",
+"en": "to compare; to liken to; metaphor; analogy; figure of speech"
+},
+{
+"w": "到期",
+"p": "dào qī",
+"en": "to fall due (loan etc); to expire (visa etc); to mature (investment bond etc)"
+},
+{
+"w": "修建",
+"p": "xiū jiàn",
+"en": "to build; to construct"
+},
+{
+"w": "正规",
+"p": "zhèng guī",
+"en": "regular; according to standards"
+},
+{
+"w": "高大",
+"p": "gāo dà",
+"en": "tall; lofty; towering"
+},
+{
+"w": "为主",
+"p": "wéi zhǔ",
+"en": "to rely mainly on; to attach most importance to"
+},
+{
+"w": "硬币",
+"p": "yìng bì",
+"en": "coin"
+},
+{
+"w": "动画",
+"p": "dòng huà",
+"en": "animation; cartoon"
+},
+{
+"w": "特性",
+"p": "tè xìng",
+"en": "property; characteristic"
+},
+{
+"w": "草原",
+"p": "cǎo yuán",
+"en": "grassland; prairie"
+},
+{
+"w": "灾",
+"p": "zāi",
+"en": "disaster; calamity; variant of 灾; old variant of 灾"
+},
+{
+"w": "凡是",
+"p": "fán shì",
+"en": "each and every; every; all; any"
+},
+{
+"w": "无奈",
+"p": "wú nài",
+"en": "to have no alternative; frustrated; exasperated; helpless; (conjunction) but unfortunately"
+},
+{
+"w": "依照",
+"p": "yī zhào",
+"en": "according to; in light of"
+},
+{
+"w": "小麦",
+"p": "xiǎo mài",
+"en": "wheat"
+},
+{
+"w": "煤气",
+"p": "méi qì",
+"en": "coal gas; gas (fuel)"
+},
+{
+"w": "脆",
+"p": "cuì",
+"en": "old variant of 脆; brittle; fragile; crisp; crunchy; clear and loud voice"
+},
+{
+"w": "成年",
+"p": "chéng nián",
+"en": "to grow to adulthood; fully grown; adult; the whole year"
+},
+{
+"w": "大象",
+"p": "dà xiàng",
+"en": "elephant"
+},
+{
+"w": "残疾",
+"p": "cán jí",
+"en": "disabled; handicapped; deformity on a person or animal"
+},
+{
+"w": "补贴",
+"p": "bǔ tiē",
+"en": "to subsidize; subsidy; allowance; to supplement (one's salary etc); benefit"
+},
+{
+"w": "长远",
+"p": "cháng yuǎn",
+"en": "long-term; long-range"
+},
+{
+"w": "迷路",
+"p": "mí lù",
+"en": "to lose the way; lost; labyrinth; labyrinthus vestibularis (of the inner ear)"
+},
+{
+"w": "印刷",
+"p": "yìn shuā",
+"en": "to print; printing"
+},
+{
+"w": "外形",
+"p": "wài xíng",
+"en": "figure; shape; external form; contour"
+},
+{
+"w": "制成",
+"p": "zhì chéng",
+"en": "to manufacture; to turn out (a product)"
+},
+{
+"w": "赠",
+"p": "zèng",
+"en": "to give as a present; to repel; to bestow an honorary title after death (old)"
+},
+{
+"w": "英俊",
+"p": "yīng jùn",
+"en": "handsome"
+},
+{
+"w": "舍不得",
+"p": "shě bu de",
+"en": "to hate to do sth; to hate to part with; to begrudge"
+},
+{
+"w": "日程",
+"p": "rì chéng",
+"en": "schedule; itinerary"
+},
+{
+"w": "台风",
+"p": "tái fēng",
+"en": "stage presence, poise; typhoon"
+},
+{
+"w": "承办",
+"p": "chéng bàn",
+"en": "to undertake; to accept a contract"
+},
+{
+"w": "初期",
+"p": "chū qī",
+"en": "initial stage; beginning period"
+},
+{
+"w": "搞好",
+"p": "gǎo hǎo",
+"en": "to do well at; to do a good job"
+},
+{
+"w": "敲门",
+"p": "qiāo mén",
+"en": "to knock on a door"
+},
+{
+"w": "因而",
+"p": "yīn ér",
+"en": "therefore; as a result; thus; and as a result, ..."
+},
+{
+"w": "指标",
+"p": "zhǐ biāo",
+"en": "(production) target; quota; index; indicator; sign"
+},
+{
+"w": "融化",
+"p": "róng huà",
+"en": "to melt; to thaw; to dissolve; to blend into; to combine"
+},
+{
+"w": "巧妙",
+"p": "qiǎo miào",
+"en": "ingenious; clever; ingenuity; artifice"
+},
+{
+"w": "在线",
+"p": "zài xiàn",
+"en": "online"
+},
+{
+"w": "河流",
+"p": "hé liú",
+"en": "river"
+},
+{
+"w": "通行",
+"p": "tōng xíng",
+"en": "to go through; to pass through; to be in general use"
+},
+{
+"w": "付款",
+"p": "fù kuǎn",
+"en": "to pay a sum of money; payment"
+},
+{
+"w": "污水",
+"p": "wū shuǐ",
+"en": "sewage"
+},
+{
+"w": "眉毛",
+"p": "méi mao",
+"en": "eyebrow"
+},
+{
+"w": "学历",
+"p": "xué lì",
+"en": "educational background; academic qualifications"
+},
+{
+"w": "一代",
+"p": "yī dài",
+"en": "generation"
+},
+{
+"w": "被动",
+"p": "bèi dòng",
+"en": "passive"
+},
+{
+"w": "纪念日",
+"p": "jì niàn rì",
+"en": "day of commemoration; memorial day"
+},
+{
+"w": "增大",
+"p": "zēng dà",
+"en": "to enlarge; to amplify; to magnify"
+},
+{
+"w": "课题",
+"p": "kè tí",
+"en": "task; problem; issue"
+},
+{
+"w": "聘请",
+"p": "pìn qǐng",
+"en": "to engage; to hire (a lawyer etc)"
+},
+{
+"w": "门诊",
+"p": "mén zhěn",
+"en": "outpatient service"
+},
+{
+"w": "开幕",
+"p": "kāi mù",
+"en": "to open (a conference); to inaugurate"
+},
+{
+"w": "树木",
+"p": "shù mù",
+"en": "tree"
+},
+{
+"w": "窗帘",
+"p": "chuāng lián",
+"en": "window curtains"
+},
+{
+"w": "胜负",
+"p": "shèng fù",
+"en": "victory or defeat; the outcome of a battle"
+},
+{
+"w": "开幕式",
+"p": "kāi mù shì",
+"en": "opening ceremony"
+},
+{
+"w": "鸽子",
+"p": "gē zi",
+"en": "pigeon; dove; various birds of the family Columbidae"
+},
+{
+"w": "特有",
+"p": "tè yǒu",
+"en": "specific (to); characteristic (of); distinctive"
+},
+{
+"w": "领带",
+"p": "lǐng dài",
+"en": "necktie"
+},
+{
+"w": "熬夜",
+"p": "áo yè",
+"en": "to stay up late or all night"
+},
+{
+"w": "折扣",
+"p": "zhé kòu",
+"en": "discount"
+},
+{
+"w": "舅舅",
+"p": "jiù jiu",
+"en": "mother's brother; maternal uncle (informal)"
+},
+{
+"w": "主观",
+"p": "zhǔ guān",
+"en": "subjective"
+},
+{
+"w": "依法",
+"p": "yī fǎ",
+"en": "legal (proceedings); according to law"
+},
+{
+"w": "先后",
+"p": "xiān hòu",
+"en": "early or late; priority; in succession; one after another"
+},
+{
+"w": "敢于",
+"p": "gǎn yú",
+"en": "to have the courage to do sth; to dare to; bold in"
+},
+{
+"w": "摩托",
+"p": "mó tuō",
+"en": "motor (loanword); motorbike"
+},
+{
+"w": "烤肉",
+"p": "kǎo ròu",
+"en": "barbecue (lit. roast meat)"
+},
+{
+"w": "天然气",
+"p": "tiān rán qì",
+"en": "natural gas"
+},
+{
+"w": "对应",
+"p": "duì yìng",
+"en": "to correspond (to); to be equivalent to; to be a counterpart to"
+},
+{
+"w": "书房",
+"p": "shū fáng",
+"en": "study (room); studio"
+},
+{
+"w": "明亮",
+"p": "míng liàng",
+"en": "bright; shining; glittering; to become clear"
+},
+{
+"w": "总数",
+"p": "zǒng shù",
+"en": "total; sum; aggregate"
+},
+{
+"w": "剪刀",
+"p": "jiǎn dāo",
+"en": "scissors"
+},
+{
+"w": "合影",
+"p": "hé yǐng",
+"en": "to take a joint photo; group photo"
+},
+{
+"w": "食用",
+"p": "shí yòng",
+"en": "to eat; to consume; edible"
+},
+{
+"w": "操心",
+"p": "cāo xīn",
+"en": "to worry about"
+},
+{
+"w": "上当",
+"p": "shàng dàng",
+"en": "taken in (by sb's deceit); to be fooled; to be duped"
+},
+{
+"w": "过期",
+"p": "guò qī",
+"en": "to be overdue; to exceed the time limit; to expire (as in expiration date)"
+},
+{
+"w": "大于",
+"p": "dà yú",
+"en": "greater than; bigger than; more than"
+},
+{
+"w": "中期",
+"p": "zhōng qī",
+"en": "middle (of a period of time); medium-term (plan, forecast etc)"
+},
+{
+"w": "迷信",
+"p": "mí xìn",
+"en": "superstition; to have a superstitious belief (in sth)"
+},
+{
+"w": "存放",
+"p": "cún fàng",
+"en": "to deposit; to store; to leave in sb's care"
+},
+{
+"w": "谦虚",
+"p": "qiān xū",
+"en": "modest; self-effacing; to make modest remarks"
+},
+{
+"w": "科研",
+"p": "kē yán",
+"en": "(scientific) research"
+},
+{
+"w": "测验",
+"p": "cè yàn",
+"en": "test; to test"
+},
+{
+"w": "高效",
+"p": "gāo xiào",
+"en": "efficient; highly effective"
+},
+{
+"w": "水库",
+"p": "shuǐ kù",
+"en": "reservoir"
+},
+{
+"w": "此前",
+"p": "cǐ qián",
+"en": "before this; before then; previously"
+},
+{
+"w": "丙",
+"p": "bǐng",
+"en": "third of the ten Heavenly Stems 干; third in order; letter \"C\" or Roman \"III\" in list \"A, B, C\", or \"I, II, III\" etc; ancient Chinese compass point: 165°; propyl"
+},
+{
+"w": "抽屉",
+"p": "chōu ti",
+"en": "drawer"
+},
+{
+"w": "叙述",
+"p": "xù shù",
+"en": "to relate (a story or information); to tell or talk about; to recount; narration; telling"
+},
+{
+"w": "大米",
+"p": "dà mǐ",
+"en": "(husked) rice"
+},
+{
+"w": "成效",
+"p": "chéng xiào",
+"en": "effect; result"
+},
+{
+"w": "傍晚",
+"p": "bàng wǎn",
+"en": "in the evening; when night falls; towards evening; at night fall; at dusk"
+},
+{
+"w": "胡说",
+"p": "hú shuō",
+"en": "to talk nonsense; drivel"
+},
+{
+"w": "匆忙",
+"p": "cōng máng",
+"en": "hasty; hurried"
+},
+{
+"w": "保养",
+"p": "bǎo yǎng",
+"en": "to take good care of (or conserve) one's health; to keep in good repair; to maintain; maintenance"
+},
+{
+"w": "转让",
+"p": "zhuǎn ràng",
+"en": "to transfer (ownership, rights etc)"
+},
+{
+"w": "失恋",
+"p": "shī liàn",
+"en": "to lose one's love; to break up (in a romantic relationship); to feel jilted"
+},
+{
+"w": "动员",
+"p": "dòng yuán",
+"en": "to mobilize; mobilization"
+},
+{
+"w": "火腿",
+"p": "huǒ tuǐ",
+"en": "ham"
+},
+{
+"w": "工艺",
+"p": "gōng yì",
+"en": "arts and crafts; industrial arts"
+},
+{
+"w": "狡猾",
+"p": "jiǎo huá",
+"en": "crafty; cunning; sly"
+},
+{
+"w": "领取",
+"p": "lǐng qǔ",
+"en": "to receive; to draw; to get"
+},
+{
+"w": "神情",
+"p": "shén qíng",
+"en": "look; expression"
+},
+{
+"w": "外公",
+"p": "wài gōng",
+"en": "(coll.) mother's father; maternal grandfather"
+},
+{
+"w": "增多",
+"p": "zēng duō",
+"en": "to increase; to grow in number"
+},
+{
+"w": "齐全",
+"p": "qí quán",
+"en": "complete; comprehensive"
+},
+{
+"w": "展出",
+"p": "zhǎn chū",
+"en": "to put on display; to be on show; to exhibit"
+},
+{
+"w": "路人",
+"p": "lù rén",
+"en": "passer-by; stranger"
+},
+{
+"w": "光滑",
+"p": "guāng huá",
+"en": "glossy; sleek; smooth"
+},
+{
+"w": "不能不",
+"p": "bù néng bù",
+"en": "have to; cannot but"
+},
+{
+"w": "发抖",
+"p": "fā dǒu",
+"en": "to tremble; to shake; to shiver"
+},
+{
+"w": "优质",
+"p": "yōu zhì",
+"en": "excellent quality"
+},
+{
+"w": "灰尘",
+"p": "huī chén",
+"en": "dust"
+},
+{
+"w": "盼望",
+"p": "pàn wàng",
+"en": "to hope for; to look forward to"
+},
+{
+"w": "输出",
+"p": "shū chū",
+"en": "to export; to output"
+},
+{
+"w": "轮流",
+"p": "lún liú",
+"en": "to alternate; to take turns"
+},
+{
+"w": "硬件",
+"p": "yìng jiàn",
+"en": "hardware"
+},
+{
+"w": "拖鞋",
+"p": "tuō xié",
+"en": "slippers; sandals; flip-flops"
+},
+{
+"w": "游泳池",
+"p": "yóu yǒng chí",
+"en": "swimming pool"
+},
+{
+"w": "信箱",
+"p": "xìn xiāng",
+"en": "mailbox; post office box"
+},
+{
+"w": "调解",
+"p": "tiáo jiě",
+"en": "to mediate; to bring parties to an agreement"
+},
+{
+"w": "山区",
+"p": "shān qū",
+"en": "mountain area"
+},
+{
+"w": "幸亏",
+"p": "xìng kuī",
+"en": "fortunately; luckily"
+},
+{
+"w": "明信片",
+"p": "míng xìn piàn",
+"en": "postcard"
+},
+{
+"w": "好评",
+"p": "hǎo píng",
+"en": "favorable criticism; positive evaluation"
+},
+{
+"w": "配套",
+"p": "pèi tào",
+"en": "to form a complete set; compatible; matching; complementary"
+},
+{
+"w": "公式",
+"p": "gōng shì",
+"en": "formula"
+},
+{
+"w": "驾照",
+"p": "jià zhào",
+"en": "driver's license"
+},
+{
+"w": "水分",
+"p": "shuǐ fèn",
+"en": "moisture content; (fig.) overstatement; padding"
+},
+{
+"w": "辈",
+"p": "bèi",
+"en": "lifetime; generation; group of people; class; classifier for generations"
+},
+{
+"w": "单一",
+"p": "dān yī",
+"en": "single; only; sole"
+},
+{
+"w": "治理",
+"p": "zhì lǐ",
+"en": "to govern; to administer; to manage; to control; governance"
+},
+{
+"w": "姑姑",
+"p": "gū gu",
+"en": "paternal aunt"
+},
+{
+"w": "幅度",
+"p": "fú dù",
+"en": "width; extent; range; scope"
+},
+{
+"w": "悲观",
+"p": "bēi guān",
+"en": "pessimistic"
+},
+{
+"w": "率领",
+"p": "shuài lǐng",
+"en": "to lead; to command; to head"
+},
+{
+"w": "创立",
+"p": "chuàng lì",
+"en": "to establish; to set up; to found"
+},
+{
+"w": "祖先",
+"p": "zǔ xiān",
+"en": "ancestors; forebears; (biology) ancestral species; ancient species from which present-day species evolved"
+},
+{
+"w": "肥皂",
+"p": "féi zào",
+"en": "soap"
+},
+{
+"w": "委屈",
+"p": "wěi qu",
+"en": "to feel wronged; to cause sb to feel wronged; grievance"
+},
+{
+"w": "儿女",
+"p": "ér nǚ",
+"en": "children; sons and daughters; a young man and a young woman (in love)"
+},
+{
+"w": "账号",
+"p": "zhàng hào",
+"en": "account; username"
+},
+{
+"w": "薄弱",
+"p": "bó ruò",
+"en": "weak; frail"
+},
+{
+"w": "主办",
+"p": "zhǔ bàn",
+"en": "to organize; to host (a conference or sports event)"
+},
+{
+"w": "公认",
+"p": "gōng rèn",
+"en": "publicly known (to be); accepted (as)"
+},
+{
+"w": "平原",
+"p": "píng yuán",
+"en": "field; plain"
+},
+{
+"w": "住宿",
+"p": "zhù sù",
+"en": "to stay at; lodging; accommodation"
+},
+{
+"w": "站台",
+"p": "zhàn tái",
+"en": "platform (at a railway station); (Tw) (of an influential person) to publicly lend one's support (e.g. for an election candidate); (Tw) website"
+},
+{
+"w": "跑道",
+"p": "pǎo dào",
+"en": "athletic track; track; runway (i.e. airstrip)"
+},
+{
+"w": "生成",
+"p": "shēng chéng",
+"en": "to generate; to produce; to form; to be formed; to come into being; to be born with; to be blessed with"
+},
+{
+"w": "暴雨",
+"p": "bào yǔ",
+"en": "torrential rain; rainstorm"
+},
+{
+"w": "勤奋",
+"p": "qín fèn",
+"en": "hardworking; diligent"
+},
+{
+"w": "寿命",
+"p": "shòu mìng",
+"en": "life span; life expectancy; lifetime (of a machine)"
+},
+{
+"w": "划分",
+"p": "huà fēn",
+"en": "to divide up; to partition; to differentiate"
+},
+{
+"w": "体积",
+"p": "tǐ jī",
+"en": "volume; bulk"
+},
+{
+"w": "原有",
+"p": "yuán yǒu",
+"en": "original; former"
+},
+{
+"w": "周到",
+"p": "zhōu dào",
+"en": "thoughtful; considerate; attentive; thorough; also pr. [zhōu dao]"
+},
+{
+"w": "床单",
+"p": "chuáng dān",
+"en": "bed sheet"
+},
+{
+"w": "试用",
+"p": "shì yòng",
+"en": "to try sth out; to be on probation"
+},
+{
+"w": "雨水",
+"p": "Yǔ shuǐ",
+"en": "Yushui or Rain Water, 2nd of the 24 solar terms 二十四节气 19th February-5th March; rainwater; rainfall; rain"
+},
+{
+"w": "地形",
+"p": "dì xíng",
+"en": "topography; terrain; landform"
+},
+{
+"w": "比方",
+"p": "bǐ fang",
+"en": "analogy; instance; for instance"
+},
+{
+"w": "罐头",
+"p": "guàn tou",
+"en": "tin; can"
+},
+{
+"w": "风度",
+"p": "fēng dù",
+"en": "elegance (for men); elegant demeanor; grace; poise"
+},
+{
+"w": "尖锐",
+"p": "jiān ruì",
+"en": "sharp; intense; penetrating; pointed; acute (illness)"
+},
+{
+"w": "酱油",
+"p": "jiàng yóu",
+"en": "soy sauce"
+},
+{
+"w": "急诊",
+"p": "jí zhěn",
+"en": "to give or receive urgent medical treatment; emergency treatment (at a hospital emergency department, or from a doctor on a house call)"
+},
+{
+"w": "柜子",
+"p": "guì zi",
+"en": "cupboard; cabinet"
+},
+{
+"w": "艰巨",
+"p": "jiān jù",
+"en": "arduous; terrible (task); very difficult; formidable"
+},
+{
+"w": "滑冰",
+"p": "huá bīng",
+"en": "to skate; skating"
+},
+{
+"w": "惭愧",
+"p": "cán kuì",
+"en": "ashamed"
+},
+{
+"w": "乘车",
+"p": "chéng chē",
+"en": "to ride (in a car or carriage); to drive; to motor"
+},
+{
+"w": "字幕",
+"p": "zì mù",
+"en": "caption; subtitle"
+},
+{
+"w": "亚军",
+"p": "yà jūn",
+"en": "second place (in a sports contest); runner-up"
+},
+{
+"w": "振动",
+"p": "zhèn dòng",
+"en": "to vibrate; to shake; vibration"
+},
+{
+"w": "学科",
+"p": "xué kē",
+"en": "subject; branch of learning; course; academic discipline"
+},
+{
+"w": "号召",
+"p": "hào zhào",
+"en": "to call; to appeal"
+},
+{
+"w": "感想",
+"p": "gǎn xiǎng",
+"en": "impressions; reflections; thoughts"
+},
+{
+"w": "执照",
+"p": "zhí zhào",
+"en": "license; permit"
+},
+{
+"w": "提倡",
+"p": "tí chàng",
+"en": "to promote; to advocate"
+},
+{
+"w": "报答",
+"p": "bào dá",
+"en": "to repay; to requite"
+},
+{
+"w": "产量",
+"p": "chǎn liàng",
+"en": "output"
+},
+{
+"w": "大都",
+"p": "Dà dū",
+"en": "Dadu, capital of China during the Yuan Dynasty (1280-1368), modern day Beijing; for the most part; on the whole; also pr. [dà dū]; for the most part; on the whole; metropolitan"
+},
+{
+"w": "南北",
+"p": "nán běi",
+"en": "north and south; north to south"
+},
+{
+"w": "香肠",
+"p": "xiāng cháng",
+"en": "sausage"
+},
+{
+"w": "昆虫",
+"p": "kūn chóng",
+"en": "insect"
+},
+{
+"w": "餐饮",
+"p": "cān yǐn",
+"en": "food and beverage; catering; repast"
+},
+{
+"w": "坦率",
+"p": "tǎn shuài",
+"en": "frank (discussion); blunt; open"
+},
+{
+"w": "均匀",
+"p": "jūn yún",
+"en": "even; well-distributed; homogeneous; well-proportioned (figure, body etc)"
+},
+{
+"w": "舍得",
+"p": "shě de",
+"en": "to be willing to part with sth"
+},
+{
+"w": "火柴",
+"p": "huǒ chái",
+"en": "match (for lighting fire)"
+},
+{
+"w": "收据",
+"p": "shōu jù",
+"en": "receipt"
+},
+{
+"w": "诚恳",
+"p": "chéng kěn",
+"en": "sincere; honest; cordial"
+},
+{
+"w": "为期",
+"p": "wéi qī",
+"en": "(to be done) by (a certain date); lasting (a certain time)"
+},
+{
+"w": "面貌",
+"p": "miàn mào",
+"en": "face; features; appearance; look"
+},
+{
+"w": "南极",
+"p": "nán jí",
+"en": "south pole"
+},
+{
+"w": "多亏",
+"p": "duō kuī",
+"en": "thanks to; luckily"
+},
+{
+"w": "纪录片",
+"p": "jì lù piàn",
+"en": "newsreel; documentary (film or TV program)"
+},
+{
+"w": "汗水",
+"p": "hàn shuǐ",
+"en": "sweat; perspiration"
+},
+{
+"w": "姥姥",
+"p": "lǎo lao",
+"en": "(coll.) mother's mother; maternal grandmother"
+},
+{
+"w": "离职",
+"p": "lí zhí",
+"en": "to leave one's job temporarily (e.g. for study); to leave one's job; to resign"
+},
+{
+"w": "法制",
+"p": "fǎ zhì",
+"en": "legal system and institutions; made in France"
+},
+{
+"w": "桔子",
+"p": "jú zi",
+"en": "tangerine; also written 橘子"
+},
+{
+"w": "丝绸",
+"p": "sī chóu",
+"en": "silk cloth; silk"
+},
+{
+"w": "团长",
+"p": "tuán zhǎng",
+"en": "regimental command; head of a delegation; group buy organizer; group-buying coordinator"
+},
+{
+"w": "城区",
+"p": "chéng qū",
+"en": "city district; urban area"
+},
+{
+"w": "麦克风",
+"p": "mài kè fēng",
+"en": "microphone (loanword)"
+},
+{
+"w": "大批",
+"p": "dà pī",
+"en": "large quantities of"
+},
+{
+"w": "戒烟",
+"p": "jiè yān",
+"en": "to give up smoking"
+},
+{
+"w": "正如",
+"p": "zhèng rú",
+"en": "just as; precisely as"
+},
+{
+"w": "高原",
+"p": "gāo yuán",
+"en": "plateau"
+},
+{
+"w": "考核",
+"p": "kǎo hé",
+"en": "to examine; to check up on; to assess; to review; appraisal"
+},
+{
+"w": "寿司",
+"p": "shòu sī",
+"en": "sushi"
+},
+{
+"w": "物业",
+"p": "wù yè",
+"en": "property; real estate; abbr. for 物业管理, property management"
+},
+{
+"w": "游览",
+"p": "yóu lǎn",
+"en": "to go sightseeing; to tour; to visit"
+},
+{
+"w": "抽象",
+"p": "chōu xiàng",
+"en": "abstract; abstraction"
+},
+{
+"w": "悠久",
+"p": "yōu jiǔ",
+"en": "long (tradition, history etc)"
+},
+{
+"w": "外观",
+"p": "wài guān",
+"en": "outward appearance"
+},
+{
+"w": "对立",
+"p": "duì lì",
+"en": "to oppose; to set sth against; to be antagonistic to; antithetical; relative opposite"
+},
+{
+"w": "推行",
+"p": "tuī xíng",
+"en": "to put into effect; to carry out"
+},
+{
+"w": "加深",
+"p": "jiā shēn",
+"en": "to deepen"
+},
+{
+"w": "调研",
+"p": "diào yán",
+"en": "to investigate and research; research; investigation"
+},
+{
+"w": "丰收",
+"p": "fēng shōu",
+"en": "bumper harvest"
+},
+{
+"w": "水产品",
+"p": "shuǐ chǎn pǐn",
+"en": "aquatic products (including fish, crabs, seaweed etc)"
+},
+{
+"w": "胆小",
+"p": "dǎn xiǎo",
+"en": "cowardice; timid"
+},
+{
+"w": "一口气",
+"p": "yī kǒu qì",
+"en": "one breath; in one breath; at a stretch"
+},
+{
+"w": "确立",
+"p": "què lì",
+"en": "to establish; to institute"
+},
+{
+"w": "责备",
+"p": "zé bèi",
+"en": "to blame; to criticize; condemnation; reproach"
+},
+{
+"w": "酒鬼",
+"p": "jiǔ guǐ",
+"en": "drunkard"
+},
+{
+"w": "刻苦",
+"p": "kè kǔ",
+"en": "hardworking; assiduous"
+},
+{
+"w": "超速",
+"p": "chāo sù",
+"en": "to exceed the speed limit; to speed; high-speed"
+},
+{
+"w": "北极",
+"p": "běi jí",
+"en": "the North Pole; the Arctic Pole; the north magnetic pole"
+},
+{
+"w": "除夕",
+"p": "Chú xī",
+"en": "lunar New Year's Eve"
+},
+{
+"w": "博览会",
+"p": "bó lǎn huì",
+"en": "exposition; international fair"
+},
+{
+"w": "管子",
+"p": "Guǎn zǐ",
+"en": "Guanzi or Guan Zhong 管仲 (-645 BC), famous politician of Qi 齐国 of Spring and Autumn period; Guanzi, classical book containing writings of Guan Zhong and his school; tube; pipe; drinking straw"
+},
+{
+"w": "处分",
+"p": "chǔ fèn",
+"en": "to discipline sb; to punish; disciplinary action; to deal with (a matter)"
+},
+{
+"w": "长寿",
+"p": "Cháng shòu",
+"en": "Changshou suburban district of Chongqing municipality, formerly in Sichuan; longevity; long-lived"
+},
+{
+"w": "小气",
+"p": "xiǎo qì",
+"en": "stingy; miserly; narrow-minded; petty"
+},
+{
+"w": "接连",
+"p": "jiē lián",
+"en": "on end; in a row; in succession"
+},
+{
+"w": "修养",
+"p": "xiū yǎng",
+"en": "accomplishment; training; self-cultivation"
+},
+{
+"w": "不耐烦",
+"p": "bù nài fán",
+"en": "impatient; to lose patience"
+},
+{
+"w": "华语",
+"p": "Huá yǔ",
+"en": "Chinese language"
+},
+{
+"w": "问卷",
+"p": "wèn juàn",
+"en": "questionnaire"
+},
+{
+"w": "慰问",
+"p": "wèi wèn",
+"en": "to express sympathy, greetings, consolation etc"
+},
+{
+"w": "磁带",
+"p": "cí dài",
+"en": "magnetic tape"
+},
+{
+"w": "嚷",
+"p": "rǎng",
+"en": "to shout; to bellow; to make a big deal of sth; to make a fuss about sth"
+},
+{
+"w": "跟前",
+"p": "gēn qián",
+"en": "the front (of); (in) front; (in) sb's presence; just before (a date); (of children, parents etc) at one's side; living with one"
+},
+{
+"w": "往返",
+"p": "wǎng fǎn",
+"en": "to go back and forth; to go to and fro; to do a round trip"
+},
+{
+"w": "增进",
+"p": "zēng jìn",
+"en": "to promote; to enhance; to further; to advance (a cause etc)"
+},
+{
+"w": "灾害",
+"p": "zāi hài",
+"en": "calamity; disaster"
+},
+{
+"w": "深远",
+"p": "shēn yuǎn",
+"en": "far-reaching; profound and long-lasting"
+},
+{
+"w": "音量",
+"p": "yīn liàng",
+"en": "loudness; volume"
+},
+{
+"w": "年夜饭",
+"p": "nián yè fàn",
+"en": "New Year's Eve family dinner"
+},
+{
+"w": "快活",
+"p": "kuài huo",
+"en": "happy; cheerful"
+},
+{
+"w": "轻视",
+"p": "qīng shì",
+"en": "contempt; contemptuous; to despise; to scorn; scornful"
+},
+{
+"w": "文艺",
+"p": "wén yì",
+"en": "literature and art"
+},
+{
+"w": "制约",
+"p": "zhì yuē",
+"en": "to restrict; condition"
+},
+{
+"w": "涨价",
+"p": "zhǎng jià",
+"en": "to appreciate (in value); to increase in price"
+},
+{
+"w": "招生",
+"p": "zhāo shēng",
+"en": "to enroll new students; to get students"
+},
+{
+"w": "样式",
+"p": "yàng shì",
+"en": "type; style"
+},
+{
+"w": "亲情",
+"p": "qīn qíng",
+"en": "affection; family love; love, esp. within a married couple or between parents and children"
+},
+{
+"w": "心疼",
+"p": "xīn téng",
+"en": "to love dearly; to feel sorry for sb; to regret; to grudge; to be distressed"
+},
+{
+"w": "住址",
+"p": "zhù zhǐ",
+"en": "address"
+},
+{
+"w": "疼爱",
+"p": "téng ài",
+"en": "to love dearly"
+},
+{
+"w": "吃亏",
+"p": "chī kuī",
+"en": "to suffer losses; to come to grief; to lose out; to get the worst of it; to be at a disadvantage"
+},
+{
+"w": "苗条",
+"p": "miáo tiao",
+"en": "(of a woman) slim; slender; graceful"
+},
+{
+"w": "附件",
+"p": "fù jiàn",
+"en": "enclosure; attachment (email); appendix"
+},
+{
+"w": "化石",
+"p": "huà shí",
+"en": "fossil"
+},
+{
+"w": "入门",
+"p": "rù mén",
+"en": "entrance door; to enter a door; introduction (to a subject); to learn the basics of a subject"
+},
+{
+"w": "大奖赛",
+"p": "dà jiǎng sài",
+"en": "grand prix"
+},
+{
+"w": "大伙儿",
+"p": "dà huǒ r",
+"en": "erhua variant of 大伙; everybody; everyone"
+},
+{
+"w": "要不是",
+"p": "yào bu shì",
+"en": "if it were not for; but for"
+},
+{
+"w": "与其",
+"p": "yǔ qí",
+"en": "rather than...; 与其 A 如 B (rather than A, better to B)"
+},
+{
+"w": "寺庙",
+"p": "sì miào",
+"en": "temple; monastery; shrine"
+},
+{
+"w": "近日",
+"p": "jìn rì",
+"en": "(in) the past few days; recently; (within) the next few days"
+},
+{
+"w": "倡导",
+"p": "chàng dǎo",
+"en": "to advocate; to initiate; to propose; to be a proponent of (an idea or school of thought)"
+},
+{
+"w": "固体",
+"p": "gù tǐ",
+"en": "solid"
+},
+{
+"w": "主体",
+"p": "zhǔ tǐ",
+"en": "main part; bulk; body; subject; agent"
+},
+{
+"w": "贺卡",
+"p": "hè kǎ",
+"en": "greeting card; congratulation card"
+},
+{
+"w": "火锅",
+"p": "huǒ guō",
+"en": "hotpot"
+},
+{
+"w": "书法",
+"p": "shū fǎ",
+"en": "calligraphy; handwriting; penmanship"
+},
+{
+"w": "鲜艳",
+"p": "xiān yàn",
+"en": "bright-colored; gaily-colored"
+},
+{
+"w": "招手",
+"p": "zhāo shǒu",
+"en": "to wave; to beckon"
+},
+{
+"w": "小于",
+"p": "xiǎo yú",
+"en": "less than, <"
+},
+{
+"w": "竹子",
+"p": "zhú zi",
+"en": "bamboo"
+},
+{
+"w": "丰富多彩",
+"p": "fēng fù duō cǎi",
+"en": "richly colorful"
+},
+{
+"w": "照常",
+"p": "zhào cháng",
+"en": "as usual"
+},
+{
+"w": "象棋",
+"p": "xiàng qí",
+"en": "Chinese chess"
+},
+{
+"w": "升温",
+"p": "shēng wēn",
+"en": "to become hot; temperature rise; (fig.) to intensify; to hot up; to escalate"
+},
+{
+"w": "慌张",
+"p": "huāng zhāng",
+"en": "flustered; agitated"
+},
+{
+"w": "职能",
+"p": "zhí néng",
+"en": "function; role"
+},
+{
+"w": "晴朗",
+"p": "qíng lǎng",
+"en": "sunny and cloudless"
+},
+{
+"w": "敬爱",
+"p": "jìng ài",
+"en": "to respect and love; to hold in high esteem"
+},
+{
+"w": "空闲",
+"p": "kòng xián",
+"en": "idle; free time; leisure; unused (place)"
+},
+{
+"w": "时差",
+"p": "shí chā",
+"en": "time difference; time lag; jet lag"
+},
+{
+"w": "出汗",
+"p": "chū hàn",
+"en": "to perspire; to sweat"
+},
+{
+"w": "向导",
+"p": "xiàng dǎo",
+"en": "guide"
+},
+{
+"w": "勤劳",
+"p": "qín láo",
+"en": "hardworking; industrious; diligent"
+},
+{
+"w": "中旬",
+"p": "zhōng xún",
+"en": "middle third of a month"
+},
+{
+"w": "近年来",
+"p": "jìn nián lái",
+"en": "for the past few years"
+},
+{
+"w": "油炸",
+"p": "yóu zhá",
+"en": "to deep fry"
+},
+{
+"w": "班主任",
+"p": "bān zhǔ rèn",
+"en": "teacher in charge of a class"
+},
+{
+"w": "协议书",
+"p": "xié yì shū",
+"en": "contract; protocol"
+},
+{
+"w": "胶带",
+"p": "jiāo dài",
+"en": "adhesive tape; magnetic tape"
+},
+{
+"w": "落实",
+"p": "luò shí",
+"en": "practical; workable; to implement; to carry out; to decide"
+},
+{
+"w": "田野",
+"p": "tián yě",
+"en": "field; open land"
+},
+{
+"w": "躲藏",
+"p": "duǒ cáng",
+"en": "to conceal oneself; to go into hiding; to take cover"
+},
+{
+"w": "煤炭",
+"p": "méi tàn",
+"en": "coal"
+},
+{
+"w": "发愁",
+"p": "fā chóu",
+"en": "to worry; to fret; to be anxious; to become sad"
+},
+{
+"w": "散文",
+"p": "sǎn wén",
+"en": "prose; essay"
+},
+{
+"w": "响声",
+"p": "xiǎng shēng",
+"en": "noise"
+},
+{
+"w": "相声",
+"p": "xiàng sheng",
+"en": "comic dialogue; sketch; crosstalk"
+},
+{
+"w": "吃力",
+"p": "chī lì",
+"en": "to entail strenuous effort; to toil at a task; strenuous; laborious; strain"
+},
+{
+"w": "朴素",
+"p": "pǔ sù",
+"en": "plain and simple; unadorned; simple living; not frivolous"
+},
+{
+"w": "防治",
+"p": "fáng zhì",
+"en": "to prevent and cure; prevention and cure"
+},
+{
+"w": "次要",
+"p": "cì yào",
+"en": "secondary"
+},
+{
+"w": "鞭炮",
+"p": "biān pào",
+"en": "firecrackers; string of small firecrackers"
+},
+{
+"w": "清淡",
+"p": "qīng dàn",
+"en": "light (of food, not greasy or strongly flavored); insipid; slack (sales)"
+},
+{
+"w": "押金",
+"p": "yā jīn",
+"en": "deposit; down payment"
+},
+{
+"w": "物价",
+"p": "wù jià",
+"en": "(commodity) prices"
+},
+{
+"w": "汇款",
+"p": "huì kuǎn",
+"en": "to remit money; remittance"
+},
+{
+"w": "农产品",
+"p": "nóng chǎn pǐn",
+"en": "agricultural produce"
+},
+{
+"w": "不见得",
+"p": "bù jiàn de",
+"en": "not necessarily; not likely"
+},
+{
+"w": "书桌",
+"p": "shū zhuō",
+"en": "desk"
+},
+{
+"w": "台灯",
+"p": "tái dēng",
+"en": "desk lamp; table lamp"
+},
+{
+"w": "实惠",
+"p": "shí huì",
+"en": "tangible benefit; material advantages; cheap; economical; advantageous (deal)"
+},
+{
+"w": "桃花",
+"p": "táo huā",
+"en": "peach blossom; (fig.) love affair"
+},
+{
+"w": "不易",
+"p": "bù yì",
+"en": "not easy to do sth; difficult; unchanging"
+},
+{
+"w": "宽度",
+"p": "kuān dù",
+"en": "width"
+},
+{
+"w": "孝顺",
+"p": "xiào shùn",
+"en": "filial; dutiful; devoted to one's parents (and grandparents etc); to show filial piety towards (an older family member); filial piety"
+},
+{
+"w": "橡皮",
+"p": "xiàng pí",
+"en": "rubber; an eraser"
+},
+{
+"w": "嘱咐",
+"p": "zhǔ fù",
+"en": "to tell; to exhort; injunction"
+},
+{
+"w": "胡须",
+"p": "hú xū",
+"en": "beard"
+},
+{
+"w": "年前",
+"p": "nián qián",
+"en": "by the end of the year; at the end of the year; shortly before New Year"
+},
+{
+"w": "元旦",
+"p": "Yuán dàn",
+"en": "New Year's Day"
+},
+{
+"w": "平坦",
+"p": "píng tǎn",
+"en": "level; even; smooth; flat"
+},
+{
+"w": "钢笔",
+"p": "gāng bǐ",
+"en": "fountain pen"
+},
+{
+"w": "亲朋好友",
+"p": "qīn péng hǎo yǒu",
+"en": "friends and family; kith and kin"
+},
+{
+"w": "厚度",
+"p": "hòu dù",
+"en": "thickness"
+},
+{
+"w": "工艺品",
+"p": "gōng yì pǐn",
+"en": "handicraft article; handiwork"
+},
+{
+"w": "鼠标",
+"p": "shǔ biāo",
+"en": "mouse (computing)"
+},
+{
+"w": "乘务员",
+"p": "chéng wù yuán",
+"en": "attendant on an airplane, train, boat etc"
+},
+{
+"w": "天文",
+"p": "tiān wén",
+"en": "astronomy"
+},
+{
+"w": "岸上",
+"p": "àn shàng",
+"en": "ashore; on the riverbank"
+},
+{
+"w": "朗读",
+"p": "lǎng dú",
+"en": "to read aloud"
+},
+{
+"w": "售价",
+"p": "shòu jià",
+"en": "selling price"
+},
+{
+"w": "大纲",
+"p": "dà gāng",
+"en": "synopsis; outline; program; leading principles"
+},
+{
+"w": "胶水",
+"p": "jiāo shuǐ",
+"en": "glue"
+},
+{
+"w": "打喷嚏",
+"p": "dǎ pēn tì",
+"en": "to sneeze"
+},
+{
+"w": "国庆节",
+"p": "Guó qìng jié",
+"en": "PRC National Day (October 1st)"
+},
+{
+"w": "共计",
+"p": "gòng jì",
+"en": "to sum up to; to total"
+},
+{
+"w": "时事",
+"p": "shí shì",
+"en": "current trends; the present situation; how things are going"
+},
+{
+"w": "中外",
+"p": "zhōng wài",
+"en": "Sino-foreign; Chinese-foreign; home and abroad"
+},
+{
+"w": "省略",
+"p": "shěng lu:è",
+"en": "to leave out; an omission"
+},
+{
+"w": "园林",
+"p": "yuán lín",
+"en": "gardens; park; landscape garden"
+},
+{
+"w": "夹子",
+"p": "jiā zi",
+"en": "clip; clamp; tongs; folder; wallet"
+},
+{
+"w": "灾区",
+"p": "zāi qū",
+"en": "disaster area; stricken region"
+},
+{
+"w": "启事",
+"p": "qǐ shì",
+"en": "announcement (written, on billboard, letter, newspaper or website); to post information; a notice"
+},
+{
+"w": "爱惜",
+"p": "ài xī",
+"en": "to cherish; to treasure; to use sparingly"
+},
+{
+"w": "相等",
+"p": "xiāng děng",
+"en": "equal; equally; equivalent"
+},
+{
+"w": "首次",
+"p": "shǒu cì",
+"en": "first; first time; for the first time"
+},
+{
+"w": "豆浆",
+"p": "dòu jiāng",
+"en": "soy milk"
+},
+{
+"w": "比重",
+"p": "bǐ zhòng",
+"en": "proportion; specific gravity"
+},
+{
+"w": "受灾",
+"p": "shòu zāi",
+"en": "disaster-stricken; to be hit by a natural calamity"
+},
+{
+"w": "胡同",
+"p": "hú tòng",
+"en": "lane; alley; variant of 同"
+},
+{
+"w": "灰心",
+"p": "huī xīn",
+"en": "to lose heart; to be discouraged"
+},
+{
+"w": "辞典",
+"p": "cí diǎn",
+"en": "dictionary (variant of 词典)"
+},
+{
+"w": "拐弯",
+"p": "guǎi wān",
+"en": "to go round a curve; to turn a corner; fig. a new direction"
+},
+{
+"w": "特产",
+"p": "tè chǎn",
+"en": "special local product; (regional) specialty"
+},
+{
+"w": "退步",
+"p": "tuì bù",
+"en": "to do less well than before; to make a concession; setback; backward step; leeway"
+},
+{
+"w": "配送",
+"p": "pèi sòng",
+"en": "to put together an order and deliver it (i.e. 配货 and 送货); to deliver (goods)"
+},
+{
+"w": "梳子",
+"p": "shū zi",
+"en": "comb"
+},
+{
+"w": "中华",
+"p": "Zhōng huá",
+"en": "China (alternate formal name)"
+},
+{
+"w": "雄伟",
+"p": "xióng wěi",
+"en": "grand; imposing; magnificent; majestic"
+},
+{
+"w": "着凉",
+"p": "zháo liáng",
+"en": "to catch cold; Taiwan pr. [zhāo liáng]"
+},
+{
+"w": "两岸",
+"p": "liǎng àn",
+"en": "bilateral; both shores; both sides; both coasts; Taiwan and mainland"
+},
+{
+"w": "立方",
+"p": "lì fāng",
+"en": "cube (math.); abbr. for 立方体; abbr. for 米"
+},
+{
+"w": "登机牌",
+"p": "dēng jī pái",
+"en": "boarding pass"
+},
+{
+"w": "中药",
+"p": "zhōng yào",
+"en": "traditional Chinese medicine"
+},
+{
+"w": "胆小鬼",
+"p": "dǎn xiǎo guǐ",
+"en": "coward"
+},
+{
+"w": "华裔",
+"p": "Huá yì",
+"en": "ethnic Chinese; non-Chinese citizen of Chinese ancestry"
+},
+{
+"w": "声调",
+"p": "shēng diào",
+"en": "tone; note; a tone (on a Chinese syllable)"
+},
+{
+"w": "盒饭",
+"p": "hé fàn",
+"en": "meal in a partitioned box"
+},
+{
+"w": "国画",
+"p": "guó huà",
+"en": "traditional Chinese painting"
+},
+{
+"w": "保质期",
+"p": "bǎo zhì qī",
+"en": "shelf life; expiration date"
+},
+{
+"w": "池子",
+"p": "chí zi",
+"en": "pond; bathhouse pool; dance floor of a ballroom; (old) stalls (front rows in a theater)"
+},
+{
+"w": "话费",
+"p": "huà fèi",
+"en": "call charge"
+},
+{
+"w": "文具",
+"p": "wén jù",
+"en": "stationery; item of stationery (pen, pencil, eraser, pencil sharpener etc)"
+},
+{
+"w": "日用品",
+"p": "rì yòng pǐn",
+"en": "articles for daily use"
+},
+{
+"w": "扇子",
+"p": "shàn zi",
+"en": "fan"
+},
+{
+"w": "成语",
+"p": "chéng yǔ",
+"en": "Chinese set expression, typically of 4 characters, often alluding to a story or historical quotation; idiom; proverb; saying; adage"
+},
+{
+"w": "不免",
+"p": "bù miǎn",
+"en": "inevitably"
+},
+{
+"w": "虚心",
+"p": "xū xīn",
+"en": "open-minded; humble"
+},
+{
+"w": "救灾",
+"p": "jiù zāi",
+"en": "to relieve disaster; to help disaster victims"
+},
+{
+"w": "个儿",
+"p": "gè r",
+"en": "size; height; stature"
+},
+{
+"w": "谜语",
+"p": "mí yǔ",
+"en": "riddle; conundrum"
+},
+{
+"w": "闭幕",
+"p": "bì mù",
+"en": "the curtain falls; lower the curtain; to come to an end (of a meeting)"
+},
+{
+"w": "叉子",
+"p": "chā zi",
+"en": "fork"
+},
+{
+"w": "粘贴",
+"p": "zhān tiē",
+"en": "to stick; to affix; to adhere; to paste (as in \"copy and paste\"); Taiwan pr. [nián tiē]"
+},
+{
+"w": "选修",
+"p": "xuǎn xiū",
+"en": "(at a school) to take as an elective; an elective; elective (subject)"
+},
+{
+"w": "姥爷",
+"p": "lǎo ye",
+"en": "maternal grandfather (dialectal)"
+},
+{
+"w": "省会",
+"p": "shěng huì",
+"en": "provincial capital"
+},
+{
+"w": "烤鸭",
+"p": "kǎo yā",
+"en": "roast duck"
+},
+{
+"w": "推辞",
+"p": "tuī cí",
+"en": "to decline (an appointment, invitation etc)"
+},
+{
+"w": "水灾",
+"p": "shuǐ zāi",
+"en": "flood; flood damage"
+},
+{
+"w": "提纲",
+"p": "tí gāng",
+"en": "outline; synopsis; notes"
+},
+{
+"w": "高科技",
+"p": "gāo kē jì",
+"en": "high tech; high technology"
+},
+{
+"w": "挂号",
+"p": "guà hào",
+"en": "to register (at a hospital etc); to send by registered mail"
+},
+{
+"w": "夜市",
+"p": "yè shì",
+"en": "night market"
+},
+{
+"w": "用法",
+"p": "yòng fǎ",
+"en": "usage"
+},
+{
+"w": "慌忙",
+"p": "huāng máng",
+"en": "in a great rush; in a flurry"
+},
+{
+"w": "名胜",
+"p": "míng shèng",
+"en": "a place famous for its scenery or historical relics; scenic spot"
+},
+{
+"w": "主食",
+"p": "zhǔ shí",
+"en": "staple food"
+},
+{
+"w": "剪子",
+"p": "jiǎn zi",
+"en": "clippers; scissors; shears"
+},
+{
+"w": "家电",
+"p": "jiā diàn",
+"en": "household electric appliance; abbr. for 家用电器"
+},
+{
+"w": "压岁钱",
+"p": "yā suì qián",
+"en": "money given to children as a gift on Chinese New Year's Eve"
+},
+{
+"w": "解说员",
+"p": "jiě shuō yuán",
+"en": "commentator"
+},
+{
+"w": "礼拜天",
+"p": "Lǐ bài tiān",
+"en": "Sunday"
+},
+{
+"w": "太极拳",
+"p": "tài jí quán",
+"en": "shadowboxing or Taiji, T'aichi or T'aichichuan; traditional form of physical exercise or relaxation; a martial art"
+},
+{
+"w": "书柜",
+"p": "shū guì",
+"en": "bookcase"
+},
+{
+"w": "只见",
+"p": "zhǐ jiàn",
+"en": "to see (the same thing) over and over again; to see, to one's surprise, (sth happen suddenly)"
+},
+{
+"w": "酸甜苦辣",
+"p": "suān tián kǔ là",
+"en": "sour, sweet, bitter and spicy hot; fig. the joys and sorrows of life"
+},
+{
+"w": "便条",
+"p": "biàn tiáo",
+"en": "(informal) note"
+},
+{
+"w": "朝代",
+"p": "cháo dài",
+"en": "dynasty; reign (of a king)"
+},
+{
+"w": "闭幕式",
+"p": "bì mù shì",
+"en": "closing ceremony"
+},
+{
+"w": "厂长",
+"p": "chǎng zhǎng",
+"en": "factory director"
+},
+{
+"w": "不敢当",
+"p": "bù gǎn dāng",
+"en": "lit. I dare not (accept the honor); fig. I don't deserve your praise; you flatter me"
+},
+{
+"w": "桃树",
+"p": "táo shù",
+"en": "peach tree"
+},
+{
+"w": "阅览室",
+"p": "yuè lǎn shì",
+"en": "reading room"
+},
+{
+"w": "标点",
+"p": "biāo diǎn",
+"en": "punctuation; a punctuation mark; to punctuate"
+},
+{
+"w": "羽绒服",
+"p": "yǔ róng fú",
+"en": "down-filled garment"
+},
+{
+"w": "毛笔",
+"p": "máo bǐ",
+"en": "writing brush"
+},
+{
+"w": "豆制品",
+"p": "dòu zhì pǐn",
+"en": "legume-based product; soybean product"
+},
+{
+"w": "劳驾",
+"p": "láo jià",
+"en": "excuse me"
+},
+{
+"w": "占线",
+"p": "zhàn xiàn",
+"en": "busy (telephone line)"
+},
+{
+"w": "脸盆",
+"p": "liǎn pén",
+"en": "washbowl; basin for washing hands and face"
+},
+{
+"w": "中秋节",
+"p": "Zhōng qiū jié",
+"en": "the Mid-Autumn Festival on 15th of 8th lunar month"
+},
+{
+"w": "正版",
+"p": "zhèng bǎn",
+"en": "genuine; legal; see also 盗版"
+},
+{
+"w": "电子版",
+"p": "diàn zǐ bǎn",
+"en": "electronic edition; digital version"
+},
+{
+"w": "差一点儿",
+"p": "chà yī diǎn r",
+"en": "erhua variant of 差一点; almost; nearly"
+},
+{
+"w": "电饭锅",
+"p": "diàn fàn guō",
+"en": "electric rice cooker"
+},
+{
+"w": "小偷儿",
+"p": "xiǎotōur5",
+"en": "Thief"
+},
+{
+"w": "胡同儿",
+"p": "hútòngr5",
+"en": "Alley"
+},
+{
+"w": "便利店",
+"p": "biàn lì diàn",
+"en": "convenience store"
+},
+{
+"w": "二维码",
+"p": "èr wéi mǎ",
+"en": "two-dimensional barcode; QR code"
+},
+{
+"w": "杀毒",
+"p": "shā dú",
+"en": "to disinfect; (computing) to destroy a computer virus"
+},
+{
+"w": "使劲儿",
+"p": "shǐ jìn r",
+"en": "erhua variant of 使劲; to exert all one's strength"
+},
+{
+"w": "微博",
+"p": "wēi bó",
+"en": "microblogging; microblog"
+},
+{
+"w": "系领带",
+"p": "xì lǐng dài",
+"en": "to wear a tie"
+},
+{
+"w": "啦",
+"p": "lā",
+"en": "(onom.) sound of singing, cheering etc; (phonetic); (dialect) to chat; sentence-final particle, contraction of 了啊, indicating exclamation; particle placed after each item in a list of examples"
+},
+{
+"w": "于",
+"p": "Yú",
+"en": "surname Yu; to go; to take; sentence-final interrogative particle; variant of 于; (of time or place) in; at; on; (indicating any indirect relation) to; toward; vis-à-vis; with regard to; for; (indicating a source) from; out of; (used in comparison) than; (used in the passive voice) by"
+},
+{
+"w": "作",
+"p": "zuō",
+"en": "worker; workshop; (slang) troublesome; high-maintenance (person); to do; to engage in; to write; to compose; to pretend; to feign; to regard as; to consider to be; to be; to act the part of"
+},
+{
+"w": "嘛",
+"p": "má",
+"en": "used in 吽; (Tw) (coll.) what?; modal particle indicating that sth is obvious; particle indicating a pause for emphasis"
+},
+{
+"w": "因",
+"p": "yīn",
+"en": "old variant of 因; cause; reason; because"
+},
+{
+"w": "特",
+"p": "tè",
+"en": "special; unique; distinguished; especially; unusual"
+},
+{
+"w": "未",
+"p": "wèi",
+"en": "not yet; did not; have not; not; 8th earthly branch: 1-3 p.m., 6th solar month (7th July-6th August), year of the Sheep"
+},
+{
+"w": "哇",
+"p": "wā",
+"en": "Wow!; sound of a child's crying; sound of vomiting; replaces 啊 when following the vowel \"u\" or \"ao\""
+},
+{
+"w": "不再",
+"p": "bù zài",
+"en": "no more; no longer"
+},
+{
+"w": "死亡",
+"p": "sǐ wáng",
+"en": "to die; death"
+},
+{
+"w": "啥",
+"p": "shá",
+"en": "dialectal equivalent of 什么; also pr. [shà]"
+},
+{
+"w": "清",
+"p": "Qīng",
+"en": "Qing (Wade-Giles: Ch'ing) dynasty of imperial China (1644-1911); surname Qing; (of water etc) clear; clean; quiet; still; pure; uncorrupted; clear; distinct; to clear; to settle (accounts)"
+},
+{
+"w": "投票",
+"p": "tóu piào",
+"en": "to vote; vote"
+},
+{
+"w": "犯罪",
+"p": "fàn zuì",
+"en": "to commit a crime; crime; offense"
+},
+{
+"w": "逼",
+"p": "bī",
+"en": "variant of 逼; to compel; to pressure; to force (sb to do sth); to compel; to press for; to extort; to press on towards"
+},
+{
+"w": "赛",
+"p": "sài",
+"en": "to compete; competition; match; to surpass; better than"
+},
+{
+"w": "尽",
+"p": "jǐn",
+"en": "to the greatest extent; (when used before a noun of location) furthest or extreme; to be within the limits of; to give priority to; to use up; to exhaust; to end; to finish; to the utmost"
+},
+{
+"w": "同志",
+"p": "tóng zhì",
+"en": "comrade; (slang) homosexual"
+},
+{
+"w": "利",
+"p": "Lì",
+"en": "surname Li; sharp; favorable; advantage; benefit; profit"
+},
+{
+"w": "若",
+"p": "ruò",
+"en": "to seem; like; as; if"
+},
+{
+"w": "而已",
+"p": "ér yǐ",
+"en": "that's all; nothing more"
+},
+{
+"w": "之类",
+"p": "zhī lèi",
+"en": "and so on; and such"
+},
+{
+"w": "招",
+"p": "zhāo",
+"en": "to recruit; to provoke; to beckon; to incur; to infect"
+},
+{
+"w": "攻击",
+"p": "gōng jī",
+"en": "to attack; to accuse; to charge; an attack (terrorist or military)"
+},
+{
+"w": "镇",
+"p": "zhèn",
+"en": "to press down; to calm; to subdue; to suppress; to guard"
+},
+{
+"w": "案件",
+"p": "àn jiàn",
+"en": "case; instance"
+},
+{
+"w": "自我",
+"p": "zì wǒ",
+"en": "self-; ego (psychology)"
+},
+{
+"w": "犯",
+"p": "fàn",
+"en": "to violate; to offend; to assault; criminal; crime"
+},
+{
+"w": "服",
+"p": "fú",
+"en": "clothes; dress; garment; to serve (in the military, a prison sentence etc); to obey; classifier for medicine: dose; Taiwan pr. [fú]"
+},
+{
+"w": "样",
+"p": "yàng",
+"en": "manner; pattern; way; appearance; shape"
+},
+{
+"w": "理",
+"p": "lǐ",
+"en": "texture; grain (of wood); inner essence; intrinsic order; reason"
+},
+{
+"w": "股",
+"p": "gǔ",
+"en": "thigh; part of a whole; portion of a sum; (stock) share; strand of a thread"
+},
+{
+"w": "说实话",
+"p": "shuō shí huà",
+"en": "to speak the truth; truth to tell; frankly"
+},
+{
+"w": "剑",
+"p": "jiàn",
+"en": "double-edged sword; classifier for blows of a sword; variant of 剑"
+},
+{
+"w": "家伙",
+"p": "jiā huo",
+"en": "variant of 伙; household dish, implement or furniture; domestic animal; (coll.) guy; chap; weapon"
+},
+{
+"w": "爆炸",
+"p": "bào zhà",
+"en": "explosion; to explode; to blow up; to detonate"
+},
+{
+"w": "混",
+"p": "hún",
+"en": "confused; dirty; to mix; muddy; variant of 浑; to mix; to mingle; muddled; to drift along; to muddle along"
+},
+{
+"w": "军队",
+"p": "jūn duì",
+"en": "armed forces; troops"
+},
+{
+"w": "学会",
+"p": "xué huì",
+"en": "to learn; to master; institute; learned society; (scholarly) association"
+},
+{
+"w": "部队",
+"p": "bù duì",
+"en": "army; armed forces; troops; force; unit"
+},
+{
+"w": "为何",
+"p": "wèi hé",
+"en": "why"
+},
+{
+"w": "爆",
+"p": "bào",
+"en": "to explode or burst; to quick fry or quick boil"
+},
+{
+"w": "州",
+"p": "zhōu",
+"en": "prefecture; (old) province; (old) administrative division; state (e.g. of US); oblast (Russia)"
+},
+{
+"w": "解",
+"p": "Xiè",
+"en": "surname Xie; to divide; to break up; to split; to separate; to dissolve; to transport under guard; acrobatic display (esp. on horseback) (old); variant of 懈 and 邂 (old)"
+},
+{
+"w": "罪",
+"p": "zuì",
+"en": "guilt; crime; fault; blame; sin; variant of 罪, crime"
+},
+{
+"w": "觉",
+"p": "jiào",
+"en": "a nap; a sleep; to feel; to find that; thinking; awake; aware"
+},
+{
+"w": "袭击",
+"p": "xí jī",
+"en": "attack (esp. surprise attack); raid; to attack"
+},
+{
+"w": "承诺",
+"p": "chéng nuò",
+"en": "to promise; to undertake to do something; commitment"
+},
+{
+"w": "感染",
+"p": "gǎn rǎn",
+"en": "to infect; infection; (fig.) to influence"
+},
+{
+"w": "一一",
+"p": "yī yī",
+"en": "one by one; one after another"
+},
+{
+"w": "算是",
+"p": "suàn shì",
+"en": "considered to be; at last"
+},
+{
+"w": "砸",
+"p": "zá",
+"en": "to smash; to pound; to fail; to muck up; to bungle"
+},
+{
+"w": "党",
+"p": "Dǎng",
+"en": "surname Dang; party; association; club; society"
+},
+{
+"w": "印",
+"p": "Yìn",
+"en": "surname Yin; abbr. for 度; to print; to mark; to engrave; a seal; a print"
+},
+{
+"w": "剧",
+"p": "jù",
+"en": "theatrical work (play, opera, TV series etc); dramatic (change, increase etc); acute; severe"
+}
+]

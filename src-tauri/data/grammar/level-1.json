@@ -1,0 +1,1563 @@
+[
+ {
+  "id": "L1-01",
+  "level": 1,
+  "title": "Câu với 是 (là)",
+  "pattern": "A + 是 + B",
+  "explain_vi": "是 nối hai danh từ, nghĩa là \"là\". Khác tiếng Việt, 是 không dùng trước tính từ: không nói 我是高兴.",
+  "examples": [
+   {
+    "zh": "我是学生。",
+    "pinyin": "Wǒ shì xuésheng.",
+    "vi": "Tôi là học sinh."
+   },
+   {
+    "zh": "他是我的老师。",
+    "pinyin": "Tā shì wǒ de lǎoshī.",
+    "vi": "Ông ấy là thầy giáo của tôi."
+   },
+   {
+    "zh": "这是水。",
+    "pinyin": "Zhè shì shuǐ.",
+    "vi": "Đây là nước."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "我___中国人。",
+    "options": [
+     "在",
+     "是",
+     "有",
+     "吗"
+    ],
+    "answer": 1,
+    "explain_vi": "Nối \"tôi\" với danh từ \"người Trung Quốc\" cần 是."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "学生",
+     "我",
+     "是"
+    ],
+    "answer": "我是学生",
+    "explain_vi": "Chủ ngữ + 是 + danh từ."
+   }
+  ]
+ },
+ {
+  "id": "L1-02",
+  "level": 1,
+  "title": "Câu hỏi với 吗",
+  "pattern": "Câu trần thuật + 吗？",
+  "explain_vi": "Thêm 吗 vào cuối câu trần thuật để hỏi có/không. Không đổi trật tự từ và không dùng thêm từ nghi vấn khác trong cùng câu.",
+  "examples": [
+   {
+    "zh": "你是学生吗？",
+    "pinyin": "Nǐ shì xuésheng ma?",
+    "vi": "Bạn là học sinh phải không?"
+   },
+   {
+    "zh": "你喝茶吗？",
+    "pinyin": "Nǐ hē chá ma?",
+    "vi": "Bạn uống trà không?"
+   },
+   {
+    "zh": "他有书吗？",
+    "pinyin": "Tā yǒu shū ma?",
+    "vi": "Anh ấy có sách không?"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "你喝茶___？",
+    "options": [
+     "呢",
+     "吗",
+     "了",
+     "的"
+    ],
+    "answer": 1,
+    "explain_vi": "Hỏi có/không thì thêm 吗 cuối câu."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "去",
+     "吗",
+     "学校",
+     "你"
+    ],
+    "answer": "你去学校吗",
+    "explain_vi": "Câu trần thuật 你去学校 rồi thêm 吗 ở cuối."
+   }
+  ]
+ },
+ {
+  "id": "L1-03",
+  "level": 1,
+  "title": "Phủ định với 不",
+  "pattern": "Chủ ngữ + 不 + Động từ/Tính từ",
+  "explain_vi": "不 đặt trước động từ hoặc tính từ để phủ định (thói quen, ý muốn, hiện tại). Với 是 thì nói 不是.",
+  "examples": [
+   {
+    "zh": "我不是老师。",
+    "pinyin": "Wǒ bú shì lǎoshī.",
+    "vi": "Tôi không phải giáo viên."
+   },
+   {
+    "zh": "他不去。",
+    "pinyin": "Tā bú qù.",
+    "vi": "Anh ấy không đi."
+   },
+   {
+    "zh": "我不喝咖啡。",
+    "pinyin": "Wǒ bù hē kāfēi.",
+    "vi": "Tôi không uống cà phê."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "他___是医生。",
+    "options": [
+     "没",
+     "不",
+     "了",
+     "吗"
+    ],
+    "answer": 1,
+    "explain_vi": "Phủ định 是 dùng 不, không dùng 没."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "不",
+     "我",
+     "喝",
+     "咖啡"
+    ],
+    "answer": "我不喝咖啡",
+    "explain_vi": "不 đứng ngay trước động từ 喝."
+   }
+  ]
+ },
+ {
+  "id": "L1-04",
+  "level": 1,
+  "title": "Phủ định với 没 / 没有",
+  "pattern": "Chủ ngữ + 没(有) + Động từ",
+  "explain_vi": "没 phủ định 有 (没有) và phủ định hành động đã xảy ra (chưa/không đã). Không nói 不有.",
+  "examples": [
+   {
+    "zh": "我没有钱。",
+    "pinyin": "Wǒ méiyǒu qián.",
+    "vi": "Tôi không có tiền."
+   },
+   {
+    "zh": "他没来。",
+    "pinyin": "Tā méi lái.",
+    "vi": "Anh ấy đã không đến."
+   },
+   {
+    "zh": "她没有哥哥。",
+    "pinyin": "Tā méiyǒu gēge.",
+    "vi": "Cô ấy không có anh trai."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "我___有手机。",
+    "options": [
+     "不",
+     "是",
+     "吗",
+     "没"
+    ],
+    "answer": 3,
+    "explain_vi": "Phủ định 有 phải dùng 没, không dùng 不."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "哥哥",
+     "我",
+     "没有"
+    ],
+    "answer": "我没有哥哥",
+    "explain_vi": "Chủ ngữ + 没有 + tân ngữ."
+   }
+  ]
+ },
+ {
+  "id": "L1-05",
+  "level": 1,
+  "title": "Sở hữu với 的",
+  "pattern": "Định ngữ + 的 + Danh từ",
+  "explain_vi": "的 nối người sở hữu với vật, giống \"của\" trong tiếng Việt, nhưng đứng giữa và người sở hữu đứng trước. Với người thân hoặc đại từ gần gũi thường bỏ 的 (我妈妈).",
+  "examples": [
+   {
+    "zh": "这是我的书。",
+    "pinyin": "Zhè shì wǒ de shū.",
+    "vi": "Đây là sách của tôi."
+   },
+   {
+    "zh": "他的朋友在家。",
+    "pinyin": "Tā de péngyou zài jiā.",
+    "vi": "Bạn của anh ấy ở nhà."
+   },
+   {
+    "zh": "老师的杯子很大。",
+    "pinyin": "Lǎoshī de bēizi hěn dà.",
+    "vi": "Cốc của thầy giáo rất to."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "这是我___书。",
+    "options": [
+     "是",
+     "吗",
+     "的",
+     "了"
+    ],
+    "answer": 2,
+    "explain_vi": "Sở hữu \"sách của tôi\" cần 的."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "书",
+     "这",
+     "是",
+     "的",
+     "我"
+    ],
+    "answer": "这是我的书",
+    "explain_vi": "我的书 = sách của tôi, đứng sau 这是."
+   }
+  ]
+ },
+ {
+  "id": "L1-06",
+  "level": 1,
+  "title": "Câu hỏi rút gọn với 呢",
+  "pattern": "Danh từ/Đại từ + 呢？",
+  "explain_vi": "呢 hỏi lại \"còn ... thì sao?\" khi đã có ngữ cảnh, hoặc hỏi vị trí của vật (我的书呢？ = sách của tôi đâu?).",
+  "examples": [
+   {
+    "zh": "我很好，你呢？",
+    "pinyin": "Wǒ hěn hǎo, nǐ ne?",
+    "vi": "Tôi khỏe, còn bạn?"
+   },
+   {
+    "zh": "我是学生，你呢？",
+    "pinyin": "Wǒ shì xuésheng, nǐ ne?",
+    "vi": "Tôi là học sinh, còn bạn?"
+   },
+   {
+    "zh": "我的书呢？",
+    "pinyin": "Wǒ de shū ne?",
+    "vi": "Sách của tôi đâu?"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "我喝茶，你___？",
+    "options": [
+     "吗",
+     "了",
+     "呢",
+     "的"
+    ],
+    "answer": 2,
+    "explain_vi": "Hỏi lại \"còn bạn thì sao\" dùng 呢."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "书",
+     "呢",
+     "我的"
+    ],
+    "answer": "我的书呢",
+    "explain_vi": "Hỏi vật ở đâu: danh từ + 呢."
+   }
+  ]
+ },
+ {
+  "id": "L1-07",
+  "level": 1,
+  "title": "Tính từ với 很",
+  "pattern": "Chủ ngữ + 很 + Tính từ",
+  "explain_vi": "Tính từ làm vị ngữ không dùng 是; thường thêm 很 phía trước (ở đây 很 chỉ nối nhẹ, không nhất thiết là \"rất\"). Không nói 我是好.",
+  "examples": [
+   {
+    "zh": "我很好。",
+    "pinyin": "Wǒ hěn hǎo.",
+    "vi": "Tôi khỏe."
+   },
+   {
+    "zh": "今天很热。",
+    "pinyin": "Jīntiān hěn rè.",
+    "vi": "Hôm nay nóng."
+   },
+   {
+    "zh": "她很高兴。",
+    "pinyin": "Tā hěn gāoxìng.",
+    "vi": "Cô ấy vui."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "今天___热。",
+    "options": [
+     "是",
+     "很",
+     "有",
+     "在"
+    ],
+    "answer": 1,
+    "explain_vi": "Tính từ làm vị ngữ đi với 很, không dùng 是."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "很",
+     "天气",
+     "好"
+    ],
+    "answer": "天气很好",
+    "explain_vi": "Chủ ngữ + 很 + tính từ."
+   }
+  ]
+ },
+ {
+  "id": "L1-08",
+  "level": 1,
+  "title": "也 (cũng)",
+  "pattern": "Chủ ngữ + 也 + Động từ",
+  "explain_vi": "也 đứng sau chủ ngữ và trước động từ. Người Việt hay đặt \"cũng\" sai chỗ; trong tiếng Trung không đặt 也 cuối câu.",
+  "examples": [
+   {
+    "zh": "我也是学生。",
+    "pinyin": "Wǒ yě shì xuésheng.",
+    "vi": "Tôi cũng là học sinh."
+   },
+   {
+    "zh": "他也喝茶。",
+    "pinyin": "Tā yě hē chá.",
+    "vi": "Anh ấy cũng uống trà."
+   },
+   {
+    "zh": "你也去吗？",
+    "pinyin": "Nǐ yě qù ma?",
+    "vi": "Bạn cũng đi à?"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "他是老师，我___是老师。",
+    "options": [
+     "都",
+     "不",
+     "也",
+     "吗"
+    ],
+    "answer": 2,
+    "explain_vi": "\"Cũng\" là 也, đứng trước 是."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "也",
+     "我",
+     "喝",
+     "茶"
+    ],
+    "answer": "我也喝茶",
+    "explain_vi": "Chủ ngữ + 也 + động từ + tân ngữ."
+   }
+  ]
+ },
+ {
+  "id": "L1-09",
+  "level": 1,
+  "title": "都 (đều)",
+  "pattern": "Chủ ngữ số nhiều + 都 + Động từ",
+  "explain_vi": "都 chỉ \"tất cả đều\", đứng sau chủ ngữ số nhiều và trước động từ. Khi có cả 也 và 都 thì 也 đứng trước 都.",
+  "examples": [
+   {
+    "zh": "我们都是学生。",
+    "pinyin": "Wǒmen dōu shì xuésheng.",
+    "vi": "Chúng tôi đều là học sinh."
+   },
+   {
+    "zh": "他们都去学校。",
+    "pinyin": "Tāmen dōu qù xuéxiào.",
+    "vi": "Họ đều đến trường."
+   },
+   {
+    "zh": "我们也都喝茶。",
+    "pinyin": "Wǒmen yě dōu hē chá.",
+    "vi": "Chúng tôi cũng đều uống trà."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "我们___是学生。",
+    "options": [
+     "也",
+     "都",
+     "吗",
+     "的"
+    ],
+    "answer": 1,
+    "explain_vi": "\"Đều\" chỉ cả nhóm là 都."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "都",
+     "他们",
+     "是",
+     "老师"
+    ],
+    "answer": "他们都是老师",
+    "explain_vi": "都 đứng sau chủ ngữ, trước 是."
+   }
+  ]
+ },
+ {
+  "id": "L1-10",
+  "level": 1,
+  "title": "Đại từ số nhiều với 们",
+  "pattern": "我/你/他 + 们",
+  "explain_vi": "Thêm 们 sau 我、你、他、她 để thành số nhiều: 我们, 你们, 他们. Không thêm 们 sau số đếm.",
+  "examples": [
+   {
+    "zh": "我们是朋友。",
+    "pinyin": "Wǒmen shì péngyou.",
+    "vi": "Chúng tôi là bạn."
+   },
+   {
+    "zh": "你们好！",
+    "pinyin": "Nǐmen hǎo!",
+    "vi": "Chào các bạn!"
+   },
+   {
+    "zh": "他们在家。",
+    "pinyin": "Tāmen zài jiā.",
+    "vi": "Họ ở nhà."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "你___是学生吗？",
+    "options": [
+     "的",
+     "吗",
+     "了",
+     "们"
+    ],
+    "answer": 3,
+    "explain_vi": "\"Các bạn\" là 你们."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "去",
+     "我们",
+     "学校"
+    ],
+    "answer": "我们去学校",
+    "explain_vi": "我们 làm chủ ngữ, đứng đầu câu."
+   }
+  ]
+ },
+ {
+  "id": "L1-11",
+  "level": 1,
+  "title": "Lời mời lịch sự với 请",
+  "pattern": "请 + Động từ",
+  "explain_vi": "请 đặt đầu câu, nghĩa \"xin mời, làm ơn\", dùng khi mời hoặc nhờ ai làm gì một cách lịch sự.",
+  "examples": [
+   {
+    "zh": "请坐。",
+    "pinyin": "Qǐng zuò.",
+    "vi": "Mời ngồi."
+   },
+   {
+    "zh": "请喝茶。",
+    "pinyin": "Qǐng hē chá.",
+    "vi": "Mời uống trà."
+   },
+   {
+    "zh": "请进！",
+    "pinyin": "Qǐng jìn!",
+    "vi": "Mời vào!"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "___坐！",
+    "options": [
+     "请",
+     "吗",
+     "的",
+     "了"
+    ],
+    "answer": 0,
+    "explain_vi": "Mời ai làm gì dùng 请 đứng đầu câu."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "请",
+     "喝",
+     "茶"
+    ],
+    "answer": "请喝茶",
+    "explain_vi": "请 đứng đầu, rồi động từ và tân ngữ."
+   }
+  ]
+ },
+ {
+  "id": "L1-12",
+  "level": 1,
+  "title": "Hỏi số lượng với 几 và 多少",
+  "pattern": "几 + Lượng từ + Danh từ / 多少 + Danh từ",
+  "explain_vi": "几 hỏi số nhỏ (thường dưới 10) và phải có lượng từ sau nó. 多少 hỏi số lớn hoặc chưa biết, có thể bỏ lượng từ; hỏi giá dùng 多少钱.",
+  "examples": [
+   {
+    "zh": "你有几个苹果？",
+    "pinyin": "Nǐ yǒu jǐ ge píngguǒ?",
+    "vi": "Bạn có mấy quả táo?"
+   },
+   {
+    "zh": "这个多少钱？",
+    "pinyin": "Zhège duōshao qián?",
+    "vi": "Cái này bao nhiêu tiền?"
+   },
+   {
+    "zh": "你们学校有多少学生？",
+    "pinyin": "Nǐmen xuéxiào yǒu duōshao xuésheng?",
+    "vi": "Trường các bạn có bao nhiêu học sinh?"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "这个杯子___钱？",
+    "options": [
+     "几",
+     "多少",
+     "什么",
+     "谁"
+    ],
+    "answer": 1,
+    "explain_vi": "Hỏi giá tiền dùng 多少钱."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "几",
+     "你",
+     "本",
+     "有",
+     "书"
+    ],
+    "answer": "你有几本书",
+    "explain_vi": "几 đứng trước lượng từ 本."
+   }
+  ]
+ },
+ {
+  "id": "L1-13",
+  "level": 1,
+  "title": "Lượng từ 个",
+  "pattern": "Số từ + 个 + Danh từ",
+  "explain_vi": "Tiếng Trung cần lượng từ giữa số và danh từ. 个 là lượng từ dùng phổ biến nhất, đặc biệt với người; vật khác có lượng từ riêng như 本 (sách), 杯 (cốc).",
+  "examples": [
+   {
+    "zh": "我有三个朋友。",
+    "pinyin": "Wǒ yǒu sān ge péngyou.",
+    "vi": "Tôi có ba người bạn."
+   },
+   {
+    "zh": "一个人",
+    "pinyin": "yí ge rén",
+    "vi": "một người"
+   },
+   {
+    "zh": "她吃一个苹果。",
+    "pinyin": "Tā chī yí ge píngguǒ.",
+    "vi": "Cô ấy ăn một quả táo."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "我有三___朋友。",
+    "options": [
+     "本",
+     "杯",
+     "个",
+     "吗"
+    ],
+    "answer": 2,
+    "explain_vi": "Bạn bè đếm bằng 个."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "要",
+     "我",
+     "个",
+     "一",
+     "苹果"
+    ],
+    "answer": "我要一个苹果",
+    "explain_vi": "我要 + số + 个 + danh từ."
+   }
+  ]
+ },
+ {
+  "id": "L1-14",
+  "level": 1,
+  "title": "两 và 二",
+  "pattern": "两 + Lượng từ + Danh từ",
+  "explain_vi": "Khi đếm số lượng trước lượng từ dùng 两 (hai), không dùng 二: 两个人. 二 dùng khi đọc số, ngày tháng: 二月, 十二.",
+  "examples": [
+   {
+    "zh": "我有两个孩子。",
+    "pinyin": "Wǒ yǒu liǎng ge háizi.",
+    "vi": "Tôi có hai đứa con."
+   },
+   {
+    "zh": "他有两本书。",
+    "pinyin": "Tā yǒu liǎng běn shū.",
+    "vi": "Anh ấy có hai quyển sách."
+   },
+   {
+    "zh": "今天是二月二号。",
+    "pinyin": "Jīntiān shì èr yuè èr hào.",
+    "vi": "Hôm nay là mùng hai tháng hai."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "___个人在家。",
+    "options": [
+     "二",
+     "两",
+     "是",
+     "在"
+    ],
+    "answer": 1,
+    "explain_vi": "Trước lượng từ 个 dùng 两."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "孩子",
+     "两",
+     "我",
+     "有",
+     "个"
+    ],
+    "answer": "我有两个孩子",
+    "explain_vi": "两 đứng trước lượng từ 个."
+   }
+  ]
+ },
+ {
+  "id": "L1-15",
+  "level": 1,
+  "title": "Chỉ nơi chốn với 在",
+  "pattern": "Chủ ngữ + 在 + Địa điểm",
+  "explain_vi": "在 là động từ \"ở, tại\": chủ ngữ + 在 + nơi chốn. Không dùng 是 cho vị trí.",
+  "examples": [
+   {
+    "zh": "我在家。",
+    "pinyin": "Wǒ zài jiā.",
+    "vi": "Tôi ở nhà."
+   },
+   {
+    "zh": "他在学校。",
+    "pinyin": "Tā zài xuéxiào.",
+    "vi": "Anh ấy ở trường."
+   },
+   {
+    "zh": "妈妈在商店。",
+    "pinyin": "Māma zài shāngdiàn.",
+    "vi": "Mẹ ở cửa hàng."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "妈妈___商店。",
+    "options": [
+     "有",
+     "是",
+     "在",
+     "吗"
+    ],
+    "answer": 2,
+    "explain_vi": "Chỉ vị trí của người dùng 在."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "学校",
+     "在",
+     "老师"
+    ],
+    "answer": "老师在学校",
+    "explain_vi": "Chủ ngữ + 在 + nơi chốn."
+   }
+  ]
+ },
+ {
+  "id": "L1-16",
+  "level": 1,
+  "title": "在 + nơi chốn + động từ",
+  "pattern": "Chủ ngữ + 在 + Địa điểm + Động từ",
+  "explain_vi": "Muốn nói làm việc gì ở đâu, đặt 在 + nơi chốn trước động từ. Người Việt hay đặt nơi chốn cuối câu, nhưng tiếng Trung đặt trước động từ.",
+  "examples": [
+   {
+    "zh": "我在家看书。",
+    "pinyin": "Wǒ zài jiā kàn shū.",
+    "vi": "Tôi đọc sách ở nhà."
+   },
+   {
+    "zh": "他在学校学习汉语。",
+    "pinyin": "Tā zài xuéxiào xuéxí Hànyǔ.",
+    "vi": "Anh ấy học tiếng Trung ở trường."
+   },
+   {
+    "zh": "妈妈在商店买东西。",
+    "pinyin": "Māma zài shāngdiàn mǎi dōngxi.",
+    "vi": "Mẹ mua đồ ở cửa hàng."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "我___学校学习汉语。",
+    "options": [
+     "是",
+     "有",
+     "的",
+     "在"
+    ],
+    "answer": 3,
+    "explain_vi": "Nơi chốn của hành động đi với 在 trước động từ."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "学习",
+     "汉语",
+     "他",
+     "在",
+     "学校"
+    ],
+    "answer": "他在学校学习汉语",
+    "explain_vi": "Chủ ngữ + 在 + nơi chốn + động từ + tân ngữ."
+   }
+  ]
+ },
+ {
+  "id": "L1-17",
+  "level": 1,
+  "title": "Sở hữu với 有",
+  "pattern": "Chủ ngữ + 有 + Danh từ",
+  "explain_vi": "有 nghĩa \"có\", chỉ sở hữu. Phủ định là 没有, không phải 不有. Hỏi: 有 ... 吗？ hoặc 有没有 ...？",
+  "examples": [
+   {
+    "zh": "我有一本书。",
+    "pinyin": "Wǒ yǒu yì běn shū.",
+    "vi": "Tôi có một quyển sách."
+   },
+   {
+    "zh": "他有一个姐姐。",
+    "pinyin": "Tā yǒu yí ge jiějie.",
+    "vi": "Anh ấy có một chị gái."
+   },
+   {
+    "zh": "你有手机吗？",
+    "pinyin": "Nǐ yǒu shǒujī ma?",
+    "vi": "Bạn có điện thoại không?"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "我___两个哥哥。",
+    "options": [
+     "在",
+     "是",
+     "有",
+     "不"
+    ],
+    "answer": 2,
+    "explain_vi": "Nói về việc sở hữu dùng 有."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "有",
+     "他",
+     "一个",
+     "姐姐"
+    ],
+    "answer": "他有一个姐姐",
+    "explain_vi": "Chủ ngữ + 有 + số lượng + danh từ."
+   }
+  ]
+ },
+ {
+  "id": "L1-18",
+  "level": 1,
+  "title": "Tồn tại với 有",
+  "pattern": "Địa điểm + 有 + Danh từ",
+  "explain_vi": "Muốn nói \"ở đâu có cái gì\", đặt nơi chốn lên đầu rồi 有 rồi vật. Khác với 在: 在 đi sau vật (书在桌子上), 有 đi sau nơi chốn.",
+  "examples": [
+   {
+    "zh": "桌子上有一本书。",
+    "pinyin": "Zhuōzi shang yǒu yì běn shū.",
+    "vi": "Trên bàn có một quyển sách."
+   },
+   {
+    "zh": "家里有三个人。",
+    "pinyin": "Jiā li yǒu sān ge rén.",
+    "vi": "Trong nhà có ba người."
+   },
+   {
+    "zh": "学校里有商店。",
+    "pinyin": "Xuéxiào li yǒu shāngdiàn.",
+    "vi": "Trong trường có cửa hàng."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "房间里___一张床。",
+    "options": [
+     "在",
+     "吗",
+     "的",
+     "有"
+    ],
+    "answer": 3,
+    "explain_vi": "\"Trong phòng có ...\" dùng 有."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "桌子上",
+     "一个",
+     "有",
+     "杯子"
+    ],
+    "answer": "桌子上有一个杯子",
+    "explain_vi": "Nơi chốn + 有 + số lượng + danh từ."
+   }
+  ]
+ },
+ {
+  "id": "L1-19",
+  "level": 1,
+  "title": "Phương vị 上, 下, 里",
+  "pattern": "Danh từ + 上/下/里",
+  "explain_vi": "上, 下, 里 đứng sau danh từ để chỉ vị trí: 桌子上 (trên bàn), 桌子下 (dưới bàn), 家里 (trong nhà). Khác tiếng Việt, từ phương vị đứng sau danh từ.",
+  "examples": [
+   {
+    "zh": "书在桌子上。",
+    "pinyin": "Shū zài zhuōzi shang.",
+    "vi": "Sách ở trên bàn."
+   },
+   {
+    "zh": "猫在桌子下。",
+    "pinyin": "Māo zài zhuōzi xià.",
+    "vi": "Mèo ở dưới bàn."
+   },
+   {
+    "zh": "我在家里。",
+    "pinyin": "Wǒ zài jiā li.",
+    "vi": "Tôi ở trong nhà."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "书在桌子___。",
+    "options": [
+     "是",
+     "上",
+     "吗",
+     "都"
+    ],
+    "answer": 1,
+    "explain_vi": "\"Trên bàn\" là 桌子上."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "桌子下",
+     "猫",
+     "在"
+    ],
+    "answer": "猫在桌子下",
+    "explain_vi": "Chủ ngữ + 在 + danh từ + 下."
+   }
+  ]
+ },
+ {
+  "id": "L1-20",
+  "level": 1,
+  "title": "了 chỉ hành động hoàn thành",
+  "pattern": "Chủ ngữ + Động từ + 了 + Tân ngữ",
+  "explain_vi": "了 đặt sau động từ biểu thị hành động đã hoàn thành. Phủ định dùng 没 và bỏ 了: 我没买书.",
+  "examples": [
+   {
+    "zh": "我吃了饭。",
+    "pinyin": "Wǒ chī le fàn.",
+    "vi": "Tôi đã ăn cơm."
+   },
+   {
+    "zh": "他买了一本书。",
+    "pinyin": "Tā mǎi le yì běn shū.",
+    "vi": "Anh ấy đã mua một quyển sách."
+   },
+   {
+    "zh": "我看了电影。",
+    "pinyin": "Wǒ kàn le diànyǐng.",
+    "vi": "Tôi đã xem phim."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "我买___一个杯子。",
+    "options": [
+     "吗",
+     "呢",
+     "的",
+     "了"
+    ],
+    "answer": 3,
+    "explain_vi": "Hành động đã hoàn thành thêm 了 sau động từ."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "了",
+     "我",
+     "一本书",
+     "买"
+    ],
+    "answer": "我买了一本书",
+    "explain_vi": "了 đứng ngay sau động từ 买."
+   }
+  ]
+ },
+ {
+  "id": "L1-21",
+  "level": 1,
+  "title": "了 cuối câu",
+  "pattern": "Câu + 了",
+  "explain_vi": "了 cuối câu chỉ sự thay đổi hoặc tình huống mới: đã xảy ra, đã đến lúc, đã thành. Khác 了 sau động từ ở chỗ nó đứng cuối cả câu.",
+  "examples": [
+   {
+    "zh": "他回家了。",
+    "pinyin": "Tā huí jiā le.",
+    "vi": "Anh ấy về nhà rồi."
+   },
+   {
+    "zh": "现在八点了。",
+    "pinyin": "Xiànzài bā diǎn le.",
+    "vi": "Bây giờ tám giờ rồi."
+   },
+   {
+    "zh": "我不喝了。",
+    "pinyin": "Wǒ bù hē le.",
+    "vi": "Tôi không uống nữa."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "现在十点，我去睡觉___。",
+    "options": [
+     "吗",
+     "呢",
+     "了",
+     "在"
+    ],
+    "answer": 2,
+    "explain_vi": "Tình huống mới, đã đến lúc, dùng 了 cuối câu."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "了",
+     "他",
+     "回家"
+    ],
+    "answer": "他回家了",
+    "explain_vi": "了 đứng cuối câu."
+   }
+  ]
+ },
+ {
+  "id": "L1-22",
+  "level": 1,
+  "title": "Muốn làm gì với 想",
+  "pattern": "Chủ ngữ + 想 + Động từ",
+  "explain_vi": "想 đứng trước động từ nghĩa \"muốn, định, nghĩ\". Đứng trước động từ khác không cần thêm từ nối. Phủ định: 不想.",
+  "examples": [
+   {
+    "zh": "我想喝水。",
+    "pinyin": "Wǒ xiǎng hē shuǐ.",
+    "vi": "Tôi muốn uống nước."
+   },
+   {
+    "zh": "他想去北京。",
+    "pinyin": "Tā xiǎng qù Běijīng.",
+    "vi": "Anh ấy muốn đi Bắc Kinh."
+   },
+   {
+    "zh": "我不想吃肉。",
+    "pinyin": "Wǒ bù xiǎng chī ròu.",
+    "vi": "Tôi không muốn ăn thịt."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "我___去北京。",
+    "options": [
+     "是",
+     "有",
+     "想",
+     "吗"
+    ],
+    "answer": 2,
+    "explain_vi": "\"Muốn đi\" là 想去."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "想",
+     "我",
+     "喝",
+     "咖啡"
+    ],
+    "answer": "我想喝咖啡",
+    "explain_vi": "Chủ ngữ + 想 + động từ."
+   }
+  ]
+ },
+ {
+  "id": "L1-23",
+  "level": 1,
+  "title": "Biết làm gì với 会",
+  "pattern": "Chủ ngữ + 会 + Động từ",
+  "explain_vi": "会 chỉ khả năng có được do học (biết bơi, biết nói tiếng Trung). Phủ định: 不会.",
+  "examples": [
+   {
+    "zh": "我会说汉语。",
+    "pinyin": "Wǒ huì shuō Hànyǔ.",
+    "vi": "Tôi biết nói tiếng Trung."
+   },
+   {
+    "zh": "他会做饭。",
+    "pinyin": "Tā huì zuò fàn.",
+    "vi": "Anh ấy biết nấu ăn."
+   },
+   {
+    "zh": "你会写汉字吗？",
+    "pinyin": "Nǐ huì xiě Hànzì ma?",
+    "vi": "Bạn biết viết chữ Hán không?"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "他___做饭。",
+    "options": [
+     "在",
+     "会",
+     "是",
+     "有"
+    ],
+    "answer": 1,
+    "explain_vi": "Kỹ năng đã học dùng 会."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "说",
+     "会",
+     "我",
+     "汉语"
+    ],
+    "answer": "我会说汉语",
+    "explain_vi": "Chủ ngữ + 会 + động từ + tân ngữ."
+   }
+  ]
+ },
+ {
+  "id": "L1-24",
+  "level": 1,
+  "title": "Có thể làm gì với 能",
+  "pattern": "Chủ ngữ + 能 + Động từ",
+  "explain_vi": "能 chỉ khả năng hoặc điều kiện cho phép (có thời gian, sức khỏe, được phép). Khác 会: 会 là biết cách, 能 là có điều kiện để làm.",
+  "examples": [
+   {
+    "zh": "明天我能去。",
+    "pinyin": "Míngtiān wǒ néng qù.",
+    "vi": "Ngày mai tôi có thể đi."
+   },
+   {
+    "zh": "你能来吗？",
+    "pinyin": "Nǐ néng lái ma?",
+    "vi": "Bạn có thể đến không?"
+   },
+   {
+    "zh": "我不能喝茶。",
+    "pinyin": "Wǒ bù néng hē chá.",
+    "vi": "Tôi không thể uống trà."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "我生病了，不___去学校。",
+    "options": [
+     "是",
+     "在",
+     "吗",
+     "能"
+    ],
+    "answer": 3,
+    "explain_vi": "Không đủ điều kiện (ốm) nên dùng 不能."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "能",
+     "你",
+     "吗",
+     "来"
+    ],
+    "answer": "你能来吗",
+    "explain_vi": "你能来 + 吗."
+   }
+  ]
+ },
+ {
+  "id": "L1-25",
+  "level": 1,
+  "title": "太……了 (quá)",
+  "pattern": "太 + Tính từ + 了",
+  "explain_vi": "太 ... 了 diễn tả mức độ quá cao, có thể là khen (太好了!) hoặc chê (太贵了). Luôn có 了 ở cuối.",
+  "examples": [
+   {
+    "zh": "这个太大了。",
+    "pinyin": "Zhège tài dà le.",
+    "vi": "Cái này to quá."
+   },
+   {
+    "zh": "太好了！",
+    "pinyin": "Tài hǎo le!",
+    "vi": "Tốt quá!"
+   },
+   {
+    "zh": "今天太热了。",
+    "pinyin": "Jīntiān tài rè le.",
+    "vi": "Hôm nay nóng quá."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "这个太大___。",
+    "options": [
+     "吗",
+     "的",
+     "了",
+     "呢"
+    ],
+    "answer": 2,
+    "explain_vi": "Cấu trúc cố định 太 ... 了."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "太",
+     "了",
+     "热",
+     "天气"
+    ],
+    "answer": "天气太热了",
+    "explain_vi": "天气 + 太 + tính từ + 了."
+   }
+  ]
+ },
+ {
+  "id": "L1-26",
+  "level": 1,
+  "title": "Hỏi với 什么",
+  "pattern": "Chủ ngữ + Động từ + 什么？",
+  "explain_vi": "Từ nghi vấn 什么 (cái gì) đặt đúng vị trí của câu trả lời, không đảo lên đầu như tiếng Việt. Không thêm 吗.",
+  "examples": [
+   {
+    "zh": "你吃什么？",
+    "pinyin": "Nǐ chī shénme?",
+    "vi": "Bạn ăn gì?"
+   },
+   {
+    "zh": "这是什么？",
+    "pinyin": "Zhè shì shénme?",
+    "vi": "Đây là cái gì?"
+   },
+   {
+    "zh": "你叫什么名字？",
+    "pinyin": "Nǐ jiào shénme míngzi?",
+    "vi": "Bạn tên là gì?"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "你喝___？",
+    "options": [
+     "谁",
+     "什么",
+     "哪儿",
+     "几"
+    ],
+    "answer": 1,
+    "explain_vi": "Hỏi \"uống cái gì\" dùng 什么."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "学习",
+     "什么",
+     "你"
+    ],
+    "answer": "你学习什么",
+    "explain_vi": "什么 đứng ở vị trí của tân ngữ."
+   }
+  ]
+ },
+ {
+  "id": "L1-27",
+  "level": 1,
+  "title": "Hỏi với 谁",
+  "pattern": "谁 + Động từ / 是 + 谁？",
+  "explain_vi": "谁 (ai) cũng đứng đúng vị trí của câu trả lời. Không thêm 吗.",
+  "examples": [
+   {
+    "zh": "他是谁？",
+    "pinyin": "Tā shì shéi?",
+    "vi": "Anh ấy là ai?"
+   },
+   {
+    "zh": "谁是你的老师？",
+    "pinyin": "Shéi shì nǐ de lǎoshī?",
+    "vi": "Ai là thầy giáo của bạn?"
+   },
+   {
+    "zh": "谁在家？",
+    "pinyin": "Shéi zài jiā?",
+    "vi": "Ai ở nhà?"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "那个人是___？",
+    "options": [
+     "什么",
+     "哪",
+     "几",
+     "谁"
+    ],
+    "answer": 3,
+    "explain_vi": "Hỏi về người dùng 谁."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "是",
+     "谁",
+     "他"
+    ],
+    "answer": "他是谁",
+    "explain_vi": "他 + 是 + 谁."
+   }
+  ]
+ },
+ {
+  "id": "L1-28",
+  "level": 1,
+  "title": "Hỏi nơi chốn với 哪儿",
+  "pattern": "Chủ ngữ + 在/去 + 哪儿？",
+  "explain_vi": "哪儿 (đâu) hỏi nơi chốn, đứng ở vị trí câu trả lời: 你去哪儿 = bạn đi đâu. Không thêm 吗.",
+  "examples": [
+   {
+    "zh": "你在哪儿？",
+    "pinyin": "Nǐ zài nǎr?",
+    "vi": "Bạn ở đâu?"
+   },
+   {
+    "zh": "你去哪儿？",
+    "pinyin": "Nǐ qù nǎr?",
+    "vi": "Bạn đi đâu?"
+   },
+   {
+    "zh": "我的书在哪儿？",
+    "pinyin": "Wǒ de shū zài nǎr?",
+    "vi": "Sách của tôi ở đâu?"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "你的书在___？",
+    "options": [
+     "什么",
+     "谁",
+     "哪儿",
+     "几"
+    ],
+    "answer": 2,
+    "explain_vi": "Hỏi vị trí dùng 哪儿."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "哪儿",
+     "去",
+     "你"
+    ],
+    "answer": "你去哪儿",
+    "explain_vi": "你 + 去 + 哪儿."
+   }
+  ]
+ },
+ {
+  "id": "L1-29",
+  "level": 1,
+  "title": "Hỏi cách thức với 怎么",
+  "pattern": "怎么 + Động từ",
+  "explain_vi": "怎么 đứng trước động từ để hỏi cách làm: 怎么去 (đi bằng cách nào), 怎么读 (đọc thế nào).",
+  "examples": [
+   {
+    "zh": "你怎么去学校？",
+    "pinyin": "Nǐ zěnme qù xuéxiào?",
+    "vi": "Bạn đến trường bằng cách nào?"
+   },
+   {
+    "zh": "这个字怎么读？",
+    "pinyin": "Zhège zì zěnme dú?",
+    "vi": "Chữ này đọc thế nào?"
+   },
+   {
+    "zh": "去商店怎么走？",
+    "pinyin": "Qù shāngdiàn zěnme zǒu?",
+    "vi": "Đi đến cửa hàng thế nào?"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "去商店___走？",
+    "options": [
+     "什么",
+     "怎么",
+     "谁",
+     "几"
+    ],
+    "answer": 1,
+    "explain_vi": "Hỏi cách đi dùng 怎么."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "怎么",
+     "你",
+     "去",
+     "学校"
+    ],
+    "answer": "你怎么去学校",
+    "explain_vi": "怎么 đứng trước động từ 去."
+   }
+  ]
+ },
+ {
+  "id": "L1-30",
+  "level": 1,
+  "title": "Từ chỉ thời gian",
+  "pattern": "Chủ ngữ + Thời gian + Động từ",
+  "explain_vi": "Từ chỉ thời gian như 今天, 明天, 昨天 đứng sau chủ ngữ (hoặc đầu câu) và trước động từ, không đứng cuối câu như tiếng Việt.",
+  "examples": [
+   {
+    "zh": "我明天去北京。",
+    "pinyin": "Wǒ míngtiān qù Běijīng.",
+    "vi": "Ngày mai tôi đi Bắc Kinh."
+   },
+   {
+    "zh": "他昨天在家。",
+    "pinyin": "Tā zuótiān zài jiā.",
+    "vi": "Hôm qua anh ấy ở nhà."
+   },
+   {
+    "zh": "今天星期三。",
+    "pinyin": "Jīntiān xīngqīsān.",
+    "vi": "Hôm nay là thứ Tư."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "今天星期三，___是星期四。",
+    "options": [
+     "昨天",
+     "明天",
+     "谁",
+     "哪"
+    ],
+    "answer": 1,
+    "explain_vi": "Sau thứ Tư là thứ Năm nên chọn 明天."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "明天",
+     "去",
+     "我",
+     "北京"
+    ],
+    "answer": "我明天去北京",
+    "explain_vi": "Thời gian đứng sau chủ ngữ, trước động từ."
+   }
+  ]
+ },
+ {
+  "id": "L1-31",
+  "level": 1,
+  "title": "Hỏi giờ với 几点",
+  "pattern": "现在 + 几点？ / Số + 点",
+  "explain_vi": "Giờ nói là số + 点. Hỏi giờ: 现在几点？ Trả lời: 现在三点. 几 phải đi với 点.",
+  "examples": [
+   {
+    "zh": "现在几点？",
+    "pinyin": "Xiànzài jǐ diǎn?",
+    "vi": "Bây giờ mấy giờ?"
+   },
+   {
+    "zh": "现在三点。",
+    "pinyin": "Xiànzài sān diǎn.",
+    "vi": "Bây giờ là ba giờ."
+   },
+   {
+    "zh": "我八点去学校。",
+    "pinyin": "Wǒ bā diǎn qù xuéxiào.",
+    "vi": "Tám giờ tôi đến trường."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "现在___点？",
+    "options": [
+     "谁",
+     "几",
+     "哪儿",
+     "什么"
+    ],
+    "answer": 1,
+    "explain_vi": "Hỏi giờ dùng 几点."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "现在",
+     "几",
+     "点"
+    ],
+    "answer": "现在几点",
+    "explain_vi": "现在 + 几点."
+   }
+  ]
+ },
+ {
+  "id": "L1-32",
+  "level": 1,
+  "title": "Nối danh từ với 和",
+  "pattern": "A 和 B",
+  "explain_vi": "和 nối hai danh từ ngang hàng, nghĩa \"và, với\". Không dùng 和 để nối hai câu hoặc hai động từ.",
+  "examples": [
+   {
+    "zh": "我和你是朋友。",
+    "pinyin": "Wǒ hé nǐ shì péngyou.",
+    "vi": "Tôi và bạn là bạn bè."
+   },
+   {
+    "zh": "我和爸爸去商店。",
+    "pinyin": "Wǒ hé bàba qù shāngdiàn.",
+    "vi": "Tôi và bố đi cửa hàng."
+   },
+   {
+    "zh": "他有书和杯子。",
+    "pinyin": "Tā yǒu shū hé bēizi.",
+    "vi": "Anh ấy có sách và cốc."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "choice",
+    "prompt": "我___你是朋友。",
+    "options": [
+     "的",
+     "了",
+     "和",
+     "吗"
+    ],
+    "answer": 2,
+    "explain_vi": "Nối hai người dùng 和."
+   },
+   {
+    "type": "order",
+    "tokens": [
+     "去",
+     "商店",
+     "和",
+     "我",
+     "爸爸"
+    ],
+    "answer": "我和爸爸去商店",
+    "explain_vi": "我和爸爸 làm chủ ngữ rồi mới 去商店."
+   }
+  ]
+ }
+]
