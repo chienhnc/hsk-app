@@ -14,7 +14,9 @@ irm https://raw.githubusercontent.com/chienhnc/hsk-app/main/install.ps1 | iex
 
 Tải bản mới nhất từ trang Releases:
 - Trang Releases: https://github.com/chienhnc/hsk-app/releases/latest
-- Link tải trực tiếp (`v0.1.0`): https://github.com/chienhnc/hsk-app/releases/download/v0.1.0/HocHSK_0.1.0_x64-setup.exe
+- Link tải trực tiếp, luôn là bản mới nhất: https://github.com/chienhnc/hsk-app/releases/latest/download/HocHSK_x64-setup.exe
+
+Mỗi release đính kèm bộ cài hai tên: `HocHSK_<phiên bản>_x64-setup.exe` và bản sao tên cố định `HocHSK_x64-setup.exe` (để link trên không đổi).
 
 ## Phát triển (Development)
 
